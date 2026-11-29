@@ -22,7 +22,7 @@ Nodes t = -5 .. 7: 25 with both parts.
     3.0   0.142   0.500 -2.3e-16 (19.1 )  7.4e-11   0.750 -2.9e-11 (18.9 )  1.5e-08  |  4.1e-12   2.2e-09
     3.5   0.111   0.500 -1.1e-16 (18.9 )  3.4e-11   0.750 -1.1e-11 (19.3 )  6.9e-09  |  1.2e-12   7.7e-10
     4.0   0.086   0.500 -4.9e-17 (18.9 )  1.5e-11   0.750 -6.4e-12 (19.1 )  3.7e-09  |  5.5e-13   3.2e-10
-    4.5   0.067   0.375 +2.3e-21 (16.7?)  1.8e-16   0.750 -3.2e-12 (18.9 )  1.7e-09  |  2.2e-13   1.1e-10
+    4.5   0.067   0.375 +2.3e-21 (16.7?)  1.8e-16   0.500 -6.8e-18 (19.3 )  2.6e-12  |  4.5e-19   1.8e-13
     5.0   0.052   0.500 -9.3e-18 (18.9 )  2.6e-12   0.750 -1.7e-12 (18.7 )  8.3e-10  |  8.7e-14   4.3e-11
     5.5   0.041   0.500 -3.7e-18 (18.9 )  1.1e-12   0.750 -6.6e-13 (18.9 )  3.6e-10  |  2.7e-14   1.5e-11
     6.0   0.032   0.500 -1.5e-18 (18.9 )  4.4e-13   0.750 -3.1e-13 (18.8 )  1.6e-10  |  9.9e-15   5.2e-12
@@ -34,7 +34,7 @@ Nodes t = -5 .. 7: 25 with both parts.
    nodes t >=   -3: w x |est| = 5.9e-07, w x bound = 1.3e-04 in b50
    nodes t >= -2.5: w x |est| = 5.9e-07, w x bound = 1.3e-04 in b50
    CAB at its production step 0.5: c = 17.3 .. 19.1 over 19 nodes
-   ACB at its production step 0.75: c = 15.8 .. 19.3 over 20 nodes
+   ACB at its production step 0.75: c = 15.8 .. 19.3 over 19 nodes
 
 2. Check runs: the error of the production step, measured against the finer step, and its estimate from the steps above it.
    t =  -4.0 ACB: e(h = 0.75) = -1.81e-07, measured against h = 0.5; estimated -3.11e-07 from three steps, -2.59e-07 from two (measured/estimated = 0.58, 0.70)
@@ -46,6 +46,7 @@ Nodes t = -5 .. 7: 25 with both parts.
    t =   0.0 ACB: e(h = 0.75) = -3.26e-09, measured against h = 0.5; estimated -4.72e-09 from three steps, -3.66e-09 from two (measured/estimated = 0.69, 0.89)
    t =   2.0 ACB: e(h = 0.75) = -1.78e-10, measured against h = 0.5; estimated -1.53e-10 from three steps, -1.74e-10 from two (measured/estimated = 1.16, 1.03)
    t =   2.0 CAB: e(h = 0.5) = -8.32e-14, measured against h = 0.375; estimated -1.12e-15 from three steps, -9.82e-16 from two (measured/estimated = 74.28, 84.73)
+   t =   4.5 ACB: e(h = 0.75) = -2.63e-12, measured against h = 0.5; estimated -3.23e-12 from three steps, -2.77e-12 from two (measured/estimated = 0.81, 0.95)
    t =   4.5 CAB: e(h = 0.5) = +1.77e-16, measured against h = 0.375; estimated -2.13e-17 from three steps, -1.98e-17 from two (measured/estimated = -8.32, -8.94)
 
 3. Smoothness in t: tau at the finest steps, its second and fourth differences, and e(1.0) of ACB.
@@ -69,7 +70,7 @@ Nodes t = -5 .. 7: 25 with both parts.
     3.0  -0.048901255656  -2.079546e-02  -9.681768e-04  -1.514e-08
     3.5  -0.023682304370  -1.244959e-02  -2.589250e-03  -6.934e-09
     4.0  -0.010912939402  -6.692960e-03  -2.383408e-03  -3.687e-09
-    4.5  -0.004836534409  -3.319742e-03  -1.604179e-03  -1.690e-09
+    4.5  -0.004836534406  -3.319742e-03  -1.604179e-03  -1.692e-09
     5.0  -0.002079871017  -1.550702e-03  -9.110782e-04  -8.272e-10
     5.5  -0.000873909997  -6.927413e-04  -4.645660e-04  -3.577e-10
     6.0  -0.000360690320  -2.993463e-04  -2.202186e-04  -1.624e-10

@@ -26,7 +26,7 @@ joins (check): b50 with the small-z series below ta
            ta = -3.5: b50 = -0.7699186421 (-3.9e-07)
            ta =   -3: b50 = -0.7699182532 (+0.0e+00)
            ta = -2.5: b50 = -0.7699191218 (-8.7e-07)
-by position: b50 = 0.19314585 (the two outer positions, with the constants of Eq. (b50)) + -0.96306411 (the middle one); sum - b50 = -8.9e-14
+by position: b50 = 0.19314585 (the two outer positions, with the constants of Eq. (b50)) + -0.96306411 (the middle one); sum - b50 = 2.9e-14
 
 b50(EH) = -0.76991825 +- 1e-06  (lattice + series + trapezoid + tail, added linearly)
 h = 0.897747182; with the lattice bound instead of its estimate: +- 1e-04

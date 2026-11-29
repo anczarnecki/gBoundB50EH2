@@ -2,6 +2,8 @@
 
     b50(EH) = -0.769918(1)          h = 0.8977472(4)
 
+- Blind check (29 Nov 2026): Mariusz Puchalski's own value, −0.770(1), which Andrzej gave us after ours was final,
+  agrees: ours lies 8e-5 above it, a tenth of his error.
 - Convention: Δg(1S) = (α/π)² [ (Zα)⁴ b40(EH) + (Zα)⁵ (b51 L + b50(EH)) + ... ], L = ln (Zα)⁻², b51 = 56π/135 (the
   logarithm with Mariusz Puchalski's factor 2; arXiv:2008.07550 printed 28π/135), b40(EH) = (16 − 19π²)/108.
   A logarithm ln (Zα)⁻² + a would move the constant by −a b51.

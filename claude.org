@@ -1,6 +1,21 @@
 #+TITLE: gBoundB50EH2: log of sessions
 # Each session adds a dated entry at the top. NEEDS ANDRZEJ / ANSWERED lines live here.
 
+* 2026-11-29 Session 02, continued: the blind comparison; the project closes
+- Andrzej: Mariusz's value is -0.770(1). Ours, -0.769918(1), lies 8e-5 above it, a tenth of his error: they agree.
+  Recorded in report Section 02 ("The blind comparison"), state.tex, results/b50EH.md, results/TO_gBoundB50EH.md.
+- Decided: no session 03. In the case of agreement its work was a few lines, done here; prompts/03comparison.md
+  says so, and PROMPT.md says the project is closed. Say 'undo' to reverse.
+- Decided (Andrzej asked whether to merge this project with gBoundB50EH and delete one folder and one GitHub
+  repository): keep both. Both are closed and small (11 and 6 MB) and need no attention. A merge would cost a
+  session and leave stale paths in about twenty files of gBoundB60's clones and gBoundB50EH. A deleted repository
+  cannot be restored after 90 days, and gh is not installed on mubasher. Say 'merge' to reverse: a session started
+  in gBoundB50EH would take this folder in as a subfolder with its history, and Andrzej would archive the
+  repository on GitHub.
+- Collected: the last check run, F7f (t = 4.5, helios 27064147, completed). There the error of ACB at h = 0.75
+  is -2.6e-12, 0.8 of its extrapolation. results/s02/*.out refreshed; b50 unchanged.
+- Messages: L (gboundb60low-05) told of the agreement.
+
 * 2026-11-29 Session 02: the Sinc table and b50(EH) (prompts/02sincTable.md)
 - Result: b50(EH) = -0.769918(1), with L = ln(Z alpha)^-2 and b51 = 56 pi/135 (calc/budget.py; report Section 02;
   results/b50EH.md). Target 1e-3. In silicon: -4.6e-11 in g; -7.5 units of (alpha/pi)^2 (Z alpha)^6.

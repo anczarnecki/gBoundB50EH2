@@ -6,9 +6,9 @@ where to resume. The audit session of gBoundB60 wrote the first version on 29 No
 
 ## 0. Resume point
 
-The number is done: b50(EH) = −0.769918(1) (session 02, 29 Nov 2026; section 8, `results/b50EH.md`, report
-Section 02). Session 03 (`prompts/03comparison.md`) runs only when Andrzej gives Mariusz's value for the blind
-comparison, or asks for a text for gBoundB60's paper.
+The project is closed (29 Nov 2026). b50(EH) = −0.769918(1) (session 02; section 8, `results/b50EH.md`, report
+Section 02) agrees with Mariusz Puchalski's blind value −0.770(1), which Andrzej gave after ours was final. Prompt 03
+was not needed: session 02 recorded the comparison. Nothing remains to run.
 
 ## 1. The goal and the formulas that end the project
 
@@ -122,13 +122,14 @@ For 1S, Δg = (α/π)²(Zα)⁵ [b51 L + b50(EH)], with L = ln(Zα)⁻²; the di
 - Error budget (linear sum): lattice 6e-7 (extrapolated; the bound |S(h) − S(next h)| gives 1e-4), series
   truncation 3e-7 (measured at t = −3: Sinc − series = +0.011 z^(7/2)), trapezoid 2e-7, tail 1e-7. Joins: ta = −5
   instead of −3 changes b50 by −3.5e-6, the ACB lattice error at small z.
-- Check runs (ACB h = 0.5): the error of ACB at h = 0.75 is −1.8e-7, −1.2e-7, −3.7e-8, −3.3e-9, −1.8e-10 at
-  t = −4, −3, −1.5, 0, 2, i.e. 0.5 to 1.2 times its extrapolation (conservative at small z). F7f (t = 4.5) was still
-  running at the commit; its extrapolated error is 3e-12, so it changes nothing.
+- Check runs (ACB h = 0.5): the error of ACB at h = 0.75 is −1.8e-7, −1.2e-7, −3.7e-8, −3.3e-9, −1.8e-10,
+  −2.6e-12 at t = −4, −3, −1.5, 0, 2, 4.5, i.e. 0.5 to 1.2 times its extrapolation (conservative at small z).
 - Code: `gen/b50eh.py` has compute() and the tail models none, noneL2, fit3 besides a series file;
   `calc/table_check.py` (lattice errors, check runs, smoothness, both ends) and `calc/budget.py` (the number and its
   budget) are new.
 - Delivered: gBoundB60's L session (gboundb60low-05), by message. gBoundB50EH had no live session at the end, so
   its note is `results/TO_gBoundB50EH.md`. L recomputed silicon with both light-by-light terms (gBoundB60low
   2cc379c): exp − th = +2.0(1.1)e-10, 1.9σ; 33(18) units left for b61 L + b60. The report uses these numbers.
+- Blind comparison: Mariusz's −0.770(1), from Andrzej, agrees (8e-5 apart, a tenth of his error); L was told.
+  The two b50(EH) projects stay separate (claude.org, 29 Nov 2026).
 

@@ -1,3 +1,7 @@
+Not needed (29 Nov 2026, later): Andrzej gave Mariusz's value, −0.770(1), it agrees, and session 02 recorded the
+comparison (Section 02, "The blind comparison") and closed the project. A session started with this prompt replies in
+one line that the project is finished and stops.
+
 Prompt of session 03 of gBoundB50EH2. It was written on 29 Nov 2026 by session 02.
 ------------------------------------------------------------------------------------------------------
 You run on Andrzej's laptop mubasher in `~/gitProjects/gBoundB50EH2`. If `pwd` shows another folder, stop and say so.

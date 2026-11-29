@@ -1,8 +1,8 @@
 % Section 02 of gBoundB50EH2: the Sinc table of tau, Eq. (ht) and b50(EH) (29 Nov 2026).
 \session{02}{29 Nov 2026}{02sincTable.md}
   {$b_{50}^{\rm EH}=-0.769\,918(1)$, from the Sinc table of $\tau$ on 25 nodes from $z=0.007$ to 1100 joined to
-  gBoundB50EH's exact series at both ends; the target was $10^{-3}$. In silicon it lowers the prediction for $g$ by
-  $4.6\times10^{-11}$.}
+  gBoundB50EH's exact series at both ends; the target was $10^{-3}$. Mariusz Puchalski's blind value, $-0.770(1)$,
+  agrees. In silicon the constant lowers the prediction for $g$ by $4.6\times10^{-11}$.}
   {2bb87499-e11c-446c-93c3-adb5ecf04b3e}
 
 \section{Session 02, 29 November 2026: the Sinc table and \texorpdfstring{$b_{50}^{\rm EH}$}{b50(EH)}}
@@ -41,6 +41,23 @@ What the number means \stat{estimate, from \texttt{calc/plan\_numbers.py}, excep
 \item Its error is about 1000 times below the target, so no further Sinc runs are needed.
 \end{itemize}
 
+\subsection{The blind comparison}
+
+After the result above was in this report, Andrzej gave us Mariusz Puchalski's value, $b_{50}^{\rm EH}=-0.770(1)$
+\stat{summary, from Andrzej, 29 Nov 2026}. Ours lies $8\times10^{-5}$ above it, a tenth of his error: the two agree
+\stat{verified}.
+\begin{itemize}
+\item Mariusz computed the constant his own way, which we have not seen. So the agreement tests our whole chain to
+  $10^{-3}$, a tenth of a per cent of the constant: the 18 integrands, the route of the magnetic momentum through the
+  electron loop (Section~\ref{sec:s01}), the Sinc table, gBoundB50EH's two series and Eq.~\eqref{eq:b50}
+  \stat{inference}.
+\item It also fixes the convention. A logarithm $\ln(\Za)^{-2}+a$ would have moved the constant by
+  $-ab_{51}=-1.30\,a$, so Mariusz's logarithm is ours, $L=\ln(\Za)^{-2}$ with $b_{51}=56\pi/135$, to within
+  $|a|<10^{-3}$ \stat{inference}.
+\item Our error is about 1000 times below his. In \texttt{paper/b63.tex} ours can carry the digits, and his
+  confirms them \stat{inference}.
+\end{itemize}
+
 \subsection{The table}
 
 \begin{itemize}
@@ -50,8 +67,7 @@ What the number means \stat{estimate, from \texttt{calc/plan\_numbers.py}, excep
   run at $2h$ to $4\times10^{-12}$; so every part has four steps \stat{verified}. The eight helios jobs of
   session~01 all completed, in 40 to 76 minutes.
 \item \lead{Check runs} at six nodes, $t=-4$, $-3$, $-1.5$, 0, 2 and 4.5, one step finer: ACB at $h=0.5$ and CAB at
-  $0.375$ (helios jobs 27064142--27064148). ACB at $h=0.5$ costs 60 to 90 minutes per node on 64 cores; the run at
-  $t=4.5$, where the extrapolated error is $3\times10^{-12}$, was still running when this section was written.
+  $0.375$ (helios jobs 27064142--27064148). ACB at $h=0.5$ costs 60 to 90 minutes per node on 64 cores.
 \end{itemize}
 
 \subsection{Checks}
@@ -68,7 +84,7 @@ What the number means \stat{estimate, from \texttt{calc/plan\_numbers.py}, excep
 \item \lead{The lattice error.} The Sinc error of every part falls like $e^{-c/h}$, with $c=16$ to 19 at every node
   \stat{verified}. Extrapolated from the coarser steps, the error of ACB at $h=0.75$ is $-4\times10^{-7}$ at
   $z=0.007$, falling to $-10^{-13}$ at $z=1100$; that of CAB at $h=0.5$ is below $10^{-10}$, where the pruning
-  limits it. The check runs measure the error of ACB at $h=0.75$ directly: $-1.8\times10^{-7}$, $-1.2\times10^{-7}$, $-3.7\times10^{-8}$, $-3.3\times10^{-9}$ and $-1.8\times10^{-10}$ at $t=-4$, $-3$, $-1.5$, 0 and 2. That is 0.5 to 1.2 times the extrapolated error, so the extrapolation is safe, and conservative at small $z$, where it matters \stat{verified}.
+  limits it. The check runs measure the error of ACB at $h=0.75$ directly: $-1.8\times10^{-7}$, $-1.2\times10^{-7}$, $-3.7\times10^{-8}$, $-3.3\times10^{-9}$, $-1.8\times10^{-10}$ and $-2.6\times10^{-12}$ at $t=-4$, $-3$, $-1.5$, 0, 2 and 4.5. That is 0.5 to 1.2 times the extrapolated error, so the extrapolation is safe, and conservative at small $z$, where it matters \stat{verified}.
 \item \lead{Smoothness.} The second and fourth differences of $\tau$ in $t$ vary smoothly from node to node, and so
   do the lattice errors; no node stands out \stat{verified}.
 \end{itemize}
@@ -96,11 +112,10 @@ middle position at the small-$z$ nodes \stat{verified}. The series serves $t\le-
 \subsection{For Andrzej}
 
 \begin{itemize}
-\item $b_{50}^{\rm EH}=-0.769\,918(1)$ is ready for the blind comparison with Mariusz's value. It goes with
-  $L=\ln(\Za)^{-2}$ and $b_{51}=56\pi/135$, the logarithm with Mariusz's factor~2. A logarithm defined
-  differently, say $\ln(\Za)^{-2}+a$, moves the constant by $-ab_{51}$ \stat{inference}.
-\item Delivered by message to gBoundB60's L session, for Eq.~(rest) and the outlook of \texttt{paper/b63.tex}.
-  gBoundB50EH's session had ended, so its note is \texttt{results/TO\_gBoundB50EH.md}.
+\item $b_{50}^{\rm EH}=-0.769\,918(1)$ agrees with Mariusz's blind $-0.770(1)$, and the project is closed. The
+  number goes with $L=\ln(\Za)^{-2}$ and $b_{51}=56\pi/135$, the logarithm with Mariusz's factor~2.
+\item Delivered by message to gBoundB60's L session, for Eq.~(rest) and the outlook of \texttt{paper/b63.tex},
+  and then the agreement. gBoundB50EH's session had ended, so its note is \texttt{results/TO\_gBoundB50EH.md}.
 \end{itemize}
 
 \lead{Connections.} The method is VolkovC50's for $B_{50}$, with one subtraction more. As there, the exact series
