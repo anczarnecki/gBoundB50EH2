@@ -129,5 +129,6 @@ For 1S, Δg = (α/π)²(Zα)⁵ [b51 L + b50(EH)], with L = ln(Zα)⁻²; the di
   `calc/table_check.py` (lattice errors, check runs, smoothness, both ends) and `calc/budget.py` (the number and its
   budget) are new.
 - Delivered: gBoundB60's L session (gboundb60low-05), by message. gBoundB50EH had no live session at the end, so
-  its note is `results/TO_gBoundB50EH.md`.
+  its note is `results/TO_gBoundB50EH.md`. L recomputed silicon with both light-by-light terms (gBoundB60low
+  2cc379c): exp − th = +2.0(1.1)e-10, 1.9σ; 33(18) units left for b61 L + b60. The report uses these numbers.
 

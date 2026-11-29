@@ -19,7 +19,10 @@
 - Messages: gBoundB50EH (gboundb50eh-39) sent its large-z series. It had ended by the time of the result, so the
   result and the comparisons with its series are in results/TO_gBoundB50EH.md (we never write in its folder).
   gBoundB60's L session (gboundb60low-05) got b50(EH) by message, for Eq. (rest) and the outlook of paper/b63.tex,
-  with the advice to await Andrzej's blind comparison before calling it final in the paper.
+  with the advice to await Andrzej's blind comparison before calling it final in the paper. It replied (its commit
+  2cc379c, calc/b63_numbers.py, A_r(e) from carbon moving with both light-by-light terms): silicon exp - th =
+  +2.0(1.1)e-10, 1.9 sigma, and 33(18) units left for b61 L + b60 (26(18) with the corrected b51 alone); our
+  estimates had been 1.8 sigma and 32(18). Report corrected to its numbers. paper/ stays untouched until Andrzej.
 - for ac.bib: nothing. No citation was added.
 
 * 2026-11-29 Session 01: the integrands, route A, first Sinc values (prompts/01sincIntegrands.md)
