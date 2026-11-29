@@ -6,7 +6,9 @@ where to resume. The audit session of gBoundB60 wrote the first version on 29 No
 
 ## 0. Resume point
 
-Session 01 starts with `prompts/01sincIntegrands.md`. Nothing has been computed in this project yet.
+Session 02 starts with `prompts/02sincTable.md`: first the open point of section 7, then the Sinc table on nodes in
+t = ln z (route A), Eq. (ht) and b50(EH). Session 01 (29 Nov 2026) left the integrands, their tests, route A and
+Sinc values from z = 0.001 to 100 (section 7).
 
 ## 1. The goal and the formulas that end the project
 
@@ -60,10 +62,41 @@ For 1S, Δg = (α/π)²(Zα)⁵ [b51 L + b50(EH)], with L = ln(Zα)⁻²; the di
   within 3e-16. For two Coulomb vertices at h = 0.5 it is 2.6 times faster, since the quad fallback dominates there;
   elsewhere it is 9 to 23 times faster.
 
-## 6. Open questions for session 01
+## 6. The questions of session 01, answered (29 Nov 2026)
 
-- Does each loop order converge after the derivative, with no Dexp = 0 coefficient, or must the six orders be
-  combined first?
-- The cost of one z point with seven or eight parameters, and the lattice step that gives τ to about 1e-4.
-- The factor between the code's output and the τ above.
-- How τ behaves at large z: the integrand of Eq. (ht) must fall as t → ∞.
+- No Dexp = 0 coefficient arises (Dexp >= 1 everywhere). But single loop orders converge only if q runs through loop
+  lines alone (route A, al = 0); at al = 1/2 they diverge, and their sum, though finite, is wrong (section 7).
+- Cost: section 7.  Lattice step: 0.5 for the CAB functions, 0.75 for the ACB ones.
+- The factor: tau_d = -F_d/2 (TAUNORM in gen.py), verified against gBoundB50EH's exact series.
+- At large z, tau falls like z^-2 times logarithms (summary of gBoundB50EH; our values at z = 20 and 100 agree).
+
+## 7. Session 01 (29 Nov 2026): what holds, and where to resume
+
+- Production integrands: route A, `gen/integrands_al0.h` (the 9 Furry representatives; binary `bin/sincvec_al0` on
+  helios, `$SCRATCH/gBoundB50EH2`). Five functions suffice: diagram indices 0, 1, 2 (CAB.MCAB, CAB.MCBA, CAB.MACB) and
+  3, 5 (ACB.MCAB, ACB.MACB), and tau = 2 (S0 + S1 + S2) + 2 S3 + S5, since mirror partners are equal (verified).
+  `integrands_al0m.h` has the same five functions with the factors 2 inside; no binary was built (none is needed).
+- `gen/b50eh.py` reads both kinds of file. The header comes from the file name (`_al0_` or `_al0m_`), and every row's
+  diagram index is checked against `gen/integrands_<set>.json`.
+- Verified:
+  - point tests (`tests/out/`);
+  - the outer position equals gBoundB50EH's exact series through z^(5/2) to 2e-8 for z <= 0.02, and the middle
+    position to 2e-9 at z = 0.01 (`python3 calc/smallz.py results/s01/s01v_al0_*.out`);
+  - tau(1) = -0.76314776.
+- Route B (al = 1/2) is wrong: B - A = 1/9 at z = 1 for each outer position, growing like z^-3/2. Do not use
+  `integrands_al12sum.h`.
+- Cost per function and z on 64 cores (sincvec3, -e 1e-14 -m 9):
+  - CAB: 49 s at h = 0.5, 10 s at h = 0.75;
+  - ACB.MCAB: 390 s at h = 0.75, 145 s at h = 1.0;
+  - ACB.MACB: 215 s at h = 0.75, 80 s at h = 1.0.
+  Errors: the CAB functions are about 3/z each and cancel to K0/2, so their absolute error grows like 1/z (h = 0.75:
+  3e-6 at z = 0.01). At h = 0.5 it is below 2e-8 down to z = 0.001.
+- The Sinc table of session 02, submitted 29 Nov 2026, 21:54 CET. Nodes t = n/2, n = -10..14 without 0; z = 1 is in
+  results/s01/. Helios jobs 27062762-27062769, with outputs in `$SCRATCH/gBoundB50EH2/results/`:
+  - `s01v_al0_T6a_h{0.5,0.75}.out` and `..._T6b_...`: the CAB functions, at even and odd n;
+  - `s01v_al0_T7{a,b,c,d,e,f}_h{0.75,1.0}.out`: the ACB functions, 4 nodes each in order of n.
+  Each T7 job takes about an hour (4 nodes x 14 min); all eight ran from 21:54 CET, so the table should be complete
+  by about 23:00 CET. The copies of the T files in session 01's commit are partial.
+- Resume (session 02):
+  - `rsync -a plganczarnecki@helios.cyfronet.pl:/net/scratch/hscra/plgrid/plganczarnecki/gBoundB50EH2/results/ results/s01/`;
+  - `cd ~/gitProjects/gBoundB50EH2/gen && python3 b50eh.py ~/gitProjects/gBoundB50EH/results/series_small_z.res none -5 7 0.5 ../results/s01/s01v_al0_*.out`.

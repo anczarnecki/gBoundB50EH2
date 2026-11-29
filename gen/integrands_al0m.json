@@ -1,0 +1,200 @@
+[
+ {
+  "name": "CAB.MCAB",
+  "word": "Cab|MCab",
+  "cname": "Cab_MCab",
+  "mult": 2,
+  "factor": 2,
+  "dim": 6,
+  "n": 7,
+  "labels": [
+   "a",
+   "b",
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "s2"
+  ],
+  "furry": "CAB.MBAC",
+  "furry_perm": [
+   0,
+   1,
+   5,
+   4,
+   3,
+   2,
+   6
+  ],
+  "al": "0",
+  "routing": "a",
+  "nterms": {
+   "t0w1": 123,
+   "t1w1": 87,
+   "t2w1": 11,
+   "t0w0": 61,
+   "t1w0": 61,
+   "t2w0": 19
+  }
+ },
+ {
+  "name": "CAB.MCBA",
+  "word": "Cab|MCba",
+  "cname": "Cab_MCba",
+  "mult": 2,
+  "factor": 2,
+  "dim": 6,
+  "n": 7,
+  "labels": [
+   "a",
+   "b",
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "s2"
+  ],
+  "furry": "CAB.MABC",
+  "furry_perm": [
+   0,
+   1,
+   5,
+   4,
+   3,
+   2,
+   6
+  ],
+  "al": "0",
+  "routing": "a",
+  "nterms": {
+   "t0w1": 117,
+   "t1w1": 81,
+   "t2w1": 10,
+   "t0w0": 56,
+   "t1w0": 59,
+   "t2w0": 19
+  }
+ },
+ {
+  "name": "CAB.MACB",
+  "word": "Cab|MaCb",
+  "cname": "Cab_MaCb",
+  "mult": 2,
+  "factor": 2,
+  "dim": 6,
+  "n": 7,
+  "labels": [
+   "a",
+   "b",
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "s2"
+  ],
+  "furry": "CAB.MBCA",
+  "furry_perm": [
+   0,
+   1,
+   5,
+   4,
+   3,
+   2,
+   6
+  ],
+  "al": "0",
+  "routing": "a",
+  "nterms": {
+   "t0w1": 111,
+   "t1w1": 65,
+   "t2w1": 3,
+   "t0w0": 60,
+   "t1w0": 52,
+   "t2w0": 9
+  }
+ },
+ {
+  "name": "ACB.MCAB",
+  "word": "aCb|MCab",
+  "cname": "aCb_MCab",
+  "mult": 2,
+  "factor": 2,
+  "dim": 7,
+  "n": 8,
+  "labels": [
+   "a",
+   "b",
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "s1",
+   "s2"
+  ],
+  "furry": "ACB.MBAC",
+  "furry_perm": [
+   0,
+   1,
+   5,
+   4,
+   3,
+   2,
+   6,
+   7
+  ],
+  "al": "0",
+  "routing": "a",
+  "nterms": {
+   "t0w1": 152,
+   "t1w1": 144,
+   "t2w1": 31,
+   "t3w1": 1,
+   "t0w0": 83,
+   "t1w0": 100,
+   "t2w0": 32,
+   "t3w0": 1
+  }
+ },
+ {
+  "name": "ACB.MACB",
+  "word": "aCb|MaCb",
+  "cname": "aCb_MaCb",
+  "mult": 2,
+  "factor": 1,
+  "dim": 7,
+  "n": 8,
+  "labels": [
+   "a",
+   "b",
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "s1",
+   "s2"
+  ],
+  "furry": "ACB.MBCA",
+  "furry_perm": [
+   0,
+   1,
+   5,
+   4,
+   3,
+   2,
+   6,
+   7
+  ],
+  "al": "0",
+  "routing": "a",
+  "nterms": {
+   "t0w1": 115,
+   "t1w1": 84,
+   "t2w1": 7,
+   "t3w1": 1,
+   "t0w0": 23,
+   "t1w0": 29,
+   "t2w0": 8,
+   "t3w0": 1
+  }
+ }
+]

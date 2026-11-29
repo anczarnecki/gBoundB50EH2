@@ -1,0 +1,3 @@
+# sincvec3 nph=2 nC=2 h=0.75 eps=1e-14 miss=9 threads=64 VW=8 pair=0
+# t z diag word h S(h) S(2h) nev max edge seconds nquad nbad ndisc name
+-1 0.367879441171442 3 aCb|MCab 0.75 0.55908748569753119 0.55874743485802914 246432115575 3.301e-05 0 385.1 1623301 0 66500507328 ACB.MCAB

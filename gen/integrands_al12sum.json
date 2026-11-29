@@ -1,0 +1,85 @@
+[
+ {
+  "name": "CAB.SUM",
+  "word": "Cab|SUM",
+  "cname": "Cab_SUM",
+  "mult": 2,
+  "dim": 6,
+  "n": 7,
+  "labels": [
+   "a",
+   "b",
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "s2"
+  ],
+  "furry": "",
+  "furry_perm": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "name": "ACB.SUM",
+  "word": "aCb|SUM",
+  "cname": "aCb_SUM",
+  "mult": 2,
+  "dim": 7,
+  "n": 8,
+  "labels": [
+   "a",
+   "b",
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "s1",
+   "s2"
+  ],
+  "furry": "",
+  "furry_perm": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ {
+  "name": "ABC.SUM",
+  "word": "abC|SUM",
+  "cname": "abC_SUM",
+  "mult": 2,
+  "dim": 6,
+  "n": 7,
+  "labels": [
+   "a",
+   "b",
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "s1"
+  ],
+  "furry": "",
+  "furry_perm": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ }
+]

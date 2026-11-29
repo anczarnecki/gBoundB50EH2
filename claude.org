@@ -1,6 +1,49 @@
 #+TITLE: gBoundB50EH2: log of sessions
 # Each session adds a dated entry at the top. NEEDS ANDRZEJ / ANSWERED lines live here.
 
+* 2026-11-29 Session 01: the integrands, route A, first Sinc values (prompts/01sincIntegrands.md)
+- Written:
+  - gen/diagrams.py and gen/gen.py: the 18 diagrams (9 up to Furry, 5 up to Furry and the mirror symmetry) and their
+    Schwinger integrands, with a closed loop, B on it and FORM traces, in B60Volkov's header format. gen/README.md
+    has the sources and commits (VolkovC50 37bfaa1, B60Volkov 42d2714, gBoundB60 hard/calc/d4/gen.py d69eb21).
+  - tests/check_integrands.c with outputs in tests/out/; runs/ (helios jobs); results/s01/ (every Sinc output);
+    calc/tau_table.py, calc/smallz.py; gen/b50eh.py (Eq. (ht), tested on a model).
+- Verified:
+  - point tests at z = 0.05, 1, 20: double against __float128, Furry pairs, both photon routings (at al = 1/2 and 0),
+    no Gamma(0), decay along rays;
+  - sincvec3 gives sinc3's sums to the last digit, 20 times faster;
+  - mirror partners (the line read backwards) give equal sums.
+- Decided: route A, in which the magnetic momentum leaves through the loop's own Coulomb vertex (al = 0). The prompt's
+  route B (q/2 at each Coulomb vertex) gives a wrong tau: B - A = 1/9 at z = 1 for each outer line position, and it
+  grows like z^-3/2 at small z. Reading: the four-dimensional sum over the six loop orders keeps a
+  non-gauge-invariant constant, which only route A's derivative removes. Say 'undo' to reverse.
+- Decided: lattice step 0.75 (0.5 for the CAB functions at small z) with the five functions of gen.py --mirror for
+  session 02's table.
+- Checks 1 and 2 (calc/smallz.py, output in results/s01/smallz.out):
+  - the outer position equals gBoundB50EH's exact series through z^(5/2) to 2e-8 for z <= 0.02;
+  - the middle position equals it to 2e-9 at z = 0.01;
+  - a free fit of the outer position alone gives K0 to 3e-7 and K1 to 5e-5.
+  So the normalization tau_d = -F_d/2 holds.
+- Messages with gBoundB50EH's session (gboundb50eh-47):
+  - It sent K0/2 for each outer leg, no sqrt(z) from the middle position, and a series through z^2.
+  - We sent that our tau lay below that series by 1.2e-4 at z = 0.01, and asked for its terms per line position.
+  - It replied that its z^2 term had lacked an ultrasoft region. Its corrected series, through z^(5/2) and per
+    position, agrees with ours.
+  - Our share of the difference: the middle position at h = 1.0 was off by 7e-5, not the 2e-5 we had told it.
+    Corrected in a second message.
+- Decided: the table's steps are 0.5 for the CAB functions and 0.75 for the ACB ones, not 0.75 for all as planned.
+  At these steps tau agrees with the series to 1e-8 at small z, and 0.5 for CAB costs little. Say 'undo' to reverse.
+- Decided: session 02's table was submitted to helios at the end of this session (29 Nov, 21:54 CET), so that
+  session 02 starts from the values:
+  - 8 jobs, 27062762-27062769;
+  - nodes t = n/2 from -5 to 7;
+  - details in HANDOFF.md, section 7.
+  Say 'undo' to reverse.
+- Fixed before any use: gen/b50eh.py would have summed the five functions of the nine-function header without their
+  mirror weights. It now takes each file's header from its name and checks every diagram index against the
+  header's .json.
+- for ac.bib: nothing. No citation was added.
+
 * 2026-11-29 Session 00: setup and plan (the audit session of gBoundB60)
 - Requests (Andrzej, 29 Nov 2026), after the audit had set up gBoundB50EH with a Kira route: "Mariusz has told me
   that he already has the constant. It took him only a few hours or less. Maybe we should avoid Kira and just

@@ -1,0 +1,151 @@
+% Section 01 of gBoundB50EH2: the integrands, the route of the magnetic momentum, the first Sinc values (29 Nov 2026).
+\session{01}{29 Nov 2026}{01sincIntegrands.md}
+  {The integrands of the 18 diagrams pass their point tests. The magnetic momentum must stay in the electron loop.
+  Sinc values of $\tau$ from $z=0.001$ to 100 agree with gBoundB50EH's exact small-$z$ series to $10^{-8}$, so
+  checks 1 and 2 pass. The table for $b_{50}^{\rm EH}$ is running.}
+  {9665a570-8385-4685-b374-ce9ad9991981}
+
+\section{Session 01, 29 November 2026: the integrands, the route of the magnetic momentum, and first Sinc values}
+\label{sec:s01}
+
+\subsection{The integrands and their point tests}
+
+\begin{itemize}
+\item \lead{The diagrams} (\texttt{gen/diagrams.py}). The line's Coulomb vertex sits before, between or after the two
+  photons (CAB, ACB, ABC), and the loop has six orders of its four vertices (M, its Coulomb vertex, two photons):
+  18 diagrams, 9 up to Furry, with sums in 6 dimensions (CAB, ABC) or 7 (ACB).
+\item \lead{The generator} (\texttt{gen/gen.py}) is the template's, with two Dirac traces, M on the loop, the
+  derivative in its momentum $q$, and the projector of gBoundB60's hard series. Its functions return
+  $\tau_d=-F_d/2$, with $F_d$ the template's amplitude in units of $(\alpha/4\pi)^2$, so that $\tau=\sum_d\tau_d$ is
+  the $\tau$ of Section~\ref{sec:hard}; checks 1 and 2 confirm the factor.
+\item \lead{Point tests} (\texttt{tests/check\_integrands.c}; outputs in \texttt{tests/out/}), 2000 random points per
+  diagram at $z=0.05$, 1 and 20 \stat{verified}:
+  \begin{itemize}
+  \item double precision agrees with \texttt{\_\_float128} to $10^{-11}$ or better;
+  \item Furry pairs agree to quad precision, and so do the two routings of the loop momentum ($k\leftrightarrow Q-k$);
+  \item no term has $\Gamma(0)$, since $D_{\rm exp}\ge1$ in every diagram.
+  \end{itemize}
+\item \lead{A mirror symmetry} \stat{verified}. The line read backwards, with the photons relabeled, maps CAB to ABC
+  and ACB to itself. Mirror partners give equal Sinc sums, to $10^{-15}$, at every $z$ computed. So five functions
+  suffice, with weights 2, 2, 2, 2 and 1 (\texttt{gen.py -{}-mirror}), and the most expensive one, ACB.MCBA, is not
+  needed.
+\end{itemize}
+
+\subsection{The route of the magnetic momentum}
+
+Each order of the four-photon loop diverges logarithmically. Where the divergence shows depends on how $q$ is routed:
+\begin{itemize}
+\item \lead{Route B} (the plan's: $-q/2$ out of each Coulomb vertex, as in gBoundB60's hard series). Here $q$ runs
+  through the photons and the line, and in every single loop order the summand stays constant along the ray where
+  the four loop parameters go to zero. The six orders of a line position cancel this point by point, so their sum
+  converges \stat{verified}.
+\item \lead{Route A} (all of $q$ out through the loop's Coulomb vertex). Here $q$ runs only through loop lines, and
+  every order converges by itself: all rays decay \stat{verified}. The plan's inference that each order converges
+  after the derivative holds for this route only.
+\end{itemize}
+The two routes disagree. For each outer line position, route B minus route A is $+0.1111111$ at $z=1$, which is
+$1/9$ to within the lattice error. The difference grows like $0.1\,z^{-3/2}$ at small $z$: at $z=0.1$ route B gives
+$+2.71$ for CAB, against $-0.63$ for route A, so route B can never approach $K_0/2$ \stat{verified}.
+
+\lead{Reading} \stat{inference}. In four dimensions the sum of the six loop orders leaves a finite constant tensor
+that is not gauge invariant; dimensional regularization leaves none. A constant has no $q$-derivative, so in route A,
+where $q$ never leaves the loop, it drops out. In route B the derivative also acts on the photons and the line, and
+there it multiplies the constant. The derivative of the Coulomb potentials, which route A omits, multiplies the
+amplitude with M at zero momentum; summed over the six orders, that amplitude vanishes in any gauge-invariant
+regularization, since the sum over insertions is a total derivative in the loop momentum. Route A passes checks 1
+and 2, route B fails check 1: route A is the production route.
+
+\subsection{Checks 1 and 2, and the normalization}
+
+\begin{itemize}
+\item \lead{Position by position} \stat{verified}. gBoundB50EH sent its exact series of each line position through
+  $z^{5/2}$ (\texttt{results/series\_small\_z.res}). Our values agree with it:
+  \begin{itemize}
+  \item the outer position (CAB, and its mirror image ABC) to $2\times10^{-8}$ from $z=0.001$ to 0.02, which is the
+    lattice error at $h=0.5$; above that, the difference grows like the series' next term, $z^3\ln z$
+    ($3\times10^{-6}$ at $z=0.1$);
+  \item the middle position (ACB) to $2\times10^{-9}$ at $z=0.01$, and to $1.3\times10^{-6}$ at 0.02, the size of
+    the series' next term; at $z=0.001$ the difference, $4\times10^{-7}$, is the lattice error at $h=0.75$
+    \stat{inference}.
+  \end{itemize}
+  This tests at once $K_0/2$ and $K_1/2$ in each outer position, the absence of $z^0$ and $z^{1/2}$ in the middle
+  one, the next six coefficients of each position, and the factor $\tau_d=-F_d/2$ with its sign. The two methods
+  share nothing but the Feynman rules (Sinc sums in four dimensions here, expansion by regions in dimensional
+  regularization there), and the agreement also confirms route A.
+\item \lead{Checks 1 and 2 from our values alone} \stat{verified}. The outer positions carry all of $K_0$ and $K_1$.
+  A fit of the outer position alone, with all eight terms of the series through $z^{5/2}$ free, uses 15 values at
+  $h=0.5$ with $z\le0.5$. It gives $K_0=-1.5881707$, which is $b_{40}^{\rm EH}$ to $3\times10^{-7}$ (relative), and
+  $K_1=1.02346$, which is $14\pi^2/135$ to $5\times10^{-5}$ (\texttt{calc/smallz.py}).
+\end{itemize}
+
+\subsection{Cost and lattice step}
+
+\begin{itemize}
+\item \lead{sincvec3} (AVX-512, 64 cores of helios, \texttt{-e 1e-14 -m 9}) gives sinc3's sums to the last digit,
+  20 times faster \stat{verified}. Time per function and $z$:
+  \begin{itemize}
+  \item 6 dimensions: 1.6, 4, 10 and 49\,s at $h=1.5$, 1.0, 0.75 and 0.5;
+  \item 7 dimensions: ACB.MCAB 40, 145 and 390\,s at $h=1.5$, 1.0 and 0.75; ACB.MACB 23, 80 and 215\,s.
+  \end{itemize}
+  A node of the table, with the CAB functions at $h=0.5$ and the ACB functions at 0.75, takes about 13 minutes on
+  64 cores, and 17 with the coarser steps for the error estimate.
+\item \lead{Convergence} in $h$ \stat{verified, from successive steps}. The relative error of a function is about
+  $10^{-3}$ at $h=1.5$, $2\times10^{-6}$ at 1.0, and $4\times10^{-9}$ at 0.75. At small $z$ the CAB functions are of
+  order $3/z$ and cancel to $K_0/2$, so their absolute errors grow like $1/z$: at $z=0.02$ the CAB sum is off by
+  $6\times10^{-4}$ at $h=1.0$ and by $2\times10^{-6}$ at 0.75. The ACB functions, of order 1 to 10, are good to
+  $10^{-8}$ at $h=0.75$ and $z=0.01$. So the table takes $h=0.5$ for CAB and 0.75 for ACB. The step 1.5, which
+  sufficed for $B_{50}$ at $z=1$, is useless below $z=0.2$ here.
+\end{itemize}
+
+\subsection{\texorpdfstring{$\tau(z)$}{tau(z)} from 0.001 to 100}
+
+\begin{center}
+\begin{tabular}{rr@{\hspace{3em}}rr}
+\toprule
+$z$ & $\tau(z)$ & $z$ & $\tau(z)$ \\
+\midrule
+0.001 & $-1.556686$ & 2   & $-0.529297$ \\
+0.01  & $-1.491742$ & 5   & $-0.255556$ \\
+0.1   & $-1.297798$ & 20  & $-0.049193$ \\
+1     & $-0.763148$ & 100 & $-0.004059$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+Route A, with the CAB functions at $h=0.5$ and the ACB functions at 0.75 (1.0 at $z=20$ and 100). The errors are
+below $10^{-6}$: verified against the series for $z\le0.1$, and estimated from successive steps above
+(\texttt{results/s01/smallz.out}). $\tau$ falls from $K_0=-1.588$ at $z=0$ to about half of it at $z=1$, and at
+large $z$ like $z^{-2}$ times a quadratic in $\ln z$, gBoundB50EH's form \stat{verified}: from $z=20$ to 100 it drops
+by a factor of 12, between the factors 11 of $z^{-2}\ln^2z$ and 16 of $z^{-2}\ln z$.
+
+\subsection{For Andrzej}
+
+\begin{itemize}
+\item The plan's symmetric routing of $q$ gives a wrong $\tau$ here, wrong without bound at small $z$; all of $q$
+  must leave through the loop's own Coulomb vertex. The cause is the familiar one of photon--photon scattering: in
+  four dimensions the sum over orders, though finite, carries a gauge-violating constant. gBoundB60's hard series has
+  no closed loop, so its symmetric routing is not affected \stat{inference}.
+\item The integrands, the route of $q$ and the normalization are settled: at small $z$ the Sinc values and
+  gBoundB50EH's exact series agree position by position to $10^{-8}$. What remains is the table and the integral of
+  Eq.~\eqref{eq:ht}. The table has been running on helios since 21:54 CET on 29 November: 24 nodes from $z=0.007$ to
+  1100, in eight jobs of about an hour each. Session 02 integrates it. The lattice and the joins with the series
+  should leave an error near $10^{-5}$ in $b_{50}^{\rm EH}$ \stat{estimate}, far below the target of $10^{-3}$.
+\item Our first comparison with gBoundB50EH's series differed by $1.2\times10^{-4}$ at $z=0.01$, and both sides
+  had an error. Our middle position at $h=1.0$ was off by $7\times10^{-5}$, more than we had estimated. The series'
+  $z^2$ term lacked an ultrasoft region (one photon with momentum about $Q^2/m$), which gBoundB50EH has since added
+  \stat{summary}.
+\end{itemize}
+
+\lead{Connections.} VolkovC50/B50 is the template: its generator, conventions and checks. B60Volkov's sincvec3 is again
+20 times faster than sinc3. gBoundB60's hard series supplied M and the projector, and its paper (\texttt{b63.tex},
+Eq.~(rest)) will take the result. gBoundB50EH's split of $K_0$ and $K_1$ among the line positions, which it derived
+exactly, is confirmed here by numbers.
+
+\lead{Files.}
+\begin{itemize}
+\item \texttt{gen/}: \texttt{diagrams.py}, \texttt{gen.py}, the headers \texttt{integrands\_al0.h} and
+  \texttt{integrands\_al0m.h} (route A) and \texttt{integrands\_al12sum.h} (route B, kept for the record),
+  \texttt{sinc3.c} and \texttt{sincvec3.cc} (B60's, with the diagram names changed), \texttt{b50eh.py} (Eq.~(ht),
+  tested on a model), and \texttt{README.md} with the sources and their commits.
+\item \texttt{tests/}: \texttt{check\_integrands.c} and its outputs; \texttt{runs/}: the job scripts;
+  \texttt{results/s01/}: every Sinc output of this session; \texttt{calc/smallz.py}: checks 1 and 2 from them.
+\end{itemize}

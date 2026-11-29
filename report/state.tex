@@ -4,12 +4,18 @@ electron loop and two photons go to the bound electron, at order $(\alpha/\pi)^2
 Mariusz Puchalski has a value, and ours is a blind check of it. In silicon each unit of $b_{50}^{\rm EH}$ is worth half
 the uncertainty of the comparison with experiment.
 
-\lead{Done.} The plan (Section~00, 29 November 2026). The hard part $\tau(z)$ is computed by Sinc sums at fixed
-Coulomb momentum, as VolkovC50 computed $B_{50}$, and then integrated over $\ln z$. The series at both ends and the
-exact checks come from the sister project gBoundB50EH. Nothing has been computed here yet.
+\lead{Done.} The plan (Section~00). Session~01 (Section~\ref{sec:s01}):
+\begin{itemize}
+\item the integrands of the 18 diagrams, tested point by point;
+\item the route of the magnetic momentum, which must stay in the electron loop (the plan's symmetric route is wrong);
+\item Sinc values of $\tau(z)$ from $z=0.001$ to 100, which agree with gBoundB50EH's exact small-$z$ series position
+  by position (checks 1 and 2, and the normalization).
+\end{itemize}
 
-\lead{Next.} Session 01 (\texttt{prompts/01sincIntegrands.md}): the integrands of the 18 diagrams, their point-by-point
-tests and their normalization, and the first Sinc values at $z=1$ and at small $z$, where checks 1 and 2 show up.
+\lead{Next.} Session 02 (\texttt{prompts/02sincTable.md}) collects the Sinc table, 24 nodes from $z=0.007$ to 1100,
+which has been running on helios since 29 November, 21:54 CET. It then computes Eq.~\eqref{eq:ht} with the series and
+$b_{50}^{\rm EH}$ with its error budget, and delivers the number to gBoundB60.
 
-\lead{Remains.} The Sinc table, the integral with gBoundB50EH's series and the result (session 02); if needed, the
-precision and the delivery to gBoundB60 (session 03). Two to three sessions, one to two days.
+\lead{Remains.} Session 02 gives the result, expected with an error near $10^{-5}$ \stat{estimate}. A short
+session 03 may confirm the lattice error with a finer step and compare with gBoundB50EH's large-$z$ series. That is
+one or two sessions, the first about half a day.

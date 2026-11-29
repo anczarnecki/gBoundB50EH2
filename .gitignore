@@ -7,3 +7,9 @@ scratch/
 *.str
 __pycache__/
 .DS_Store
+# gen.py by-products: FORM's work folder, the test headers (rebuilt by the commands of gen/README.md, about 40 s
+# each) and the vector headers of vecify.py (made on helios by runs/build_vec.sh)
+gen/form/
+gen/integrands_all*.h
+gen/integrands_all*.json
+gen/*_g.h

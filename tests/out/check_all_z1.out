@@ -1,0 +1,25 @@
+# check_integrands z=1, points in [-4,4]^dim, high precision: __float128
+# diag name dim | double-hp: max rel, max rel/noise | Furry: partner max rel | header2: max rel | worst ray slope (dir)
+ 0 Cab|MCab   6 | 3.3e-13 8.8e+00 | 5 2.0e-30 | 7.4e-31 | -0.00 (0,-1,-1,-1,-1,0)  <- no decay
+ 1 Cab|MCba   6 | 2.5e-13 7.9e+00 | 3 4.7e-31 | 7.8e-31 | +0.00 (0,-1,-1,-1,-1,0)  <- no decay
+ 2 Cab|MaCb   6 | 1.6e-13 8.3e+00 | 4 1.0e-31 | 3.1e-31 | +0.00 (0,-1,-1,-1,-1,0)  <- no decay
+ 3 Cab|MabC   6 | 5.3e-13 1.1e+01 | 1 1.1e-30 | 7.6e-31 | +0.00 (0,-1,-1,-1,-1,0)  <- no decay
+ 4 Cab|MbCa   6 | 3.2e-14 8.0e+00 | 2 2.3e-32 | 3.1e-32 | +0.00 (0,-1,-1,-1,-1,0)  <- no decay
+ 5 Cab|MbaC   6 | 8.1e-13 1.3e+01 | 0 4.0e-31 | 3.3e-31 | -0.00 (0,-1,-1,-1,-1,0)  <- no decay
+ 6 aCb|MCab   7 | 1.0e-12 1.8e+01 | 11 6.0e-31 | 1.1e-30 | +0.00 (0,-1,-1,-1,-1,0,0)  <- no decay
+ 7 aCb|MCba   7 | 6.8e-13 5.0e+01 | 9 4.7e-30 | 7.2e-30 | +0.00 (0,-1,-1,-1,-1,0,0)  <- no decay
+ 8 aCb|MaCb   7 | 2.7e-13 1.3e+01 | 10 2.0e-31 | 1.8e-31 | -0.00 (0,-1,-1,-1,-1,0,0)  <- no decay
+ 9 aCb|MabC   7 | 2.2e-13 3.4e+01 | 7 7.2e-31 | 5.7e-31 | +0.00 (0,-1,-1,-1,-1,0,0)  <- no decay
+10 aCb|MbCa   7 | 1.5e-13 1.0e+01 | 8 2.0e-31 | 4.1e-32 | -0.00 (0,-1,-1,-1,-1,0,0)  <- no decay
+11 aCb|MbaC   7 | 5.6e-13 1.9e+01 | 6 2.4e-30 | 2.4e-30 | +0.00 (0,-1,-1,-1,-1,0,0)  <- no decay
+12 abC|MCab   6 | 2.2e-13 1.2e+01 | 17 2.2e-30 | 2.9e-31 | +0.00 (0,-1,-1,-1,-1,0)  <- no decay
+13 abC|MCba   6 | 3.1e-12 1.4e+02 | 15 4.5e-30 | 1.7e-30 | -0.00 (0,-1,-1,-1,-1,0)  <- no decay
+14 abC|MaCb   6 | 2.5e-13 7.1e+00 | 16 3.1e-32 | 7.4e-32 | +0.00 (0,-1,-1,-1,-1,0)  <- no decay
+15 abC|MabC   6 | 6.9e-12 1.6e+01 | 13 2.0e-30 | 1.0e-30 | -0.00 (0,-1,-1,-1,-1,0)  <- no decay
+16 abC|MbCa   6 | 1.0e-13 6.6e+00 | 14 1.5e-31 | 9.1e-32 | +0.00 (0,-1,-1,-1,-1,0)  <- no decay
+17 abC|MbaC   6 | 2.1e-12 1.2e+01 | 12 4.7e-30 | 4.4e-30 | +0.00 (0,-1,-1,-1,-1,0)  <- no decay
+# FAIL: some ray does not decay
+# sums over the loop orders of each line word: worst ray slope (dir)
+   Cab (6 loop orders): -0.86 (0.29,-0.44,-0.47,-0.35,-0.58,0.19)
+   aCb (6 loop orders): -1.00 (1,0,0,0,0,0,0)
+   abC (6 loop orders): -1.00 (0,-1,-1,-1,-1,0)
