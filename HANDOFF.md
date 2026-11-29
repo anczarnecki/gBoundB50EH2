@@ -6,9 +6,9 @@ where to resume. The audit session of gBoundB60 wrote the first version on 29 No
 
 ## 0. Resume point
 
-Session 02 starts with `prompts/02sincTable.md`: first the open point of section 7, then the Sinc table on nodes in
-t = ln z (route A), Eq. (ht) and b50(EH). Session 01 (29 Nov 2026) left the integrands, their tests, route A and
-Sinc values from z = 0.001 to 100 (section 7).
+The number is done: b50(EH) = −0.769918(1) (session 02, 29 Nov 2026; section 8, `results/b50EH.md`, report
+Section 02). Session 03 (`prompts/03comparison.md`) runs only when Andrzej gives Mariusz's value for the blind
+comparison, or asks for a text for gBoundB60's paper.
 
 ## 1. The goal and the formulas that end the project
 
@@ -102,3 +102,32 @@ For 1S, Δg = (α/π)²(Zα)⁵ [b51 L + b50(EH)], with L = ln(Zα)⁻²; the di
 - Resume (session 02):
   - `rsync -a plganczarnecki@helios.cyfronet.pl:/net/scratch/hscra/plgrid/plganczarnecki/gBoundB50EH2/results/ results/s01/`;
   - `cd ~/gitProjects/gBoundB50EH2/gen && python3 b50eh.py ~/gitProjects/gBoundB50EH/results/series_small_z.res none -5 7 0.5 ../results/s01/s01v_al0_*.out`.
+
+## 8. Session 02 (29 Nov 2026): the table and b50(EH)
+
+- Result: b50(EH) = −0.769918(1), h = 0.8977472(4), with L = ln (Zα)⁻² and b51 = 56π/135
+  (`python3 calc/budget.py results/s01/s01v_al0_*.out`, about 10 s). By position: outer two +0.193 (with the
+  constants of Eq. (b50)), middle −0.963.
+- Inputs: the table (helios jobs 27062762–27062769, all completed; nodes t = −5..7 step 0.5), the check runs
+  (27064142–27064148: ACB at h = 0.5 and CAB at 0.375 at t = −4, −3, −1.5, 0, 2, 4.5), all in `results/s01/`;
+  gBoundB50EH's `series_small_z.res` (through z³) and `series_large_z.res` (z⁻² term, its commit 98cb559).
+- Central choice: series for t < −3, table for −3 ≤ t ≤ 7, the exact z⁻² term above; trapezoid step 0.5.
+- Verified:
+  - every output row's S(2h) equals a direct run at 2h to 4e-12, so each part has four steps;
+  - the Sinc error falls like exp(−c/h), c = 16 to 19; ACB at h = 0.75 errs by −4e-7 at z = 0.007, −1e-13 at
+    z = 1100 (extrapolated); CAB at h = 0.5 below 1e-10 (pruning level: h = 0.375 differs by 3e-11 to 6e-11);
+  - outer position minus tauO = −0.020 z^(7/2) at t ≤ −2.5 (the series' next term), the same at h = 0.5 and 0.375;
+  - table minus the z⁻² term ≈ z⁻³ (24 ln² z − 24 ln z − 35) for z ≥ 150; −1.26% of the z⁻² term at z = 1100;
+  - b50eh.py: the per-position split sums to the total.
+- Error budget (linear sum): lattice 6e-7 (extrapolated; the bound |S(h) − S(next h)| gives 1e-4), series
+  truncation 3e-7 (measured at t = −3: Sinc − series = +0.011 z^(7/2)), trapezoid 2e-7, tail 1e-7. Joins: ta = −5
+  instead of −3 changes b50 by −3.5e-6, the ACB lattice error at small z.
+- Check runs (ACB h = 0.5): the error of ACB at h = 0.75 is −1.8e-7, −1.2e-7, −3.7e-8, −3.3e-9, −1.8e-10 at
+  t = −4, −3, −1.5, 0, 2, i.e. 0.5 to 1.2 times its extrapolation (conservative at small z). F7f (t = 4.5) was still
+  running at the commit; its extrapolated error is 3e-12, so it changes nothing.
+- Code: `gen/b50eh.py` has compute() and the tail models none, noneL2, fit3 besides a series file;
+  `calc/table_check.py` (lattice errors, check runs, smoothness, both ends) and `calc/budget.py` (the number and its
+  budget) are new.
+- Delivered: gBoundB60's L session (gboundb60low-05), by message. gBoundB50EH had no live session at the end, so
+  its note is `results/TO_gBoundB50EH.md`.
+

@@ -18,7 +18,7 @@ over its functions; in a file of the nine, a missing mirror partner is taken equ
 Series files: VolkovC50/B50/expand/assemble.py's format, 'L tau = ( ... );', in the symbols sz = sqrt(z), z (or zc),
 Lz = ln z, Pi, z3, z5, ln2.
 
-usage: b50eh.py small.res large.res|none ta tb ht sinc.out [sinc.out ...]
+usage: b50eh.py small.res large.res|none|noneL2|fit3 ta tb ht sinc.out [sinc.out ...]   (tail_func: the tail models)
        b50eh.py --test      Eq. (ht) by the trapezoid sum against mpmath's quadrature, on a model tau
 """
 import json
@@ -142,32 +142,62 @@ def test():
     print('ok' if ok else 'FAIL')
 
 
+def tail_func(sinc, nb, ht, large):
+    """tau above the last Sinc node t_b = nb ht: gBoundB50EH's large-z series (a file), or a model matched to the
+    Sinc table (an estimate; gBoundB50EH's leading power is z^-2 times a quadratic in ln z):
+      none    c z^-2, matched at t_b;
+      noneL2  c z^-2 (ln z / ln z_b)^2, matched at t_b;
+      fit3    z^-2 (a + b ln z + c ln^2 z), fitted to the nodes t_b - 2 ht, t_b - ht, t_b."""
+    zb = mp.e ** (nb * ht)
+    if large == 'none':
+        c = sinc[nb][0] * zb ** 2
+        return lambda z: c / z ** 2, f'tau = c z^-2 above t = {nb * ht:g}, matched there (an estimate)'
+    if large == 'noneL2':
+        c = sinc[nb][0] * zb ** 2 / mp.log(zb) ** 2
+        return (lambda z: c * mp.log(z) ** 2 / z ** 2,
+                f'tau = c z^-2 (ln z/ln z_b)^2 above t = {nb * ht:g}, matched there (an estimate)')
+    if large == 'fit3':
+        ns = (nb - 2, nb - 1, nb)
+        A = mp.matrix([[1, n * ht, (n * ht) ** 2] for n in ns])
+        y = mp.matrix([sinc[n][0] * mp.e ** (2 * n * ht) for n in ns])
+        a, b, c = mp.lu_solve(A, y)
+        return (lambda z: (a + b * mp.log(z) + c * mp.log(z) ** 2) / z ** 2,
+                f'tau = z^-2 (a + b ln z + c ln^2 z) above t = {nb * ht:g}, fitted to the last three nodes '
+                f'(a = {mp.nstr(a, 5)}, b = {mp.nstr(b, 5)}, c = {mp.nstr(c, 5)}; an estimate)')
+    return series_func(load_series(large)), f'tau = the large-z series of {large} above t = {nb * ht:g}'
+
+
+def compute(ms, sinc, ta, tb, ht, large='none', step=1):
+    """Eq. (ht) and Eq. (b50) from the small-z series ms (load_series), the Sinc table (read_sinc) on the nodes
+    ta <= t <= tb, and the tail above tb (tail_func).  Returns a dict: h, b50, K0, K1, na, nb, the functions fs (small
+    z), fl (large z) and tau_of_n, and the note on the tail."""
+    m0 = {(a, b): c for a, b, c in ms}
+    K0, K1 = m0.get((0, 0), mp.mpf(0)), m0.get((sp.Rational(1, 2), 0), mp.mpf(0))
+    assert (0, 1) not in m0, 'a ln z term at z^0'
+    fs = series_func(ms)
+    na, nb = int(mp.ceil(ta / ht - 1e-9)), int(mp.floor(tb / ht + 1e-9))
+    missing = [n for n in range(na, nb + 1) if n not in sinc]
+    assert not missing, f'Sinc nodes missing at t = {[n * ht for n in missing]}'
+    fl, note = tail_func(sinc, nb, ht, large)
+    tau_of_n = lambda n: fs(mp.e ** (n * ht)) if n < na else (fl(mp.e ** (n * ht)) if n > nb else sinc[n][0])
+    h = eq_ht(tau_of_n, ht, K0, K1, int(-90 / ht), int(60 / ht), step)
+    return dict(h=h, b50=B51 * (2 * h - 1 - 2 * mp.log(2)), K0=K0, K1=K1, na=na, nb=nb, fs=fs, fl=fl,
+                tau_of_n=tau_of_n, note=note)
+
+
 def main():
     if sys.argv[1:] == ['--test']:
         return test()
     small, large, ta, tb, ht = sys.argv[1], sys.argv[2], float(sys.argv[3]), float(sys.argv[4]), float(sys.argv[5])
     ms = load_series(small)
-    m0 = {(a, b): c for a, b, c in ms}
-    K0, K1 = m0.get((0, 0), mp.mpf(0)), m0.get((sp.Rational(1, 2), 0), mp.mpf(0))
-    assert (0, 1) not in m0, 'a ln z term at z^0'
-    fs = series_func(ms)
     sinc = read_sinc(sys.argv[6:], ht)
-    na, nb = int(mp.ceil(ta / ht - 1e-9)), int(mp.floor(tb / ht + 1e-9))
-    missing = [n for n in range(na, nb + 1) if n not in sinc]
-    assert not missing, f'Sinc nodes missing at t = {[n * ht for n in missing]}'
-    if large == 'none':
-        tb_tau = sinc[nb][0]
-        fl = lambda z: tb_tau * (mp.e ** (nb * ht) / z) ** 2
-        print(f'# no large-z series: tau = c z^-2 above t = {nb * ht:g}, matched there (an estimate)')
-    else:
-        fl = series_func(load_series(large))
-    tau_of_n = lambda n: fs(mp.e ** (n * ht)) if n < na else (fl(mp.e ** (n * ht)) if n > nb else sinc[n][0])
-    nlo, nhi = int(-90 / ht), int(60 / ht)
-    h = eq_ht(tau_of_n, ht, K0, K1, nlo, nhi)
-    b50 = B51 * (2 * h - 1 - 2 * mp.log(2))
+    r = compute(ms, sinc, ta, tb, ht, large)
+    r2 = compute(ms, sinc, ta, tb, ht, large, step=2)
+    h, b50, K0, K1, na, nb, fs, fl = (r[k] for k in ('h', 'b50', 'K0', 'K1', 'na', 'nb', 'fs', 'fl'))
+    print(f'# {r["note"]}')
     print(f'K0 = {mp.nstr(K0, 12)}, K1 = {mp.nstr(K1, 12)}; Sinc nodes t = {na * ht:g} .. {nb * ht:g}, step {ht:g}')
     print(f'h = {mp.nstr(h, 12)},  b50(EH) = b51 (2h - 1 - 2 ln 2) = {mp.nstr(b50, 12)}')
-    print(f'  trapezoid with step 2 ht changes b50 by {mp.nstr(B51 * 2 * (eq_ht(tau_of_n, ht, K0, K1, nlo, nhi, 2) - h), 3)}')
+    print(f'  trapezoid with step 2 ht changes b50 by {mp.nstr(r2["b50"] - b50, 3)}')
     print('  node    t        z     tau(Sinc)      lattice err  h     small-z series - Sinc   large-z - Sinc   '
           'weight in b50')
     lat = mp.mpf(0)
