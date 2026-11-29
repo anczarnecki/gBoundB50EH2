@@ -1,0 +1,367 @@
+                                                                                                     Alberta Thy 2-20, SI-HEP-2020-21, P3H-20-042, CERN-TH-2020-137
+
+                                           Logarithmically enhanced Euler–Heisenberg Lagrangian contribution to the electron
+                                                                         gyromagnetic factor
+
+                                                                              Andrzej Czarnecki,1 Jan Piclum,2 and Robert Szafron3, ∗
+                                                              1
+                                                                  Department of Physics, University of Alberta, Edmonton, Alberta, Canada T6G 2E1
+                                                2
+                                                    Theoretische Physik 1, Naturwissenschaftlich-Technische Fakultät, Universität Siegen, 57068 Siegen, Germany
+                                                                       3
+                                                                           Theoretical Physics Department, CERN, 1211 Geneva 23, Switzerland
+                                                            Contrary to what was previously believed, two-loop radiative corrections to the g-factor of an
+                                                         electron bound in a hydrogen-like ion at O α2 (Zα)5 exhibit logarithmic enhancement. This
+                                                         previously unknown contribution is due to a long-distance light-by-light scattering amplitude.
+                                                         Taking an effective field theory approach, and using the Euler–Heisenberg Lagrangian, we find
+                                                                     2
+                                                         ∆g = − α       (Zα)5 56π ln Zα.
+
+
+
+
+arXiv:2008.07550v1 [hep-ph] 17 Aug 2020
+                                                                   π          135
+
+
+
+
+                                          The gyromagnetic factor g describes the proportionality            This structure mirrors the expansion of atomic energy
+                                          of a particle’s magnetic moment µ to its spin s,                   levels (Lamb shift [13]) and so far it has been found that
+                                                                        e                                    if a logarithm is present in one observable in a given
+                                                                 µ=g       s,                   (1)          order, it is also present in the other. This rule is very
+                                                                       2m
+                                          where e is the particle’s charge, m its mass, and we use           important because the Lamb shift is better understood
+                                          units c = ~ = 1. Boldface letters denote usual vectors.            theoretically than the g factor. Measurements with ions
+                                                                                                             of various Z have been used to fit unknown coefficients
+                                          We consider the electron, for which Dirac’s theory pre-            in Eq. (2) [3] to extract the electron mass.
+                                          dicts g = 2. This value is corrected at the per mille level
+                                          by the electron’s self-interactions, at present known to           Here we find the first exception from this rule: in the
+                                          the fifth order in the fine structure constant α ≃ 1/137           Lamb shift the coefficient corresponding to b51 vanishes,
+                                          [1, 2].                                                            whereas we find that
+                                          Larger corrections can arise from the electron’s interac-                                         28π
+                                                                                                                                    b51 =       .                   (3)
+                                          tion with its environment. The simplest such influence                                            135
+                                          is the Coulomb field of the nucleus to which the elec-
+                                                                                                             In principle, logarithmic effects can always be calculated
+                                          tron is bound. These binding corrections are reviewed in
+                                                                                                             in at least two ways. The argument Zα is really a ratio
+                                          Ref. [3]. Full numerical evaluation of two-loop self-energy
+                                                                                                             of two distance scales, for example, the large Bohr radius
+                                          diagrams is under way [4] and first results for a class of
+                                                                                                             and the small electron Compton wavelength. One can
+                                          diagrams are already available [5, 6].
+                                                                                                             calculate only the long-distance or short-distance part. In
+                                          These calculations are of great metrological interest, be-         both cases one finds the same magnitude of logarithmic
+                                          cause the electron mass (m in Eq. (1)) is best determined          divergence.
+                                          with an ion in a Penning trap, rather than by trap-
+                                                                                                             In the present case, we did both, to be sure that the
+                                          ping an electron alone (binding to a nucleus greatly de-
+                                                                                                             logarithmic contribution really exists. Below we briefly
+                                          creases errors caused by the electron’s thermal motion).
+                                                                                                             outline both parts of the calculation. We leave for the
+                                          In the future, a competitive value of the fine structure
+                                                                                                             future work the evaluation of the non-logarithmic part,
+                                          constant may also be obtained from such measurements
+                                                                                                             together with providing further technical details of the
+                                          [7–9], complementary to atom interference [10] and the
+                                                                                                             computation.
+                                          free-electron g − 2 [11]. The potential of the bound g-
+                                          factor to constrain scenarios beyond the Standard Model
+                                          is discussed in Ref. [12].
+                                          Neglecting nuclear structure corrections, g can be ex-
+                                          pressed in a double series in powers of α/π (self-                                                         B
+                                          interactions) and in powers and logarithms of Zα (in-
+                                          teractions with the nucleus). With L = − ln(Zα)2 ,
+                                                                               ∞
+                                                   2h       p           i α X
+                                                                                           i
+                                               g=      1 + 2 1 − (Zα)2 +           aij (Zα) Lj
+                                                   3                       π i,j=0
+                                                                                                             FIG. 1. An LBL loop contributing to α2 corrections to the
+                                                    α 2 ∞
+                                                          X                     
+                                                                                 α 3                         bound electron g-factor. The thick double line denotes the
+                                                                      i j
+                                                +             bij (Zα) L + O             .     (2)           nucleus. Thin solid lines are electrons and wavy lines are
+                                                     π i,j=0                      π                          photons, including the external magnetic field B.
+                                                                                                                       2
+
+The new logarithmic contribution is an effect of the vir-      NRQED is still complicated and contains modes with a
+tual light-by-light scattering (LBL). It arises through the    range of energy scales. In the second step, one integrates
+coupling of four photons induced by their interaction with     out soft modes whose momenta scale as mv, and poten-
+a virtual charged particle such as an electron. Figure 1       tial photons with energy E ∼ mv 2 and three-momentum
+provides an example, where the Coulomb field of the nu-        p ∼ mv. The resulting theory is called potential-NRQED
+cleus couples to an external magnetic field, and two pho-      (PNRQED) [29–31]. It contains instantaneous, non-local
+tons are interacting with the bound electron, thus chang-      interactions between the electron and the nucleus, the
+ing the electron’s g-factor and modifying its response to      so-called potentials.
+the magnetic field.
+                                                               The leading one is the Coulomb potential responsible for
+LBL was first predicted by Heisenberg and Euler [14,           the binding and described by the operator
+15] and by Weisskopf [16] who determined corrections to               ˆ                         
+Maxwell’s Lagrangian   of the electromagnetic field L =                   3
+                                                                             †              Zα  † 
+1
+                                                                         d r χe χe (x + r) −        N N (x),        (5)
+                                                                                               r
+     2     2
+             
+2  E   − B     ,
+                 α2 h          2            2
+                                               i               where χe is the non-relativistic electron field, and N is
+       LEH = 4 c1 E 2 − B 2 + c2 (E · B) ,           (4)       the nucleus field. Other potentials are treated as pertur-
+                 m
+            2              14                                  bations.
+with c1 = 45  and c2 = 45     . While L leads to linear
+Maxwell’s equations, LEH introduces non-linear effects.        To compute the contribution of the E-H interaction to the
+Nowadays, this classic result is often the first non-trivial   bound electron g-factor, we have to generalise potentials
+example encountered by students learning effective field       to include spin-dependent interactions with an external
+theory methods.                                                magnetic field. The two-step EFT approach has been
+                                                               successfully used to compute spin-independent observ-
+Searches for effects of LEH have so far been in vain [17].
+                                                               ables before. Technical details can be found in Ref. [32]
+Observed non-linear effects arise either from interactions
+                                                               (see also [33–38]).
+with matter (non-linear optics) or from high-energy pro-
+cesses with photon momenta much larger than the elec-          LBL scattering first contributes
+                                                                                                to the bound electron
+tron mass, beyond the validity of LEH . For example, pho-      g-factor at O α(Zα)5 [39] and O α2 (Zα)4 [40]. In
+ton splitting γN → γγN has been measured [18] (see [19]        both these cases, the LBL scattering was a part of a
+for a theoretical review). A related process is Delbrück      short-distance correction to the bound electron g-factor.
+scattering γN → γN [20]. The high-energy LBL scatter-          Here we focus on the former type of diagrams, where two
+ing has been observed in ultraperipheral heavy-ion colli-      photons are attached to the electron line.
+sions [21].                                                    We start by analysing the diagram in Figure 1. The case
+The LEH effect described in this paper likely has the best     where both loops are hard was discussed in [40]. In that
+chance of being experimentally accessible.                     case, the loops collapse to a point in NRQED, where the
+                                                               diagram is represented by an effective operator with two
+It often happens with bound state radiative corrections
+                                                               photon fields. This operator is then matched on the effec-
+that a single Feynman diagram contributes to different
+                                                               tive spin-dependent potential. Here we consider a situa-
+orders in the perturbative expansion. To disentangle cor-
+                                                               tion where only the fermionic loop is hard, while the sec-
+rections of different orders, it is convenient to use the
+                                                               ond loop is soft. This means that only the LBL fermionic
+expansion by regions [22–26]. Once the relevant modes
+                                                               loop is a short-distance phenomenon, while photons are
+are identified, a systematic expansion can be achieved by
+                                                               part of the long-distance physics. The hard matching
+setting up an effective field theory (EFT) whose opera-
+                                                               leads to the E-H Lagrangian in Eq. (4). The soft loop
+tors capture the low-energy physics, while the so-called
+                                                               in the QED diagram is now represented in NRQED by a
+matching coefficients contain information about short-
+                                                               time-ordered product of the E-H Lagrangian
+distance phenomena.
+                                                                       ˆ     ˆ      ˆ
+In bound-state quantum electrodynamics (QED), the rel-              1
+                                                                         d4 x d4 y d4 zT [LI (x), LI (y), LEH (z)] ,  (6)
+evant EFT is obtained in a two-step process. First, we              3!
+integrate out the hard modes, i.e. momenta of the order
+                                                               with the interaction Lagrangian containing the leading
+of electron mass m. The resulting theory is known as
+                                                               Coulomb interaction and a Pauli interaction
+non-relativistic QED (NRQED), introduced by Caswell
+                                                                                                    
+and Lepage [27]. The NRQED Lagrangian is organised                               †             σ·B
+in powers of the electron’s velocity (in an ion with the                  LI = χe −eA0 + cF e           χe .      (7)
+                                                                                                 2m
+atomic number Z, that velocity is v ∼ Zα), or inverse
+                                                                              α
+powers of electron mass [28]. The EulerHeisenberg (E-          Here cF = 1 + 2π + O(α2 ) and σ is a vector composed of
+H) Lagrangian LEH is part of the NRQED Lagrangian              Pauli matrices. The NRQED diagram representing the
+and contributes at O(v 4 ).                                    time-ordered product (6) is depicted in Figure 2.
+                                                                                                                          3
+
+To perform the second matching step, we compute the
+amplitude for the diagram shown in Figure 2; it reads
+                                                                                         B                                B
+                    α2 Ze3 Qi Qj †
+              ic2 cF 4          χ̂ σj χ̂e Bi ,          (8)
+                    m 32m |Q| e
+
+with Q representing the momentum transfer between
+the electron and the nucleus, and the external magnetic        FIG. 3. The high-energy correction to the diagram in Figure
+field B that carries zero momentum. χ̂e denotes non-           1 arises from an additional hard photon exchanged between
+relativistic electron spinors.                                 the electron and the nucleus. Two examples are shown. Other
+                                                               diagrams are found by permuting photons coupled to each
+                                                               electron line. The diagram on the right does not contribute
+                                                               to the divergent part in Eq. (13).
+                                                                                              .
+                                        B
+                                                               the diagrams related to the left diagram in Figure 3 con-
+                                                               tribute to the divergent part. In this short distance part
+                                                               of the correction all loop momenta have a hard scaling
+                                                               (∼ m). Ref. [41] explains the theory of the high-energy
+                                                               contribution to the bound g-factor at O((Zα)5 ).
+FIG. 2. NRQED diagram corresponding to Figure 1 with the
+Euler–Heisenberg Lagrangian insertion replacing the electron   In the short distance calculation we proceed as in our
+loop.                                                          previous calculations [42, 43]. All three-loop integrals
+                                                               are reduced to a small set of master integrals with the
+We drop the part of the amplitude that does not con-           so-called Laporta algorithm [44, 45] implemented in the
+tribute in s-states and, after a Fourier transform, we find    program FIRE [46]. Even though we are dealing with di-
+the spin-dependent correction to the PNRQED potential,         agrams that do not contribute to the Lamb shift, almost
+    ˆ                                                        all master integrals are the same as before, and their re-
+               σ · Bext                                        sults can be found in [42]. The reason is that master
+  e d3 r χ†e            χe (x + r) δV (r) N † N (x), (9)
+                                                
+                 2m                                            integrals correspond to scalar diagrams, where some of
+                                                               the lines are absent. In most cases, one can transform
+with                                                           these master integrals into known ones.
+                                α2 Zα π                        However, there is one new master integral,
+              δV (r) = −c2 cF                .         (10)           ˆ
+                                π 2 (mr)4 12                                        dD k1 dD k2 dD k3 δ(k20 )
+                                                                         k1 (k1 − k2 )2 (k32 + m2 ) [(k2 + k3 )2 + m2 ]
+                                                                          2
+This potential has r−4 dependence and it is thus more
+singular for small r than the leading Coulomb potential in                 64π 7 m3
+                                                                      =−             + O(),                            (12)
+Eq. (5). Consequently, the matrix element in an s state is                     3
+divergent and has to be regularised. We use dimensional        that could not be checked with previous calculations. For
+regularisation with space-time dimension D = 4 − 2 and        this reason the computation of the hard part alone would
+find the E-H contribution to the bound electron g-factor       not be a sufficient proof of the presence of the logarithm.
+to be                                                          Fortunately, the hard correction we found,
+                                                                                                          m2
+                                                                            α 2 28                               
+                                                                                                   1
+                                                    !
+             α 2 28π                       2                                                 5
+                            5    1      (mZα)                    ∆gH = −               π (Zα)        − ln 2 + . . . . (13)
+   ∆gEH =              (Zα)        − ln        + ... ,                       π     135                   µ
+              π    135                   µ2
+                                                       (11)    is consistent with the soft correction in Eq. (11). Sum-
+                                                               ming Eqs. (11) and (13) we find that 1/ singularities
+where dots represent terms that are not logarithmically        cancel and obtain our main result,
+enhanced. The computation of the matrix element is                                         α 2
+                                                                                                      5 28         1
+closely related to the logarithmic correction to the Lamb        ∆g(Z) = ∆gH + ∆gEH =            (Zα)       π ln       ,
+                                                                                            π           135      (Zα)2
+shift described in [40].
+                                                                                                                     (14)
+The 1/ ultraviolet (UV) pole of the matrix element of
+                                                               from which we read off the coefficient b51 in Eq. (3).
+δV cancels with the high-energy contribution shown in
+Figure 3. The additional photon connecting the exter-          Due to the logarithmic enhancement, the correction is
+nal electron to the nucleus may be understood as a high-       much larger than anticipated and exceeds other LBL cor-
+energy tail of the electron wave function. This is why only    rections computed previously in [43].
+                                                                                                                               4
+
+For the hydrogen-like carbon ion, currently the best                  correction to the g factor in nonperturbative Coulomb
+source of the electron mass determination, the resulting              fields, Phys. Rev. Res. 2, 012002 (2020), 1804.05733.
+relative correction to the g-factor and, by the same token,       [5] V. A. Yerokhin and Z. Harman, Two-loop QED correc-
+to the electron mass m, is                                            tions with closed fermion loops for the bound-electron g
+                                                                      factor, Phys. Rev. A88, 042502 (2013).
+             ∆g(Z = 6)   ∆m                                       [6] V. Debierre, B. Sikora, H. Cakir, N. Oreshkina,
+                       =    = 1.8 · 10−12 ,              (15)         V. Yerokhin, C. Keitel, and Z. Harman, Two-loop virtual
+                 g       m                                            light-by-light scattering corrections to the bound-electron
+about 17 times smaller than the current experimental                  g factor (2020), arXiv:2007.12244.
+error. This correction will likely become important for           [7] S. Sturm et al., The ALPHATRAP experiment, Eur.
+                                                                      Phys. J. ST 227, 1425–1491 (2019).
+the measurements in the near future [7].                          [8] V. M. Shabaev, D. A. Glazov, N. S. Oreshkina, A. V.
+Because of the factor Z 5 , the correction grows rapidly for          Volotka, G. Plunien, H.-J. Kluge, and W. Quint, g-Factor
+heavier ions. For the experimentally important silicon                of heavy ions: a new access to the fine structure constant,
+                                                                      Phys. Rev. Lett. 96, 253002 (2006).
+[47],
+                                                                  [9] V. A. Yerokhin, E. Berseneva, Z. Harman, I. I. Tupit-
+                ∆g(Z = 14)                                            syn, and C. H. Keitel, Weighted difference of g-factors
+                           = 0.9 · 10−10 ,               (16)         of light Li-like and H-like ions for an improved determi-
+                    g                                                 nation of the fine-structure constant, Phys. Rev. A94,
+exceeding the accepted theoretical uncertainty of 0.7 ·               022502 (2016), 1606.08620.
+                                                                 [10] R. H. Parker, C. Yu, W. Zhong, B. Estey, and H. Müller,
+10−10 [3]. This is likely because the Ref. [3] fitted un-
+                                                                      Measurement of the fine-structure constant as a test of
+known higher-order corrections, assuming a vanishing                  the Standard Model, Science 360, 191–195 (2018).
+b51 , as we explained below Eq. (2).                             [11] G. Gabrielse, S. Fayer, T. Myers, and X. Fan, Towards
+                                                                      an Improved Test of the Standard Model’s Most Precise
+For the future, two extensions of this work are of in-
+                                                                      Prediction, Atoms 7, 45 (2019), 1904.06174.
+terest. While we have determined the E-H effect in a             [12] V. Debierre, C. Keitel, and Z. Harman, Fifth-force search
+one-electron hydrogen-like ion, few-electron systems, es-             with the bound-electron g factor, Phys. Lett. B 807,
+pecially lithium- and boron-like ions, are also experimen-            135527 (2020).
+tally relevant [48]. It would also be interesting to evaluate    [13] V. A. Yerokhin, K. Pachucki, and V. Patkos, Theory of
+the E-H correction for a muonic atom [49] where it should             the Lamb shift in hydrogen and light hydrogen-like ions,
+be further enhanced by the logarithm of the electron to               Annalen Phys. 531, 1800324 (2019), 1809.00462.
+                                                                 [14] W. Heisenberg and H. Euler, Consequences of Dirac’s
+muon mass ratio.
+                                                                      theory of positrons, Z. Phys. 98, 714–732 (1936),
+                                                                      physics/0605038.
+                                                                 [15] H. Euler and B. Kockel, The scattering of light by light
+               ACKNOWLEDGMENTS                                        in Dirac’s theory, Naturwiss. 23, 246–247 (1935).
+                                                                 [16] V. Weisskopf, The electrodynamics of the vacuum based
+                                                                      on the quantum theory of the electron, Kong. Dan. Vid.
+RS would like to thank Martin Beneke for useful discus-               Sel. Mat. Fys. Med. 14N6, 1–39 (1936), Reprinted in
+sions. The loop diagrams were calculated with FORM                    [52].
+[50, 51]. This work was supported by the Natural Sci-            [17] A. Ejlli, F. Della Valle, U. Gastaldi, G. Messineo,
+                                                                      R. Pengo, G. Ruoso, and G. Zavattini, The PVLAS ex-
+ences and Engineering Research Council of Canada and
+                                                                      periment: a 25 year effort to measure vacuum magnetic
+by the Deutsche Forschungsgemeinschaft (DFG, German                   birefringence (2020), arXiv:2005.12913.
+Research Foundation) under grant 396021762 - TRR 257.            [18] S. Akhmadaliev et al., Experimental investigation of
+                                                                      high-energy photon splitting in atomic fields, Phys. Rev.
+                                                                      Lett. 89, 061802 (2002), hep-ex/0111084.
+                                                                 [19] R. Lee, A. Maslennikov, A. Milstein, V. Strakhovenko,
+                                                                      and Y. Tikhonov, Photon splitting in atomic fields, Phys.
+  ∗
+     robert.szafron@cern.ch                                           Rept. 373, 213 (2003), hep-ph/0111447.
+ [1] T. Aoyama, T. Kinoshita, and M. Nio, Theory of the          [20] A. Milstein and M. Schumacher, Present status of Del-
+     Anomalous Magnetic Moment of the Electron, Atoms 7,              bruck scattering, Phys. Rept. 243, 183–214 (1994).
+     28 (2019).                                                  [21] G. Aad and others [ATLAS collaboration], Observation
+ [2] S. Laporta, High-precision calculation of the 4-loop con-        of light-by-light scattering in ultraperipheral Pb+Pb col-
+     tribution to the electron g-2 in QED, Phys. Lett. B772,          lisions with the ATLAS detector, Phys. Rev. Lett. 123,
+     232–238 (2017), 1704.06996.                                      052001 (2019) 1904.0353
+ [3] J. Zatorski, B. Sikora, S. G. Karshenboim, S. Sturm,        [22] F. V. Tkachev, Theory of asymptotic operation. a sum-
+     F. Köhler-Langes, K. Blaum, C. H. Keitel, and Z. Har-           mary of basic principles, Sov. J. Part. Nucl. 25, 649
+     man, Extraction of the electron mass from g factor mea-          (1994), hep-ph/9701272.
+     surements on light hydrogenlike ions, Phys. Rev. A96,       [23] M. Beneke and V. A. Smirnov, Asymptotic expansion of
+     012502 (2017), 1703.10649.                                       Feynman integrals near threshold, Nucl. Phys. B 522,
+ [4] B. Sikora, V. Yerokhin, N. Oreshkina, H. Cakir, C. Kei-          321–344 (1998), hep-ph/9711391.
+     tel, and Z. Harman, Theory of the two-loop self-energy
+                                                                                                                                5
+
+[24] V. A. Smirnov, Applied asymptotic expansions in mo-           [38] C. Peset, Effective field theories for muonic hydrogen,
+     menta and masses, Springer Tracts Mod. Phys. 177, 1–               EPJ Web Conf. 137, 08013 (2017).
+     262 (2002).                                                   [39] S. G. Karshenboim and A. I. Milstein, Delbruck scat-
+[25] A. Czarnecki and V. A. Smirnov, Threshold behavior of              tering and the g factor of a bound electron, Phys. Lett.
+     Feynman diagrams: The master two- loop propagator,                 B549, 321–324 (2002), hep-ph/0210069.
+     Phys. Lett. B394, 211–217 (1997), hep-ph/9608407.             [40] A. Czarnecki and R. Szafron, Light-by-light scattering in
+[26] A. Czarnecki and K. Melnikov, Two loop QCD correc-                 the Lamb shift and the bound electron g factor, Phys. Rev.
+     tions to the heavy quark pair production cross-section in          A94, 060501 (2016), 1611.04875.
+     e+ e- annihilation near the threshold, Phys. Rev. Lett.       [41] K. Pachucki and M. Puchalski, One-loop binding correc-
+     80, 2531–2534 (1998), hep-ph/9712222.                              tions to the electron g factor, Phys. Rev. A96, 032503
+[27] W. E. Caswell and G. P. Lepage, Effective Lagrangians              (2017), 1707.08518.
+     For Bound State Problems In QED, QCD, And Other               [42] M. Dowling, J. Mondéjar, J. H. Piclum, and A. Czar-
+     Field Theories, Phys. Lett. B167, 437 (1986).                      necki, Radiative-nonrecoil corrections of order α2 (Zα)5
+[28] R. J. Hill, G. Lee, G. Paz, and M. P. Solon, NRQED La-             to the Lamb shift, Phys. Rev. A81, 022509 (2010),
+     grangian at order 1/M 4 , Phys. Rev. D87, 053017 (2013),           0911.4078.
+     1212.4508.                                                    [43] A. Czarnecki, M. Dowling, J. Piclum, and R. Szafron,
+[29] A. Pineda and J. Soto, The Lamb shift in dimen-                    Two-loop binding corrections to the electron gyromag-
+     sional regularization, Phys. Lett. B420, 391 (1998), hep-          netic factor, Phys. Rev. Lett. 120, 043203 (2018),
+     ph/9711292.                                                        1711.00190.
+[30] A. Pineda and J. Soto, Potential NRQED: The positro-          [44] S. Laporta and E. Remiddi, The Analytical value of the
+     nium case, Phys. Rev. D59, 016005 (1999), hep-                     electron (g − 2) at order α3 in QED, Phys. Lett. B379,
+     ph/9805424.                                                        283–291 (1996), hep-ph/9602417.
+[31] M. Beneke, Perturbative heavy quark - anti-quark sys-         [45] S. Laporta, High-precision calculation of multi-loop Feyn-
+     tems, PoS hf8, 009 (1999), hep-ph/9911490.                         man integrals by difference equations, Int. J. Mod. Phys.
+[32] R. Szafron, E. Y. Korzinin, V. A. Shelyuto, V. G. Ivanov,          A15, 5087–5159 (2000), hep-ph/0102033.
+     and S. G. Karshenboim, Virtual Delbrück scattering and       [46] A. V. Smirnov, FIRE5: a C++ implementation of Feyn-
+     the Lamb shift in light hydrogenlike atoms, Phys. Rev. A           man Integral REduction, Comput. Phys. Commun. 189,
+     100, 032507 (2019), 1909.04116.                                    182–191 (2014), 1408.2372.
+[33] U. D. Jentschura, A. Czarnecki, and K. Pachucki, Non-         [47] S. Sturm, A. Wagner, B. Schabinger, J. Zatorski, Z. Har-
+     relativistic QED approach to the Lamb shift, Phys. Rev.            man, W. Quint, G. Werth, C. H. Keitel, and K. Blaum,
+     A72, 062102 (2005).                                                g Factor of Hydrogenlike 28 Si13+ , Phys. Rev. Lett. 107,
+[34] K. Pachucki, U. D. Jentschura, and V. A. Yerokhin, Non-            023002 (2011).
+     relativistic QED approach to the bound-electron g factor,     [48] D. Glazov et al., g Factor of Lithiumlike Silicon: New
+     Phys. Rev. Lett. 93, 150401 (2004), erratum Phys. Rev.             Challenge to Bound-State QED, Phys. Rev. Lett. 123,
+     Lett. 94, 229902(E) (2005), hep-ph/0411084.                        173001 (2019), 1903.11609.
+[35] K. Pachucki, A. Czarnecki, U. D. Jentschura, and              [49] B. Sikora, H. Cakir, N. Michel, V. Debierre, N. Oreshk-
+     V. A. Yerokhin, Complete two-loop correction to the                ina, N. Belov, V. Yerokhin, C. Keitel, and Z. Harman,
+     bound-electron g factor, Phys. Rev. A72, 022108 (2005),            Improving the accuracy of the muon mass and magnetic
+     physics/0506227.                                                   moment anomaly via the bound-muon g factor, Phys.
+[36] K. Pachucki, Long-wavelength quantum electrodynamics,              Rev. D 97, 111301 (2018), 1801.02501.
+     Phys. Rev. A 69, 052502 (2004).                               [50] B. Ruijl, T. Ueda, and J. Vermaseren, FORM version 4.2
+[37] C. Peset and A. Pineda, The Lamb shift in muonic hy-               (2017), arXiv:1707.06453.
+     drogen and the proton radius from effective field theories,   [51] J. A. M. Vermaseren, New features of FORM (2000),
+     Eur. Phys. J. A 51, 156 (2015), 1508.01948.                        math-ph/0010025.
+                                                                   [52] J. Schwinger, Selected papers on quantum electrodynam-
+                                                                        ics, Dover, New York (1958).
+

@@ -1,0 +1,19 @@
+#+TITLE: gBoundB50EH2: log of sessions
+# Each session adds a dated entry at the top. NEEDS ANDRZEJ / ANSWERED lines live here.
+
+* 2026-11-29 Session 00: setup and plan (the audit session of gBoundB60)
+- Requests (Andrzej, 29 Nov 2026), after the audit had set up gBoundB50EH with a Kira route: "Mariusz has told me
+  that he already has the constant. It took him only a few hours or less. Maybe we should avoid Kira and just
+  integrate with Sinc, like in B60Volkov?", then "ok, so I made another repo
+  https://github.com/anczarnecki/gBoundB50EH2; you make a new directory gBoundB50EH2 and a new prompt".
+- Decided by the audit session: this project computes τ(z) by Sinc sums, the z integral and b50(EH). gBoundB50EH,
+  whose session 01 was running, computes the series by regions and the exact checks, without Kira. Its session was
+  told by message.
+- Written:
+  - CLAUDE.md, README.md, the report (`gBoundB50EH2.tex`, with `report/00plan.tex` as Section 00 and
+    `report/state.tex`), and build.sh and `report/bib/`, copied from gBoundB50EH at 4d26a74;
+  - `calc/plan_numbers.py`, gBoundB50EH's with the check of Eq. (ht) added (all checks pass);
+    `calc/eh_static_check.py` and `eh_split_check.py`, copied;
+  - `papers/`: 2008.07550, 1611.04875, 1711.00190, 2007.12244;
+  - `prompts/01sincIntegrands.md`, PROMPT.md and HANDOFF.md.
+- for ac.bib: nothing. The records cited are in ac.bib.

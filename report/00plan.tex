@@ -1,0 +1,228 @@
+% Section 00 of gBoundB50EH2: the plan, written by the audit session of gBoundB60 on 29 Nov 2026.
+% \session{number}{date}{prompt file in prompts/, or empty}{result in one line}{resume id}
+\session{00}{29 Nov 2026}{}
+  {The plan. The hard part $\tau(z)$, $z=Q^2/m^2$, is computed at fixed Coulomb momentum by Sinc sums over Schwinger
+  parameters, as VolkovC50 computed $B_{50}$. One integral over $\ln z$ then gives $b_{50}^{\rm EH}$. The sister
+  project gBoundB50EH supplies the series at small and large $z$ and the exact checks. Two to three sessions.}
+  {a880a91d-1a32-4c6c-a0ec-0d0adc67342c}
+
+\section{Session 00, 29 November 2026: the plan}
+\label{sec:plan}
+
+The audit session of gBoundB60 wrote this plan on 29 November 2026. Earlier that day it had set up gBoundB50EH for
+the same constant, with a reduction by Kira and differential equations in $z$. Then Andrzej wrote: ``Mariusz has told
+me that he already has the constant. It took him only a few hours or less. Maybe we should avoid Kira and just
+integrate with Sinc, like in B60Volkov?'' He then created this repository for that route: ``ok, so I made another
+repo [\dots]; you make a new directory gBoundB50EH2 and a new prompt.'' Nothing has been computed here yet. The
+numbers below are read in the papers cited or printed by \texttt{calc/plan\_numbers.py}.
+
+\subsection{What is computed, and what it is worth}
+
+Some light-by-light diagrams contribute to the $1S$ state
+\begin{equation}
+\Delta g=\Big(\frac\alpha\pi\Big)^2\Big[(\Za)^4\,b_{40}^{\rm EH}+(\Za)^5\big(b_{51}L+b_{50}^{\rm EH}\big)+\dots\Big],
+\qquad L=\ln(\Za)^{-2}.
+\label{eq:target}
+\end{equation}
+In these diagrams the external field $\bm B$ couples to the electron loop, one Coulomb photon joins the loop to the
+nucleus, and two photons join it to the bound electron (Fig.~1 of Ref.~\cite{Czarnecki:2020kzi}; ``type~d'' in
+gBoundB60).
+\begin{itemize}
+\item $b_{40}^{\rm EH}=(16-19\pi^2)/108=-1.588$ is the hard contact term, Eq.~(9) of
+  Ref.~\cite{Czarnecki:2016lzl} \stat{verified}.
+\item $b_{51}=(4\pi/3)\,c_2=56\pi/135=1.303$ \stat{verified}. Here $c_2=14/45$ is the coefficient of
+  $(\bm E\cdot\bm B)^2$ in the Euler--Heisenberg Lagrangian. Ref.~\cite{Czarnecki:2020kzi} printed half of it,
+  $28\pi/135$. Mariusz Puchalski found the factor~2. gBoundB60's audit traced it to a term that Robert Szafron's 2020
+  notes dropped when they linearized $c_2(\bm E\cdot\bm B)^2$ in the field of the nucleus (Section~00 of
+  gBoundB50EH.pdf; its scripts \texttt{calc/eh\_static\_check.py} and \texttt{eh\_split\_check.py} are copied here).
+\item $b_{50}^{\rm EH}$ has never been published \stat{verified}.
+  \begin{itemize}
+  \item Ref.~\cite{Czarnecki:2020kzi} printed only the pole of the hard part.
+  \item The rest of $b_{50}$, $4.7304(9)$ in Ref.~\cite{Czarnecki:2017kva}, kept only the magnetic-loop class of the
+    diagrams with $\bm B$ on an electron loop. So did the all-order work of Ref.~\cite{Debierre:2020zey}.
+  \end{itemize}
+\item \lead{A blind check.} Mariusz has his own value (Andrzej, 29 November 2026), and ours is an independent check of
+  it. No session looks for his number or asks for it. Andrzej compares the two once ours is in this report.
+\end{itemize}
+What one unit of $b_{50}^{\rm EH}$ is worth \stat{verified, \texttt{calc/plan\_numbers.py}}:
+\begin{itemize}
+\item Silicon: $6.0\times10^{-11}$ in $g$, about half the $1.1\times10^{-10}$ uncertainty of the comparison with
+  experiment in gBoundB60's \texttt{paper/b63.tex}. The corrected $b_{51}$ alone adds $1.8\times10^{-10}$ to the
+  prediction and lowers the silicon discrepancy from 3.0 to 1.4 standard deviations.
+\item Carbon: $\Delta g/g=4.3\times10^{-13}$, 1.4 per cent of the uncertainty of the electron mass quoted in
+  Ref.~\cite{Czarnecki:2017kva}.
+\end{itemize}
+
+\subsection{The hard part at fixed Coulomb momentum}
+\label{sec:hard}
+
+The electron is at rest, $p=(m,\bm 0)$, and the nucleus is static; $|\psi(0)|^2=\lambda^3/\pi$, with $\lambda=m\Za$.
+At order $(\Za)^5$ the nucleus emits two Coulomb photons, with zero energy and three-momenta $\bm Q$ and $-\bm Q$
+(Fig.~3 of Ref.~\cite{Czarnecki:2020kzi}). One ends on the electron loop, the other on the electron line. The loop
+also carries $\bm B$, at zero momentum, and the two photons $k$ and $Q-k$, with $Q=(0,\bm Q)$, which end on the line.
+\begin{itemize}
+\item There are 18 diagrams: three positions of the Coulomb vertex on the line, times six cyclic orders on the loop.
+  The order of the two photons on the line is fixed, because they are interchangeable. Furry's theorem makes the
+  diagrams equal in pairs, so nine must be computed.
+\item No counterterm is needed \stat{inference}. After the derivative in the momentum of $\bm B$, each cyclic order of
+  the loop converges, and the line has no self-energy insertion.
+\item At fixed $\bm Q$ the two inner loops give $T(\bm Q)$, and $E_5=\int d^3Q/(2\pi)^3\,T(\bm Q)$. Its part linear in
+  $\bm B$ and in the spin is the $(\Za)^5$ term of Eq.~\eqref{eq:target}. After the projections $T$ depends only on
+  $z=Q^2/m^2$. Since $p\cdot Q=0$, a line next to an outer Coulomb vertex is the constant $-1/Q^2$.
+\item Normalization: $T(\bm Q)=16\lambda^4\,\tau(z)/Q^4$. The factor $16\lambda^4$ is the coefficient of the large-$Q$
+  tail of the Fourier transform of the $1S$ density, $\rho(Q)=16\lambda^4/(4\lambda^2+Q^2)^2$.
+\end{itemize}
+At small $z$, with $m=1$,
+\begin{equation}
+\tau(z)=K_0+K_1\sqrt z+O(z).
+\label{eq:smallz}
+\end{equation}
+\begin{itemize}
+\item $K_0$ is the $1/Q^4$ term of $T$. It comes from the Coulomb photon on an outer leg, where the line and the
+  photon form the Coulomb tail of the wave function. So $K_0|\psi(0)|^2$ is the $(\Za)^4$ contact energy, the
+  $b_{40}^{\rm EH}$ term.
+\item $K_1$ is the $1/Q^3$ term. It comes from photons with $k\sim Q\ll m$: the loop shrinks to the
+  Euler--Heisenberg vertex, and the line is static. Half-integer powers of $z$ come only from this soft region.
+\end{itemize}
+
+\subsection{From \texorpdfstring{$\tau(z)$}{tau(z)} to \texorpdfstring{$b_{50}^{\rm EH}$}{b50(EH)}}
+
+Section~00 of gBoundB50EH.pdf splits $E_5$ into a soft part, which is analytic, and a hard part with the $K_0$ and
+$K_1$ terms subtracted. Both parts use the one variable $\bm Q$, and nothing is continued in $d$ outside the inner
+loops. A model test checks the split. With the cut at $Q=m$,
+\begin{equation}
+b_{50}^{\rm EH}=b_{51}\,\big(2h-1-2\ln2\big),\qquad
+h=\frac1{K_1}\int_0^\infty\!\frac{dQ}{Q^2}\big[\tau-K_0-K_1Q\,\theta(m-Q)\big].
+\label{eq:b50}
+\end{equation}
+The normalization of $\tau$ cancels in $h$. For a Sinc table in $t=\ln z$ the subtractions are made smooth, using
+$\int_0^\infty dz\,z^{-1}[(1+z)^{-1}-\theta(1-z)]=0$ and $\int_0^\infty dz\,z^{-3/2}[(1+z)^{-1}-1]=-\pi$:
+\begin{equation}
+2K_1h=\int_{-\infty}^{\infty}\!dt\;e^{-t/2}\Big[\tau(e^t)-\frac{K_0+K_1e^{t/2}}{1+e^t}\Big]-\pi K_0 .
+\label{eq:ht}
+\end{equation}
+\begin{itemize}
+\item This is the formula of VolkovC50's \texttt{b50.py},
+  $B_{50}=(4\pi)^{-1}\{\int dt\,e^{-t/2}[\tau_2-c_0/(1+e^t)]-\pi c_0\}$, with one more subtraction, because $B_{50}$
+  has no $\sqrt z$ term.
+\item The bracket vanishes like $z$ as $z\to0$, so the integrand falls like $e^{t/2}$. At large $z$ it falls like
+  $e^{-t/2}\tau$.
+\item For a model $\tau$ with both subtractions at work, Eqs.~\eqref{eq:b50} and~\eqref{eq:ht} give the same $h$
+  \stat{verified, \texttt{calc/plan\_numbers.py}}.
+\end{itemize}
+
+\subsection{The two checks}
+
+\lead{Check 1, the $1/Q^4$ term.} $K_0$ must give $b_{40}^{\rm EH}=(16-19\pi^2)/108$. It tests the diagrams, the
+projections on $\bm B$ and on the spin, the signs and the normalization.
+
+\lead{Check 2, the $1/Q^3$ term.} With the normalization of check~1 and $m=1$,
+\begin{equation}
+\frac{K_1}{K_0}=\frac{\pi}{4}\,\frac{b_{51}}{b_{40}^{\rm EH}}=\frac{56\pi^2}{5\,(16-19\pi^2)}=-0.6445;
+\label{eq:check2}
+\end{equation}
+the published $b_{51}$ would give $-0.3222$ \stat{verified, \texttt{calc/plan\_numbers.py}}. This check confirms the
+logarithm by QED diagrams alone.
+
+Both checks are made twice, by different programs:
+\begin{itemize}
+\item exactly, by gBoundB50EH: the $z^0$ term of the hard region (SHELL3 on-shell integrals) and the $z^{1/2}$ term of
+  the soft region;
+\item numerically, here: the Sinc values at $z=0.05$ to $0.2$ must follow $K_0+K_1\sqrt z+O(z)$. At $z=0.05$ the
+  $K_1$ term is $-14$ per cent of $K_0$, and the published $b_{51}$ would make it $-7$ per cent, so modest precision
+  decides \stat{estimate}.
+\end{itemize}
+Further checks: Furry pairs agree point by point; the integrands have no logarithmic divergence (no
+$D_{\rm exp}=0$ coefficient) and decay along rays; the Sinc table joins both series of gBoundB50EH.
+
+\subsection{Route}
+\label{sec:route}
+
+\begin{enumerate}
+\item \lead{Integrands.} The template is VolkovC50's $B_{50}$ (\texttt{\textasciitilde/gitProjects/VolkovC50/B50},
+  read only). It computed the on-shell electron factor $\tau_2(z)$ of the two-loop self-energy between two static
+  Coulomb vertices in exactly this way. Its \texttt{gen.py} writes the integrands over Schwinger parameters: Cheng--Wu,
+  traces by FORM, C code in double and \texttt{\_\_float128}. The magnetic vertex and the spin projector come from
+  gBoundB60's hard series, \texttt{hard/calc/d4/gen.py -{}-vertex M}. The derivative in the momentum $q$ of $\bm B$ is
+  taken by dual numbers at $q=0$, with $q$ leaving through the two Coulomb vertices, $-q/2$ each. The projector is
+  $\frac1{96}(1+\slashed p)[\gamma_P^{\mu_M},\gamma_P^{\nu_M}]$, with $\gamma_P^i=\gamma^i-p^i\slashed p$. New here:
+  \begin{enumerate}
+  \item a closed electron loop, which no version of \texttt{gen.py} has: its trace with the factor $-1$, and its four
+    lines in the Cheng--Wu set;
+  \item $\bm B$ on the loop, so $q$ also flows through the two photons between loop and line, and the derivative acts
+    on every line that carries $q$; in the hard series it acts on the electron line only;
+  \item none of the hard series' infrared problems, which come from the magnetic vertex next to an on-shell end, and
+    no Foldy--Wouthuysen edge term, since $\bm B$ never touches the line;
+  \item no Volkov subtraction \stat{inference; tested by \texttt{check\_integrands}}. After the derivative each loop
+    order converges, because its logarithmic divergence does not depend on $q$; so does each diagram.
+  \end{enumerate}
+\item \lead{Sinc sums.} $\tau(z)$ at fixed $z$ by the trapezoid rule in $u=\ln x$ of each parameter, with pruning
+  (\texttt{-e 1e-14 -m 9}; looser pruning was wrong by up to $10^{-3}$ at $z=0.05$ in $B_{50}$). The engines are the
+  template's \texttt{sinc2}, and B60Volkov's \texttt{sinc3} with its AVX-512 version \texttt{sincvec3}. The runs go
+  to helios, where the template ran; eagle and Lem are the alternatives.
+\item \lead{Series.} Below and above the Sinc nodes, the integrand of Eq.~\eqref{eq:ht} comes from the series of
+  gBoundB50EH (Section~\ref{sec:split}).
+\item \lead{Result.} The trapezoid rule in $t$ for Eq.~\eqref{eq:ht}, then Eq.~\eqref{eq:b50}. The target is
+  $b_{50}^{\rm EH}$ to $10^{-3}$, which is $6\times10^{-14}$ in the $g$ of silicon. $B_{50}$ shows that this needs few
+  nodes: the Sinc value at $z=1$ alone, with lattice step 1.5, plus the series through $z^3$ and $z^{-2}$, gave
+  $B_{50}$ to 0.05 per cent \stat{summary, \texttt{VolkovC50/B50/README.md}}.
+\end{enumerate}
+
+\subsection{Division of work with gBoundB50EH}
+\label{sec:split}
+
+gBoundB50EH, set up the same day, now does the exact side, without Kira. Its session~01 was running when this
+project was created and had begun check~1 with SHELL3; it was told of the division by message.
+\begin{itemize}
+\item \lead{gBoundB50EH:} the series of $\tau$ by expansion by regions, as in VolkovC50's \texttt{B50/expand}.
+  \begin{itemize}
+  \item At $z\to0$ the two photons are both hard (SHELL3 on-shell integrals; integer powers, $K_0$ first) or both
+    soft (the loop shrinks to the Euler--Heisenberg vertex and its higher-order terms; half-integer powers, $K_1$
+    first).
+  \item At $z\to\infty$, the regions of the template's \texttt{gen\_large\_z.py} (MINCER and SHELL3), adapted to the
+    closed loop.
+  \item It writes the coefficients, in the $\tau$ of Section~\ref{sec:hard}, to
+    \texttt{\textasciitilde/gitProjects/gBoundB50EH/results/}.
+  \end{itemize}
+\item \lead{gBoundB50EH2 (this project):} the integrands, the Sinc table, Eq.~\eqref{eq:ht} and the result.
+\item The two sides use separate programs, so the joins of the Sinc table with both series test both. Neither project
+  writes in the other's folder; each may message the other's live session.
+\end{itemize}
+
+\subsection{Sessions and time}
+
+{\small
+\begin{tabularx}{\textwidth}{@{}L{0.07\textwidth} Y L{0.3\textwidth}@{}}
+\toprule
+\textbf{Session} & \textbf{Work} & \textbf{Checks}\\
+\midrule
+01 & The integrands of the 18 diagrams: the closed loop and $\bm B$ on it in \texttt{gen.py}, and the projector. The
+  normalization of Section~\ref{sec:hard}. First Sinc values on a cluster, at $z=1$ and at small $z$, with their
+  cost & Point by point: Furry pairs, no logarithmic divergence. Small-$z$ values against checks 1 and 2\\
+02 & The Sinc table on the nodes the cost allows; Eq.~\eqref{eq:ht} with gBoundB50EH's series; $b_{50}^{\rm EH}$ &
+  Lattice step, pruning, nodes; the joins with both series\\
+03 & If needed: the precision; the delivery to gBoundB60, with the text for \texttt{paper/b63.tex}; the comparison
+  with Mariusz's value, which Andrzej then supplies & ---\\
+\bottomrule
+\end{tabularx}}
+
+Two to three sessions, one to two days, in parallel with gBoundB50EH's one or two \stat{estimate}. The main risk is
+the cost of the Sinc sums. The loop adds parameters: seven or eight per diagram, against five to seven in $B_{50}$
+\stat{inference}. $B_{50}$'s table of 17 nodes took 4 hours on 64 cores of helios at lattice step 0.5
+\stat{summary}. The remedies are coarser lattices, fewer nodes and \texttt{sincvec3}.
+
+\subsection{Inputs, people, connections}
+
+\begin{itemize}
+\item \lead{VolkovC50} (\texttt{B50}): the template, read only. Its $\tau_2$ is in units of $(\alpha/4\pi)^2$.
+\item \lead{B60Volkov} (\texttt{B60}): \texttt{sinc3} and \texttt{sincvec3}, the same sums for two or three Coulomb
+  vertices.
+\item \lead{gBoundB60, hard series:} the magnetic vertex and the projector (\texttt{hard/calc/d4/gen.py}, with notes
+  in \texttt{hard/HANDOFF.md}).
+\item \lead{gBoundB60, low-energy series:} the draft \texttt{paper/b63.tex}, whose Eq.~(rest) and outlook take this
+  result. Its plan step~7 is this project. The result goes to its live L session.
+\item \lead{gBoundB50EH:} the series and the exact checks (Section~\ref{sec:split}).
+\item \lead{gitLoops:} SHELL3 and MINCER, used by gBoundB50EH.
+\item \lead{People.} Jan Piclum has left physics. Andrzej will not write to Robert Szafron before the gBoundB60 paper
+  is submitted. Drafts to Mariusz are text only.
+\end{itemize}

@@ -1,0 +1,363 @@
+                                                                                                                         Alberta Thy 11-17, SI-HEP-2017-18, TUM-HEP-1100/17
+
+                                                                   Two-loop binding corrections to the electron gyromagnetic factor
+
+                                                                        Andrzej Czarnecki,1 Matthew Dowling,1 Jan Piclum,1, 2 and Robert Szafron1, 3
+                                                                        1
+                                                                          Department of Physics, University of Alberta, Edmonton, Alberta, Canada T6G 2E1
+                                                         2
+                                                             Theoretische Physik 1, Naturwissenschaftlich-Technische Fakultät, Universität Siegen, 57068 Siegen, Germany
+                                                                                    3
+                                                                                      Physik Department T31, Technische Universität München,
+                                                                                        James Franck Straße 1, 85748 Garching, Germany
+                                                                    We compute corrections to the gyromagnetic factor of an electron bound in a hydrogen-like ion at
+                                                                  order α2 (Zα)5 . This result removes a major uncertainty in predictions for silicon and carbon ions,
+
+
+
+
+arXiv:1711.00190v2 [physics.atom-ph] 15 Dec 2017
+                                                                  used to determine the atomic mass of the electron.
+
+                                                                  PACS numbers: 31.30.js, 06.20.Jr, 31.30.jc
+
+
+                                                      The Dirac equation predicts the gyromagnetic factor of
+                                                   a point-like electron to be g = 2. However, even in vac-
+                                                   uum, self-interaction of the electron modifies its g. The
+                                                   deviation from Dirac’s prediction, a dimensionless num-
+                                                   ber known as g − 2, can be computed in quantum electro-
+                                                   dynamics (QED) and expressed as a perturbation series
+                                                   in the fine-structure constant α = 1/137.035 999 139(31)
+                                                   [1]. This research program earned the 1965 Nobel Prize                             (SE)                   (LBL)
+                                                   [2] and has led to the stunning five-loop prediction of
+                                                             5
+                                                   order α π    [3]. In another heroic development, the four-
+                                                   loop term has been calculated with very high precision
+                                                   [4]. On the experimental side, precision is so high that
+                                                   the electron g − 2 is currently the best source of α [5].
+                                                      When the electron is bound in an atom, the presence
+                                                   of the electrically-charged nucleus also influences the g-                       (MLPH)                  (MLVP)
+                                                   factor. This matters greatly for studies of trapped ions.          FIG. 1. Examples of new contributions to the g-factor at order
+                                                   The g-factor has been precisely measured in a range of             α2 α5Z . Coupling of the external magnetic field is denoted
+                                                   hydrogen-, lithium- and boron-like ions [6–13]. This ex-           with a circled cross. (SE) one of about 100 two-loop self-
+                                                   perimental enterprise holds great potential for the de-            energy diagrams; (LBL) light-by-light scattering; (MLPH),
+                                                   termination of fundamental constants and tests of the              (MLVP) corrections to the so-called magnetic loop with a
+                                                   Standard Model because of the variety of systems that              virtual photon and a vacuum polarization.
+                                                   can be measured [14]. Access to nuclei with diverse val-
+                                                   ues of the atomic number Z, and multiple electronic con-                       5
+                                                                                                                      order α π αZ [21]. Higher order terms in αZ have been
+                                                   figurations for a given Z, helps eliminate uncertainties.
+                                                                                                                      computed numerically [22]. Numerical methods work es-
+                                                   Already now the hydrogen-like carbon (combined with
+                                                                                                                      pecially well for highly-charged ions but struggle for low
+                                                   silicon) provides the most precise value of the electron
+                                                                                                                      values of Z. On the other hand, the perturbative se-
+                                                   mass [15, 16]. In the future, also the fine-structure con-
+                                                                                                                      ries in αZ behaves best at small Z. Thus analytical and
+                                                   stant might be determined independently from the theory
+                                                                                                                      numerical methods are complementary.
+                                                   and measurements of the free-electron g − 2 [17–19].
+                                                                                                                         There is a slight tension
+                                                                                                                                                between the two approaches.
+                                                      The leading binding effect on g in a hydrogen-like ion,                                5
+                                                                                                                      Corrections of O α    α
+                                                                                                                                           π Z arise from diagrams similar to
+                                                   related to the electron’s motion, is known to all orders
+                                                                                                                      Fig. 1(SE), with a single self-energy (SE) loop. For an
+                                                   in Coulomb interactions between the electron and the
+                                                                                                                      nS state (n is the principal quantum number) they are
+                                                   nucleus [20]; with αZ = Zα,
+                                                                                                                                        αα5Z 89 8ln2               αα5
+                                                                                                                                                        
+                                                                                                                                 (1,5)
+                                                                                                                               g       = 3        +        = 23.28 Z3 .       (2)
+                                                                                             
+                                                                             4
+                                                                                    q
+                                                                   (0)                      2                                            n     16    3             πn
+                                                                  g =2−         1 − 1 − αZ .              (1)
+                                                                             3
+                                                                                                                      This result, first obtained in [21], is hereby confirmed.
+                                                   In our notation g (a,b) , a denotes the power of απ and b,         It agrees with the coefficient 23.6(5) found numerically
+                                                   if present, the power of αZ . Considered together, self-           [22] for the ground state n = 1. However, [22] finds a
+                                                   interaction and binding effects are described by a double          slight deviation from the scaling 1/n3 , contrary to [21]
+                                                   expansion in α π and αZ .                                          and us. This seems to indicate a poorer convergence of
+                                                      At one-loop level of self-interaction, g is known ana-          the numerical calculation than assessed in [22].
+                                                   lytically including the very recently computed terms of               Two-loop self-interactions are significantly more chal-
+                                                                                                                          2
+
+lenging. Numerically, they are known for the Lamb shift         to this approximation are expected to be powers and log-
+[23, 24], but for the g-factor only some classes of diagrams    arithms of the ratio of the Compton wavelength of the
+have been evaluated [25]. Analytical results are known          electron and the Bohr radius, O (αZ ).
+                                               2 4
+for the full set of two-loop terms up to α        αZ [26, 27]      The contribution of such a short-distance potential to
+                                             π
+and for some vacuum-polarization       diagrams  [28].          the g-factor equals m4e times its expectation value (its
+                                                                contribution to the Lamb shift) [32]; the same result fol-
+                          
+                        2 5
+   Effects of O α    π   αZ are becoming important for the
+                                                                lows from virial relations [33]. Using the Lamb shift re-
+determination of me . Since g enters linearly in the mas-       sult [31], we find (for the ground state 1S; all our results
+ter formula for me [15, 16], the relative error in g en-        can be generalized to nS states by dividing by n3 )
+ters directly into the uncertainty of me . Numerically,
+  α 2 5
+                                                                              g SE;Lamb = −9.83426(5)α2α5Z .
+    
+  π    αZ /(g = 2) is 4 · 10−13 for carbon and 3 · 10−11 for                                                            (5)
+silicon. The current relative error in me is 3 · 10−11. Fur-
+ther improvements of me hinge on the knowledge of the           The uncertainty in this result comes from numerical er-
+                    2 5
+coefficient of α       αZ .                                     rors in the master integrals computed in [31]. They affect
+                  π
+   In the latest determination of me [15, 16], that coeffi-     all quantities we compute below using these three-loop
+cient and me were treated as two unknowns and were fit-         integrals.
+ted to the two available results for g, in H-like carbon and       Self-energy diagrams influence g also in two other ways.
+silicon. (This illustrates opportunities offered by systems     Their value depends on the energy of the electron, and
+with various values of Z.) To this end, two-loop correc-        that energy is shifted by the external magnetic field B
+                                                                               q
+tions were assumed to have the following expansion in           by δE = −g 2m    e
+                                                                                   hsi · B. The resulting correction to g is
+αZ ,                                                            called g3 in the notation of [21],
+                                                                                        ∂Σ         (1)  (2)
+               α 2         α2
+                                   
+                                                                              g3 = g            = g3 + g3 ,             (6)
+      g (2) =          b00 1 + Z + α4Z (b40 + b41 L)                                    ∂E E=me
+                π               6
+              +αZ b50 + αZ b63 L3 + . . . ,
+                  5         6
+                                         
+                                                          (3)           (1)
+                                                                where g3 arises from the energy derivative of the one-
+                                                                loop self-energy multiplied by Schwinger’s correction
+The fit performed in [15, 16] resulted in b50 (fit) =           ∆g = απ,
+−4.0(5.1). Here we directly determine contributions to
+b50 beyond the already known vacuum-polarization ef-                            (1)
+                                                                                        
+                                                                                                  659 α2 5
+                                                                                                     
+fects bVP                           VP                                         g3 =      4 ln 2 −       α ,             (7)
+       50 [25, 28]. We write b50 = b50 + ∆b50 and set                                             64   π Z
+out to compute
+                                                                      (2)
+                                                                and g3 arises from the two-loop self-energy times the
+                ∆b50 = bSE    LBL   ML
+                        50 + b50 + b50 ,                 (4)
+                                                                lowest order g → 2.
+                                                                   Also the wave-function of the electron is modified by
+where the various terms originate with Feynman dia-
+                                                                the magnetic field. This effect, together with the cou-
+grams shown in Fig. 1.
+                                                                pling of B inside self-energy diagrams like in Fig. 1(SE)
+   Numerically the largest contribution to b50 has been
+                                                                provides the last SE correction g4 .
+expected from bSE50 , generated by two-loop self-energy di-                                                             (2)
+agrams Σ(2) . They correspond to the 19                            To evaluate the three-loop diagrams required for g3
+                                           diagrams con-       and g4 , we use the approach developed for the Lamb
+tributing to Lamb shift at O α2 α5Z me [29–31] (see for
+example Fig. 2 in [31]). Each such diagram has five             shift [31]. All three-loop diagrams are expressed in terms
+virtual electron propagators as well as external electron       of 32 master integrals with the so-called Laporta algo-
+lines, all of which can interact with the magnetic field.       rithm [34, 35] implemented in the program FIRE [36]. Re-
+Thus we must compute more than 100 diagrams, one ex-            sults for the master integrals and details of their compu-
+ample of which is Fig. 1(SE).                                   tation can be found in [31]. Separately gauge-dependent,
+                                                                  (2)
+   The α5Z corrections require at least two photons to be       g3 and g4 add up to give a gauge-invariant result,
+exchanged between the electron and the nucleus. The                            (2)
+leading contribution arises when the momentum flowing                         g3 + g4 = 12.816667(72)α2α5Z .            (8)
+in all three loops is of the order of electron
+                                             mass (rather
+than for example O (αZ me ) or O α2Z me , characteristic        The total SE correction is the sum of (5,7,8)
+for so-called soft and ultrasoft effects). In this so-called                         g SE = 0.58735(9)α2α5Z .           (9)
+hard region, exchanges of additional Coulomb photons
+are suppressed by αZ so there is no need to resum them.         We note the remarkable cancelation of sizable partial con-
+The contribution is local from the perspective of the long-     tributions to g SE in this sum.
+distance atomic scale set by the Bohr radius ∼ αZ1me and           The next correction comes from light-by-light scatter-
+can be modeled by a Dirac delta potential. Corrections          ing diagrams, one example of which is Fig. 1(LBL). They
+                                                                                                                           3
+
+can be viewed as a term in the external-field expansion         estimate the additional error due to the yet uncalculated
+of self-energy diagrams with a vacuum-polarization in-          VP diagrams at about 13 per cent of the value in (16),
+sertion. In principle they can be calculated numerically        on the basis of the part we did evaluate, eq. (14). This
+along the lines of Ref. [25]. However, numerical treat-         error is presently negligible in comparison with unknown
+ment of virtual (unbound) electrons is challenging. Thus        higher-order effects and we neglect it in the numerical
+we include them here in the same manner as the SE               analysis.
+corrections, again considering their Lamb-shift contribu-          We note that the magnitude of the numerical coeffi-
+tion and its energy dependence. Together with the direct        cient in (15) is much smaller than in the previous order,
+magnetic field coupling effect, we find                         see (2). This smallness may have complicated the exper-
+                                                                imental fit [15, 16]. Our final result (16) has opposite
+               g LBL = −0.1724526(1)α2α5Z .             (10)    sign but similar magnitude to the fitted result [15, 16],
+                                                                b50 (fit) = −4.0(5.1). The difference between central val-
+   Diagrams with the external magnetic field coupling to        ues is 1.7 times the error assigned to the fit. Of course,
+the virtual electron loop are expected to be small [25].        the fit includes VP effects that we have not considered,
+In this class, we consider only the so-called magnetic          but the known VP contributions are predominantly pos-
+loop contributions [37], examples of which are shown in         itive [25] and increase our discrepancy with the fit.
+Fig. 1(MLPH) and (MLVP). Their origin and evalua-                                                                       On
+                                                                the other hand, the fit was done before the O α4Z LBL
+tion differs from the diagrams we have discussed so far.        effect was computed [27]; including it may improve the
+Rather than modifying the response of the electron to a         agreement [38].
+given external magnetic field, they represent the modifi-          How does the new correction in eq. (15) influence the
+cation of the strength of the magnetic field caused by the      determination of the electron mass? In case of the carbon
+electrostatic field of the nucleus.                             ion, the relative size of the change in g is 2 · 10−12 . The
+   There are three types of corrections to the leading-         atomic electron mass is directly proportional to g so this
+                                           7
+order magnetic loop result, ∆g ML = 216      αα5Z found in      change increases me by the same relative amount, well
+[37]. Like in (7), there is a one-loop SE correction on the     below the current error of 3 · 10−11 [15, 16]; in absolute
+main electron line that provides                                terms, by about 10−15 atomic mass units.
+                               7 α2 5                              This stability of the electron mass should not be taken
+                   g MLSE =        α .                  (11)    for granted. Partial results such as (8) correspond to
+                              432 π Z
+                                                                relative shifts as large as 5·10−11 , larger than the current
+Diagrams with a virtual photon inside the electron loop,        uncertainty in me . They have, however, been canceled
+see for example Fig. 1(MLPH), give                              by other effects such as g SE;Lamb in (5).
+                                                                 In Table I we summarize results for hydrogen-like he-
+                 7543     303587     92368                      lium, carbon and silicon ions. The first line corresponds
+   g MLPH = −          −          +         ln 2 α2 α5Z .
+                16200 10125π 2025π                              to Breit’s formula (1). The second line includes addition-
+                                                       (12)     ally all known corrections preceding this work, as given
+The third magnetic-loop contribution comes from insert-         in [16]: finite nuclear size [39]; one-loop QED corrections
+ing a second electron loop in one of the Coulomb-photon         obtained by combining numerical and analytical compu-
+propagators, as in Fig. 1(MLVP),                                tations, [22, 26, 37, 40–48]; two-loop QED corrections
+                                                              evaluated up to order α4Z [27, 46, 47]; higher order terms
+              MLVP        628      1
+            g       =          −       α2 α5Z .        (13)     for diagrams with vacuum polarization insertions [25];
+                         8505π 54                               three and more QED loops up to order α2Z [3]; recoil
+The total magnetic-loop correction is the sum of                and radiative recoil [49–51] (see also [52]); nuclear po-
+(11,12,13),                                                     larizability [53] and susceptibility [54]; as well as leading
+                                                                weak [55] and hadronic effects [56, 57].
+                g ML = 0.064387 . . . α2 α5Z ,          (14)       For carbon and silicon the theoretical error in the sec-
+                                                                ond row of Table I is dominated by the finite nuclear size
+a small effect, as expected [25]. Finally, we sum (9,10,14)     effects, whose error is respectively δg = 7 × 10−13 and
+and get the total new correction,                               δg = 31×10−12. For helium, the main uncertainty comes
+                                                                from the poorly known one-loop corrections extrapolated
+              ∆g (2,5) = 0.479287(90)α2α5Z ,            (15)    from numerical computation.
+                                                                   We estimate the remaining error due to still miss-
+or, equivalently, a new contribution to b50 , defined in (4),
+                                                                ing higher order terms by the leading logarithm
+                                                                  α 2 6
+                                                                       αZ ln3 α−2
+                                                                    
+                    ∆b50 = 4.7304(9).                   (16)      π             Z . In carbon and silicon, this logarithmic
+                                                                term exceeds other uncertainties as well as our correc-
+The error estimate in this coefficient refers to the numer-     tion. It also exceeds the uncertainty estimated in [16],
+ical uncertainty in the three-loop master integrals. We         where for Si ion the error was 139 · 10−12 .
+                                                                                                                                     4
+
+   It may seem ironic that after all the effort of computing           future measurements of g-factors, an effort we admire
+∆b50 our predictions for g have larger uncertainties than              and encourage.
+before our work. We believe however that this conserva-
+tive treatment of unknown higher orders is necessary.
+   In [15], b50 was fitted and the higher-order terms were                              ACKNOWLEDGMENTS
+neglected. This procedure raises some concerns since the
+next term, b63 , is logarithmically enhanced. For small Z,                We thank Zoltan Harman for helpful discussions. We
+that enhancement may overshadow the b50 term. Yet,                     thank Jorge Mondéjar for collaboration in the early
+with experimental results available only for carbon and                stages of this project. The loop diagrams were calcu-
+silicon it was impossible to constrain that higher-order               lated with FORM [58]. This research was supported by
+term. Now that the b50 term is at hand, one can fit                    Science and Engineering Research Canada (NSERC) and
+the logarithmically enhanced term b63 while neglecting                 by the Munich Institute for Astro- and Particle Physics
+parametrically suppressed terms starting from b62 .                    (MIAPP) of the DFG cluster of excellence “Origin and
+   In this way, our result will help derive full benefit from          Structure of the Universe.”
+
+
+
+TABLE I. Bound electron g-factor for helium, carbon and silicon ions. The error related to missing higher order contributions
+                  2 6 3 −2
+is estimated by α
+                π
+                    αZ ln αZ .
+                                 4
+Contribution                         He+                         12
+                                                                   C5+                         28
+                                                                                                 Si13+                   Source
+Dirac/Breit value                    1.999 857 988 825 37(6)       1.998 721 354 392 1(6)        1.993 023 571 557(3)    [20]
++ other known corrections            2.002 177 406 711 41(55)      2.001 041 590 168 6(12)       1.995 348 957 825(39)   [16, 22]a
+
+g SE                              0.000 000 000 000 02            0.000 000 000 005 0           0.000 000 000 348        (this work)
+g LBL                            −0.000 000 000 000 01           −0.000 000 000 001 5          −0.000 000 000 102        (this work)
+g ML                              0.000 000 000 000 00            0.000 000 000 000 6           0.000 000 000 038        (this work)
+  α 2
+        α6Z ln3 α−2
+    
+ π               Z                0.000 000 000 000 00(3)         0.000 000 000 000 0(93)       0.000 000 000 000(583)
+Total                             2.002 177 406 711 42(55)        2.001 041 590 172 7(94)       1.995 348 958 109(584)
+a The only change with respect to [16] is that we used the new evaluation of [22] for the one-loop corrections.
+
+
+
+
+                                                                 [10] S. Sturm, M. Vogel, F. Köhler-Langes, W. Quint,
+                                                                      K. Blaum, and G. Werth, Atoms 5, 4 (2017).
+                                                                 [11] A. Wagner,       S. Sturm,      F. Köhler,    D. A.
+ [1] P. J. Mohr, D. B. Newell,                 and B. N.              Glazov,      A.     V.     Volotka,     G.     Plunien,
+     Taylor,             Rev. Mod. Phys. 88, 035009 (2016),           W. Quint, G. Werth, V. M. Shabaev,                 and
+     arXiv:1507.07956 [physics.atom-ph].                              K.     Blaum,      Phys. Rev. Lett. 110, 033003 (2013),
+ [2] J. S. Schwinger, Phys. Rev. 73, 416 (1948).                      arXiv:1406.6501 [physics.atom-ph].
+ [3] T. Aoyama, M. Hayakawa, T. Kinoshita,              and      [12] M.         Vogel         and         W.          Quint,
+     M.       Nio,      Phys. Rev. Lett. 109, 111807 (2012),          Springer Tracts Mod. Phys. 256, 73 (2014).
+     arXiv:1205.5368 [hep-ph].                                   [13] R. Soria Orts, J. R. Crespo López-Urrutia, H. Bruhns,
+ [4] S.        Laporta,        Phys. Lett. B772, 232 (2017),          A. J. González Martı́nez, Z. Harman, U. D.
+     arXiv:1704.06996 [hep-ph].                                       Jentschura, C. H. Keitel, A. Lapierre, H. Tawara,
+ [5] G. Gabrielse, Adv. Ser. Direct. High Energy Phys. 20, 157 (2009).I. I. Tupitsyn, J. Ullrich,      and A. V. Volotka,
+ [6] H. Häffner, T. Beier, N. Hermanspahn, H. J. Kluge,              Phys. Rev. A76, 052501 (2007).
+     W. Quint, S. Stahl, J. Verdú,          and G. Werth,       [14] M. S. Safronova, D. Budker, D. DeMille, D. F. J.
+     Phys. Rev. Lett. 85, 5308 (2000).                                Kimball, A. Derevianko, and C. W. Clark, “Search
+ [7] T. Beier, H. Haffner, N. Hermanspahn, S. G. Karshen-             for New Physics with Atoms and Molecules,” (2017),
+     boim, H. J. Kluge, W. Quint, S. Stahl, J. Verdu, and             arXiv:1710.01833.
+     G. Werth, Phys. Rev. Lett. 88, 011603 (2001).               [15] S. Sturm, F. Köhler, J. Zatorski, A. Wagner, Z. Har-
+ [8] F. Köhler, S. Sturm, A. Kracke, G. Werth,                       man, G. Werth, W. Quint, C. H. Keitel, and K. Blaum,
+     W. Quint, and K. Blaum, J. Phys. B48, 144032 (2015),             Nature 506, 467 (2014).
+     arXiv:1604.04380 [physics.atom-ph].                         [16] J. Zatorski,     B. Sikora,     S. G. Karshenboim,
+ [9] S.    Sturm,     A.     Wagner,      M.    Kretzschmar,          S. Sturm, F. Köhler-Langes, K. Blaum, C. H. Kei-
+     W. Quint,        G. Werth,           and K. Blaum,               tel, and Z. Harman, Phys. Rev. A96, 012502 (2017),
+     Phys. Rev. A87, 030501 (2013).                                   arXiv:1703.10649 [physics.atom-ph].
+                                                                                                                               5
+
+[17] V. M. Shabaev, D. A. Glazov, N. S. Oreshkina, A. V.                stein,                     Phys. Lett. B549, 321 (2002),
+     Volotka, G. Plunien, H.-J. Kluge, and W. Quint, Phys.              arXiv:hep-ph/0210069 [hep-ph].
+     Rev. Lett. 96, 253002 (2006).                                 [38] Z. Harman, private communication (2017).
+[18] V. A. Yerokhin, E. Berseneva, Z. Harman, I. I. Tupitsyn,      [39] J. Zatorski, N. S. Oreshkina, C. H. Keitel, and Z. Har-
+     and C. H. Keitel, Phys. Rev. Lett. 116, 100801 (2016).             man, Phys. Rev. Lett. 108, 063005 (2012).
+[19] V. A. Yerokhin, E. Berseneva, Z. Harman, I. I. Tupit-         [40] H. Grotch, Phys. Rev. Lett. 24, 39 (1970).
+     syn, and C. H. Keitel, Phys. Rev. A94, 022502 (2016),         [41] M. I. Eides and H. Grotch, Ann. Phys. 260, 191 (1997).
+     arXiv:1606.08620 [physics.atom-ph].                           [42] A. Czarnecki, K. Melnikov, and A. Yelkhovsky, Phys.
+[20] G. Breit, Nature 122, 649 (1928).                                  Rev. A63, 012509 (2000), hep-ph/0007217.
+[21] K.        Pachucki          and        M.          Puchal-    [43] S. G. Karshenboim, V. G. Ivanov, and V. M. Shabaev,
+     ski,                     Phys. Rev. A96, 032503 (2017),            J. Exp. Theor. Phys. 93, 477 (2001), [Zh. Eksp. Teor.
+     arXiv:1707.08518 [physics.atom-ph].                                Fiz.120,no.3,546(2001)].
+[22] V.       A.       Yerokhin        and        Z.       Har-    [44] V. A. Yerokhin, P. Indelicato, and V. M. Shabaev,
+     man,                     Phys. Rev. A95, 060501 (2017),            Phys. Rev. Lett. 89, 143001 (2002).
+     arXiv:1704.08080 [physics.atom-ph].                           [45] R. N. Lee, A. I. Milstein, I. S. Terekhov,           and
+[23] V. A. Yerokhin, P. Indelicato,              and V. M.              S. G. Karshenboim, Phys. Rev. A71, 052501 (2005),
+     Shabaev,             Phys. Rev. Lett. 91, 073001 (2003),           arXiv:hep-ph/0412026 [hep-ph].
+     arXiv:hep-ph/0302268 [hep-ph].                                [46] V. A. Yerokhin, P. Indelicato, and V. M. Shabaev,
+[24] V. A. Yerokhin, P. Indelicato, and V. M. Shabaev, Phys.            Phys. Rev. A69, 052503 (2004).
+     Rev. A71, 040101 (2005), hep-ph/0411348.                      [47] K. Pachucki, U. D. Jentschura, and V. A. Yerokhin,
+[25] V.      A.      Yerokhin        and      Z.       Harman,          Phys. Rev. Lett. 93, 150401 (2004), erratum Phys. Rev.
+     Phys. Rev. A88, 042502 (2013).                                     Lett. 94, 229902(E) (2005), hep-ph/0411084.
+[26] K. Pachucki, A. Czarnecki, U. D. Jentschura, and              [48] V. Yerokhin, C. Keitel, and Z. Harman, Journal of
+     V. A. Yerokhin, Phys. Rev. A72, 022108 (2005),                     Physics B: Atomic, Molecular and Optical Physics 46,
+     physics/0506227.                                                   245002 (2013).
+[27] A.        Czarnecki         and        R.          Szafron,   [49] V.     M.     Shabaev      and     V.    A.    Yerokhin,
+     Phys. Rev. A94, 060501 (2016),                                     Phys. Rev. Lett. 88, 091801 (2002).
+     arXiv:1611.04875 [physics.atom-ph].                           [50] T. Beier, Phys. Rep. 339, 79 (2000).
+[28] U. D. Jentschura, Phys. Rev. A79, 044501 (2009).              [51] K. Pachucki, Phys. Rev. A78, 012504 (2008).
+[29] K. Pachucki, Phys. Rev. Lett. 72, 3154 (1994).                [52] D. A. Glazov, A. V. Volotka, V. M. Shabaev, and G. Plu-
+[30] M. I. Eides and V. A. Shelyuto, Phys. Rev. A52, 954                nien, Springer Tracts Mod. Phys. 256, 137 (2014).
+     (1995), hep-ph/9501303.                                       [53] A. V. Nefiodov, G. Plunien, and G. Soff, Phys. Rev.
+[31] M. Dowling, J. Mondéjar, J. H. Piclum,                and         Lett. 89, 081802 (2002).
+     A. Czarnecki, Phys. Rev. A81, 022509 (2010),                  [54] U. D. Jentschura, A. Czarnecki, K. Pachucki, and V. A.
+     arXiv:0911.4078 [hep-ph].                                          Yerokhin, Int. J. Mass Spectrometry 251, 102 (2006),
+[32] S. G. Karshenboim, Phys. Lett. A266, 380 (2000).                   arXiv:physics/0510049 [physics].
+[33] V. M. Shabaev, in Precision Physics of Simple Atomic          [55] A.     Czarnecki,    B.    Krause,        and    W.    J.
+     Systems, edited by S. G. Karshenboim and V. B. Smirnov             Marciano,               Phys. Rev. Lett. 76, 3267 (1996),
+     (Springer, Berlin, 2003) p. 97, physics/0211087.                   arXiv:hep-ph/9512369 [hep-ph].
+[34] S. Laporta and E. Remiddi, Phys. Lett. B379, 283              [56] D.          Nomura          and          T.        Teub-
+     (1996), hep-ph/9602417.                                            ner,                       Nucl. Phys. B867, 236 (2013),
+[35] S. Laporta, Int. J. Mod. Phys. A15, 5087 (2000),                   arXiv:1208.4194 [hep-ph].
+     hep-ph/0102033.                                               [57] A.     Kurz,    T.    Liu,    P.    Marquard,        and
+[36] A. V. Smirnov, Comput. Phys. Commun. 189, 182 (2014),              M.       Steinhauser,      Phys. Lett. B734, 144 (2014),
+     arXiv:1408.2372 [hep-ph].                                          arXiv:1403.6400 [hep-ph].
+[37] S.     G.    Karshenboim        and     A.      I.     Mil-   [58] J. A. M. Vermaseren, “New features of FORM,” (2000),
+                                                                        math-ph/0010025.
+

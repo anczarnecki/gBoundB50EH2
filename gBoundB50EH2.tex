@@ -1,0 +1,140 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{newpxtext,newpxmath}
+\usepackage[left=2.1cm,right=2.1cm,top=1.9cm,bottom=2.1cm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,bm}
+\usepackage{tabularx,booktabs,array,xltabular}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage[most]{tcolorbox}
+\usepackage{slashed}
+\usepackage{fancyhdr}
+\usepackage[colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent,pagebackref]{hyperref}
+% one bibliography at the end; each entry lists the pages that cite it (ac:cite, "In LaTeX")
+\renewcommand*{\backref}[1]{}
+\renewcommand*{\backrefalt}[4]{\ifcase #1 [not cited]\or [cited on p.~#2]\else [cited on pp.~#2]\fi}
+
+\definecolor{accent}{HTML}{1F6F78}
+\definecolor{soft}{HTML}{EAF3F4}
+\definecolor{muted}{HTML}{5B6B7A}
+
+\newcommand{\Za}{Z\alpha}
+\newcommand{\lead}[1]{\textbf{#1}}
+\newcommand{\stat}[1]{\textsf{\footnotesize[#1]}}
+\newcommand{\cmd}[1]{{\par\smallskip\noindent\footnotesize\ttfamily\raggedright #1\par\smallskip}}
+\providecommand{\eprint}[2][]{\href{https://arxiv.org/abs/#2}{arXiv:#2}}
+
+\titleformat{\section}{\sffamily\bfseries\Large\color{accent}}{}{0em}{}
+\titlespacing*{\section}{0pt}{14pt plus 2pt minus 1pt}{4pt}
+\renewcommand{\thesubsection}{\thesection\Alph{subsection}}
+\titleformat{\subsection}{\sffamily\bfseries\normalsize\color{accent}}{\thesubsection.}{0.5em}{}
+\titlespacing*{\subsection}{0pt}{9pt plus 2pt minus 1pt}{2pt}
+\setlist{leftmargin=1.5em,itemsep=2pt,topsep=2pt,parsep=0pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.5pt}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}The Euler--Heisenberg constant $b_{50}$ by Sinc sums: project report}
+\fancyfoot[R]{\footnotesize\sffamily\color{muted}\thepage}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\tolerance=1200\relax
+\setlength{\emergencystretch}{2em}
+
+%======================================================================================================
+% SESSIONS. Each session writes one file report/NN<name>.tex (the name of its prompt) that begins with
+%   \session{NN}{date}{its prompt file in prompts/, or empty}{result in one line}{resume id}
+% \session sets the section's number to NN and writes one line into the .aux file; on the next run (latexmk
+% reruns by itself) these lines fill the table of sessions and the list "Resuming a session" on page 1.
+% build.sh writes build/sessions.tex: one \input line per file report/[0-9]*.tex, in order of name.
+%======================================================================================================
+\makeatletter
+\newcommand{\sessionrows}{}
+\newcommand{\sessionresumes}{}
+\newcommand{\session}[5]{%
+  \renewcommand{\thesection}{#1}%
+  \immediate\write\@auxout{\string\sessionentry{\unexpanded{#1}}{\unexpanded{#2}}{\unexpanded{#3}}%
+    {\unexpanded{#4}}{\unexpanded{#5}}}}
+\newcommand{\sessionentry}[5]{%
+  \g@addto@macro\sessionrows{#1 & #2 & \sessionprompt{#3} & #4\\}%
+  \g@addto@macro\sessionresumes{\sessionresume{#1}{#5}}}
+\newcommand{\sessionnull}[5]{}
+\AtEndDocument{\let\sessionentry\sessionnull}
+\newcommand{\sessionprompt}[1]{\if\relax\detokenize{#1}\relax request in the session\else
+  \texttt{prompts/}\allowbreak\texttt{#1}\fi}
+% Session 00 is the audit session of gBoundB60 that wrote the plan: it resumes in that project's folder.
+\newcommand{\sessionfolder}[1]{\in@{,#1,}{,00,}\ifin@ gBoundB60\else gBoundB50EH2\fi}
+\newcommand{\sessionresume}[2]{Session #1\in@{,#1,}{,00,}\ifin@{} (the audit session of gBoundB60)\fi:
+  \cmd{cd \textasciitilde/gitProjects/\sessionfolder{#1} \&\&\\
+  claude -{}-dangerously-skip-permissions -{}-model opus -{}-effort max -{}-resume #2}}
+\makeatother
+
+\begin{document}
+
+{\sffamily\bfseries\LARGE\color{accent} The Euler--Heisenberg constant $b_{50}$ of the bound-electron $g$ factor by Sinc sums}\\[3pt]
+{\sffamily\large Project report: the plan (Section 00), then one section per session. Built \number\day\ \ifcase\month\or January\or February\or March\or April\or May\or June\or July\or August\or September\or October\or November\or December\fi\ \number\year}
+
+%======================================================================================================
+% STATE BOX. Every session rewrites report/state.tex.
+%======================================================================================================
+\begin{tcolorbox}[breakable,colback=soft,colframe=accent,boxrule=0.5pt,arc=2pt,left=6pt,right=6pt,top=4pt,bottom=4pt,
+  title={\sffamily\bfseries Where the project stands},fonttitle=\small]
+\input{report/state}
+\end{tcolorbox}
+
+% The rows come from the \session lines of report/*.tex; nothing to edit here.
+{\small
+\begin{xltabular}{\textwidth}{@{}L{0.04\textwidth} L{0.1\textwidth} L{0.2\textwidth} Y@{}}
+\toprule
+\textbf{No.} & \textbf{Date} & \textbf{Prompt} & \textbf{Result in one line}\\
+\midrule
+\endhead
+\sessionrows
+\bottomrule
+\end{xltabular}}
+
+\lead{Resuming a session.} A command printed in two lines is one command; the break after \texttt{\&\&} can be
+pasted as it is. A session resumes only in the folder where it ran: session 00 in
+\texttt{\textasciitilde/gitProjects/gBoundB60}, every later one in \texttt{\textasciitilde/gitProjects/gBoundB50EH2}
+on mubasher.
+\sessionresumes
+
+\lead{Rules for every session} (\texttt{CLAUDE.md} of this folder).
+\begin{enumerate}
+\item Session $n$ executes \texttt{prompts/$n$\textit{name}.md}. Before it ends, it writes the prompt of the next
+  session under the next number and points \texttt{PROMPT.md} to it.
+\item It writes its section in \texttt{report/$n$\textit{name}.tex}, beginning with \texttt{\textbackslash session},
+  which fills the table and the list above. The section holds results in at most two pages, each number with
+  what it means and a label; points for Andrzej; connections with his other projects; files. Derivations go to
+  \texttt{notes/}, calculations to scripts in \texttt{calc/} or programs in \texttt{gen/} and \texttt{tests/} that print
+  their checks.
+\item It rewrites the box above (\texttt{report/state.tex}) and builds with
+  \texttt{cd \textasciitilde/gitProjects/gBoundB50EH2 \&\& sh build.sh}: 0 overfull boxes, 0 undefined references. A
+  new citation goes into \texttt{report/bib/ac.bib}, and also into \texttt{claude.org} under ``for ac.bib'' when the
+  record is not yet in ac.bib.
+\item It writes its entry in \texttt{claude.org} (questions for Andrzej as NEEDS ANDRZEJ lines, repeated in the
+  session's last reply), updates \texttt{HANDOFF.md}, and commits its own files on \texttt{main} and pushes them to
+  the private GitHub copy, pulling first. Other projects (gBoundB50EH, gBoundB60 in all its clones, the templates) are read only.
+\end{enumerate}
+
+\lead{Labels.}
+\begin{itemize}
+\item \stat{verified}: read in the paper cited (file in \texttt{papers/}), or computed by a script or program of
+  this project.
+\item \stat{summary}: taken from an abstract or from another project's notes.
+\item \stat{inference}: a conclusion from verified facts, not computed.
+\item \stat{estimate}: arithmetic or judgement.
+\end{itemize}
+
+%======================================================================================================
+% THE SESSIONS: one file each, report/NN<name>.tex, listed in build/sessions.tex by build.sh.
+%======================================================================================================
+\input{build/sessions}
+
+% andrzej.bst and ac.bib are found through BSTINPUTS and BIBINPUTS, which build.sh sets on either laptop.
+\bibliographystyle{andrzej}
+\bibliography{ac}
+\end{document}

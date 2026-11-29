@@ -1,0 +1,351 @@
+                                                                                                                                                                Alberta Thy 27-16
+                                                                                                                                                               TUM-HEP-1069/16
+                                                           Light-by-light scattering in the Lamb shift and the bound electron g factor
+                                                                                          Andrzej Czarnecki1 and Robert Szafron a1
+                                                                      1
+                                                                       Department of Physics, University of Alberta, Edmonton, Alberta, Canada T6G 2G7
+                                                                   We compute an O α2 (Zα)6 contribution to the hydrogen-atom Lamb shift arising from the
+                                                                                                
+                                                                light-by-light scattering. Analogous diagrams, with one atomic electric field insertion replaced by an
+                                                                external magnetic field, contribute to the gyromagnetic factor of the bound electron at O α2 (Zα)4 .
+                                                                                                                                                                     
+                                                                We also calculate the contribution to the gyromagnetic factor from the muon magnetic loop.
+
+
+
+
+arXiv:1611.04875v2 [physics.atom-ph] 30 Nov 2016
+                                                                                                      I.   INTRODUCTION
+
+                                                     Light-by-light scattering (LBL) arises when a virtual charged particle induces an interaction among photons. Be-
+                                                   cause of the charge conjugation symmetry of quantum electrodynamics (QED), the number nγ of the coupled photons
+                                                   must be even [1]. When nγ = 4, a number of phenomena result that manifest themselves, for example, by a slight
+                                                   change of energy levels in hydrogen. Averaged over possible spin orientations of the electron and the proton, this
+                                                   constitutes a part of the Lamb shift.
+                                                     Examples of possible processes are shown in Fig. 1. Fig. 1(a) shows the lowest order contribution of the so-called
+
+                                                                      e                     e
+
+
+
+                                                                      N                     N
+                                                                                (a)                              (b)                               (c)
+
+                                                   FIG. 1. Examples of light-by-light scattering contributions to the Lamb shift. Thin lines denote electrons and the thick one is
+                                                   the nucleus.
+
+                                                   Wichmann-Kroll potential, first considered in [2, 3]. Its effect is O α(Zα)6 and shifts the 1S level
+                                                                                                                                         
+                                                                                                                                                                 of hydrogen
+                                                   (Z = 1) by 2.5 kHz. For comparison, the total Lamb shift of the 1S level starts at O α(Zα)4 ln Zα and is about 8
+                                                   MHz (for a review of the theory of the Lamb     shift see [4–6]).
+                                                      Fig. 1(b) is an example of an O α2 (Zα)5 effect. Such LBL effects were computed in [7–10] and confirmed in [11];
+                                                   they shift the 1S level by −5.3 kHz. 
+                                                      Finally, Fig. 1(c) is an O α3 (Zα)4 LBL contribution to the Lamb shift that enters through the slope of the Dirac
+                                                   form factor computed at this order in [12].
+                                                      A peculiarity of atomic physics is that a given QED Feynman diagram gives rise to contributions at various orders
+                                                   in Zα. In this
+                                                                 paper, we determine the effect of diagrams similar to Fig. 1(b) in the next order in the Zα expansion,
+                                                   O α2 (Zα)6 . Effects related to the self-energy of the electron at this order were studied in [13], but the LBL
+                                                   contribution was not included there.
+                                                      Of course, attaching an extra photon to the electron loop would give zero because of the Furry theorem [1]. Instead,
+                                                   we consider a different region of momenta q1,2 of the two photons exchanged between the nucleus and the electron
+                                                   loop (“Coulomb photons”).
+                                                      It is convenient to classify effects of photon exchanges according to how the momentum they carry scales with the
+                                                   atomic number Z. Results O α2 (Zα)5 are obtained when the Coulomb photons are hard, |qi | ∼ me ≫ me Zα.
+                                                                                               
+                                                   They scale like the momentum inside the LBL loop that is of the order of me (there is no dependence on Z). In
+                                                   this case, the momentum transferred between the electron and the nucleus (that scales like Zαme ) can be neglected.
+                                                   This gives rise to a contact interaction between the electron and the nucleus, as shown in the upper panel of Fig. 2.
+                                                   This interaction creates an effective potential proportional   to (Zα)2 δ 3 (r) [14, 15], scaling with the nuclear charge as
+                                                   ∼ (Zα)5 and contributing to the Lamb shift at O α2 (Zα)5 .
+                                                      In this paper, we consider instead a situation where both Coulomb photons carry a small momentum, q~i ≪ me .
+                                                   Then the LBL loop can be expanded in qi . The leading term in this expansion is proportional to (Zα)2 qq12·q       2
+                                                                                                                                                                     q2
+                                                                                                                                                                        [13, 16].
+                                                                                                                                                                         1   2
+
+
+
+
+                                                   a Present address: Physik Department T31, James-Franck-Str. 1, Technische Universität München, D85748 Garching, Germany
+                                                                                                                              2
+
+The resulting interaction is illustrated in the lower panel of Fig. 2. In position space this term is proportional to the
+square of the electric field E 2 . Since the electric field scales as ∼ Zα/r2 ∼ (Zα)3 , this contribution is O α2 (Zα)6 .
+                                                                                                                       
+  The corresponding effect on the Lamb shift is presented in Section II. An analogous effect on the bound-electron
+gyromagnetic factor (g) is described in Section III.
+
+                                   e                 e                 e                      e
+
+                                                                       N                     N
+                                   N                 N
+                                          (a)                                     (b)
+
+
+                                                                       e                      e
+
+
+
+                                                                           A0              A0
+                                          (c)                                     (d)
+
+FIG. 2. Matching with all photons hard (upper panel). Here, Coulomb photons are part of short-distance loops (a) that can
+be matched onto a point interaction (b). When the Coulomb field carries soft momentum (lower panel), the remaining two
+short-distance loops in (c) are shrunk
+                                     into an effective vertex connecting two electron fields and two Coulomb photons (d).
+This results in corrections O (Zα)6 .
+
+
+
+
+                             LBL CONTRIBUTION TO THE LAMB SHIFT AT O α2 (Zα)6
+                                                                                                        
+                       II.
+
+
+
+
+                             (a)                             (b)                                  (c)
+
+FIG. 3. Light-by-light scattering contributions to the Lamb shift. Crosses in (a) and (b) denote couplings of the electric field
+photons in whose momenta we expand. (c): an example of a hard-momentum diagram which cancels the logarithmic divergence
+induced by (a) and (b).
+
+  The contribution of diagrams in Fig. 3(a,b) to the scattering amplitude T of an electron on an electric field [13] is
+found by computing two-loop integrals with the result
+                                                  ∆TLBL = χLBL q1 · q2 ,                                                    (1)
+                                                           43    133 2
+                                                   χLBL =     −        π ,                                                  (2)
+                                                          144 3456
+where q1,2 denote the momenta of the Coulomb photons in Fig. 2(d). The effective operator induced by the diagrams
+in Fig. 3 is proportional to the square of the electric field [13], E 2 ∼ 1/r4 . The expectation value of this operator in
+the hydrogen ground state has an ultraviolet divergence. In momentum space r−4 → k, while the Fourier transform
+                                                                                                     ´ 3
+of the charge density behaves at large k as 1/k 4 . Altogether, the expectation value behaves like kdk4 k , and diverges
+logarithmically.
+                                                                                                                         3
+
+   This divergence is canceled by other diagrams, such as shown in Fig. 3(c), where all photons are hard. In the sum
+of all contributions only a logarithm of the ratio of scales survives. Its contribution to the nS energy levels is
+                                                  α 2 (Zα)6
+                                         ∆En =                  ln (Zα)2 · 4χLBL .                                     (3)
+                                                   π      n3
+For example, the 1S-2S energy splitting in hydrogen (Z = 1) is decreased by about 280 Hz. For comparison, the
+experimental uncertainty is just 10 Hz [17].
+  The 1S-2S splitting is also of experimental interest in the hydrogen-like helium ion He+ (Z = 2) [18, 19]. The
+correction we have found reduces that splitting by a much larger amount, 15.5 kHz.                                  
+  The effect we have found modifies the so-called coefficient B61 [13, 20] in front of the term O α2 (Zα)6 ln (Zα)     .
+                                                                                                                  −2
+
+The total linear logarithmic contribution to the ground state energy in this order becomes
+                               α 2                 
+                                          6        −2 413 581     4            2027 2 616
+                     ∆E1S =          (Zα) ln (Zα)              + N (1S) +           π −         ln(2)              (4)
+                                π                       64 800    3             864         135
+                                                                                      
+                                 2           40 2                   43 133 2
+                               − π 2 ln(2) +    ln (2) + ζ(3) + − +            π          ,
+                                 3            9                     36 864          LBL
+
+where N (1S) was calculated in [20]. The operator E 2 contributes also to the normalized difference of expectation
+values for S states considered in [13],
+                                   (Zα)2                   (Zα)2           (Zα)2
+                                                                               
+                                                  3
+                                              = n    nS          nS  −  1S         1S                          (5)
+                                     r4                      r4              r4
+                                                                                
+                                                                     2   1     1
+                                              = 8(Zα)6 Hn − ln n − −       + 2 ;                               (6)
+                                                                     3 2n 6n
+              Pn
+where Hn = k=1 k1 are harmonic numbers. Hence, this observable is also changed by our additional contribution to
+the coeffiecient of 1/r4 in Eq. (2) (see Eq. (2.10) in [13]).
+
+
+                                III.   THE g FACTOR OF A BOUND ELECTRON
+
+   When one of the Coulomb photons in Fig. 3(a,b) is replaced by an external magnetic field, we obtain an effective
+interaction contributing to the bound electron g-factor, as shown in Fig. 4. Momenta in both loops are on the order
+
+
+                                                                     e                     e
+
+                                                   A
+                                                                         A0            A
+
+FIG. 4. The LBL contribution to the bound electron g-factor is shrunk to a point interaction. The effective vertex contains
+two different operators, see text.
+
+of the electron mass and the loops can be treated as short-distance processes, compared with the size of the atom.
+They induce effective low energy operators, like in the case of the Lamb shift. We depict the matching procedure in
+Fig. 4. Two low-energy operators [21] contribute to the effective vertex,
+
+                                             e2
+                                                  2ησ ij B ik ∇j E k + ξσ ij B ij ∇k E k .
+                                                                                        
+                                       δV =                                                                           (7)
+                                             2m
+                                                                1
+                                                                    i j
+Here we use a d-dimensional notation (d = 3 − 2ǫ), σ ij = 2i        σ , σ and B ij = ∇i Aj − ∇j Ai . The two terms in (7)
+differ only by the contraction of vector indices. In an S-state only scalar averages of both operators contribute. The
+O α2 correction to the g-factor due to the LBL contribution in an S-state is, in the limit d → 3,
+                                                                            
+                                                (2)              4   2
+                                               gLBL = 16(Zα)           η+ξ .                                          (8)
+                                                                     3
+                                                                                                                                4
+
+                                                                        α 2        31 2   22                  α 2    16  25 2
+                                                                                                                             
+We find that diagrams of the type shown in Fig. 4 contribute ∆η =       4π         72 π − 9        and ∆ξ =   4π     9 − 54 π    ,
+giving
+                                                            α 2 16 − 19π 2
+                                             (2)
+                                           gLBL = (Zα)4                        .                                            (9)
+                                                            π        108
+For completeness let us show the total contribution to parameters ξ and η at the order α2 , including previously
+calculated vacuum polarization and self-energy diagrams [21]
+             α 2  2528 169            
+                                              31 2 22
+                                                       
+                                                                 283 169 2       4 2        2        16
+                                                                                                        
+        η=                 −      π2     +       π −          −      +      π −    π ln 2 + ζ(3) −        ,   (10)
+              4π       81      54     VP      72     9 LBL       10     120     15          5        3ε
+             α 2  2674 91                                                                         
+                                            16 25 2            152 319 2 68 2              102        4
+        ξ=                 − π2         +       − π          −      +      π −    π ln 2 +     ζ(3) +       . (11)
+              4π       81     27     VP      9    54   LBL      15     45       5           5         3ε
+For the 1S state, the total correction to the g-factor including the LBL contribution is
+                                                      α 2           56
+                                                                               
+                                       g (2) ≈ (Zα)4          −18.03 −    ln Zα .                                          (12)
+                                                       π                9
+                                      2
+The total correction of the order α π    (Zα)4 , including the light-by-light contribution becomes
+                2
+                      (Z α)4 28
+                              
+                 α                                 258917 4            8          113 2 379 2           379
+       g (2) =            3
+                                   ln[(Z α)−2 ] +         − ln k0 − ln k3 +           π −      π ln 2 +     ζ(3)
+                 π      n       9                  19440     9         3          810       90          60
+                 16 − 19π 2
+                                                                              
+                                    1       985     5 2      5 2           5
+             +                    +      −      −      π +      π ln 2 −     ζ(3) ,                                        (13)
+                    108      LBL    n      1728 144          24           16
+where k0 and k3 are Bethe-logarithms defined and calculated in [21].
+   Measurements    of the bound g-factor are the best current source of the electron atomic mass [22]. Since corrections
+O α2 (Zα)5 are not yet known, data with various values of Z are used to fit them.
+             
+                                                                                            In this approach, also the
+                                                                               2     5
+                                                                                       
+sensitivity to the presently found LBL effects is diminished. Once the O α (Zα) corrections become available, an
+analogous fit will be used to constrain even higher order effects and further improve the knowledge of the electron
+mass. Then our O α2 (Zα)4 LBL result will allow for a reliable result.
+   A contribution to the bound-electron g-factor can also be obtained from diagrams in Fig. 3(a,b) by replacing one
+of the photons   connecting the electron line to the LBL loop by an external magnetic field. This results in an effect
+O α(Zα)5 , already evaluated in [23, 24].
+            
+
+
+
+                              IV.   MAGNETIC LOOP WITH VIRTUAL MUONS
+
+
+
+                                                   e
+                                                       µ
+                                                                    A
+                                              N
+
+                                       FIG. 5. Magnetic loop with a virtual muon.
+
+  Recently [25] the contribution of virtual muon loops to the bound electron g-factor has been computed. Here we
+reevaluate the magnetic loop, Fig. 5, that on the basis of the results in [25] seems easiest to confirm experimentally
+among the LBL effects induced by virtual muons. We find its contribution to be
+                                                                         3
+                                                        7             me
+                                         gML (muon) =      α (Zα)5           .                                    (14)
+                                                       216            mµ
+This turns out to be the same as the magnetic loop containing a virtual electron [23, 24], except for the additional
+                3
+factor (me /mµ ) . With hindsight this is easy to explain. The magnetic interaction in Fig. 5 involves a scattering
+                                                                                                                       5
+
+of the external magnetic field photon on the virtual muon (that interacts with the nucleus via Coulomb photons
+indicated by dashed lines) before coupling to the atomic electron. This is an example of the Delbrück scattering. The
+amplitude of this scattering is inversely proportional to the cube of the virtual fermion mass, a consequence of gauge
+invariance [23].
+  Numerically, (14) gives gML (muon) = 5.5 · 10−22 for hydrogen, Z = 1, and 4.3 · 10−18 for Z = 6, the much studied
+carbon ion. Both numbers are about two orders of magnitude smaller than the values given in [25]. Thus, contrary
+to the conclusion [25], we believe that the effect of the magnetic muon loop is too small to discern because of nuclear
+uncertainties.
+
+
+                                                V.   CONCLUSIONS
+
+   We have presented new contributions to the Lamb shift and the bound-electron g factor in hydrogen-like systems,
+arising from the light-by-light scattering.
+   For the g factor, the new LBL contributions will influence the determination of the electron mass when the
+O α2 (Zα)5 corrections become available. We also found that the effect of the muon magnetic loop is equal to
+the analogous effect for the electron loop [23] multiplied by three powers of the electron to muon mass ratio. This
+simple scaling is valid only for particles whose masses are larger than the inverse atom radius and smaller than the
+inverse nucleus radius. For light hydrogen-like ions, both the electron and the muon satisfy these conditions but for
+example the tau lepton does not. For the tau, we expect that the effect will be decreased by the nucleus form-factor
+effects and further modified by the nuclear recoil.
+   For the Lamb shift, we have found a new logarithmic effect that decreases the theoretical prediction for the 1S-2S
+splitting by an amount 28 times larger than the experimental error. This finding strengthens the message of the
+recent review of the proton radius puzzle [26]: the theory of the hydrogen spectrum has to be further scrutinized and
+its every aspect should be checked.
+
+
+                                              ACKNOWLEDGMENTS
+
+  We thank Z. Harman, R. Pohl, and V. A. Yerokhin for useful comments. This research was supported by Natural
+Sciences and Engineering Research Council (NSERC) of Canada.
+
+
+
+
+ [1] W. H. Furry, Phys. Rev. 51, 125 (1937).
+ [2] E. Wichmann and N. M. Kroll, Phys. Rev. 96, 232 (1954).
+ [3] E. H. Wichmann and N. M. Kroll, Phys. Rev. 101, 843 (1956).
+ [4] M. Eides, H. Grotch, and V. Shelyuto, Theory of Light Hydrogenic Bound States, Springer Tracts in Modern Physics
+     (Springer, Berlin, 2007).
+ [5] V. Yerokhin and V. Shabaev, Journal of Physical and Chemical Reference Data 44, 033103 (2015).
+ [6] P. J. Mohr, D. B. Newell, and B. N. Taylor, Rev. Mod. Phys. 88, 035009 (2016), arXiv:1507.07956 [physics.atom-ph].
+ [7] M. I. Eides, H. Grotch, and P. Pebler, Phys. Rev. A50, 144 (1994), arXiv:hep-ph/9402304 [hep-ph].
+ [8] M. I. Eides, H. Grotch, and P. Pebler, Phys. Lett. B326, 197 (1994).
+ [9] K. Pachucki, Phys. Rev. A48, 2609 (1993).
+[10] K. Pachucki, Phys. Rev. Lett. 72, 3154 (1994).
+[11] M. Dowling, J. Mondéjar, J. H. Piclum, and A. Czarnecki, Phys. Rev. A81, 022509 (2010), arXiv:0911.4078 [hep-ph].
+[12] K. Melnikov and T. van Ritbergen, Phys. Rev. Lett. 84, 1673 (2000), hep-ph/9911277.
+[13] U. D. Jentschura, A. Czarnecki, and K. Pachucki, Phys. Rev. A72, 062102 (2005).
+[14] A. Pineda and J. Soto, Phys. Lett. B420, 391 (1998), hep-ph/9711292.
+[15] R. J. Hill, G. Lee, G. Paz, and M. P. Solon, Phys. Rev. D87, 053017 (2013), arXiv:1212.4508 [hep-ph].
+[16] A. Czarnecki, U. D. Jentschura, and K. Pachucki, Phys. Rev. Lett. 95, 180404 (2005).
+[17] C. G. Parthey et al., Phys. Rev. Lett. 107, 203001 (2011), arXiv:1107.3101 [physics.atom-ph].
+[18] M. Herrmann, M. Haas, U. D. Jentschura, F. Kottmann, D. Leibfried, G. Saathoff, C. Gohle, A. Ozawa, V. Batteiger,
+     S. Knünz, N. Kolachevsky, H. A. Schüssler, T. W. Hänsch, and T. Udem, Phys. Rev. A 79, 052505 (2009).
+[19] R. K. Altmann, S. Galtier, L. S. Dreissen, and K. S. E. Eikema, Phys. Rev. Lett. 117, 173201 (2016).
+[20] K. Pachucki, Phys. Rev. A63, 042503 (2001).
+[21] K. Pachucki, A. Czarnecki, U. D. Jentschura, and V. A. Yerokhin, Phys. Rev. A 72, 022108 (2005), physics/0506227.
+[22] S. Sturm, F. Köhler, J. Zatorski, A. Wagner, Z. Harman, G. Werth, W. Quint, C. H. Keitel, and K. Blaum, Nature 506,
+     467 (2014).
+                                                                                                                        6
+
+[23] S. G. Karshenboim and A. I. Milstein, Phys. Lett. B549, 321 (2002), arXiv:hep-ph/0210069 [hep-ph].
+[24] R. N. Lee, A. I. Milstein, I. S. Terekhov, and S. G. Karshenboim, Phys. Rev. A71, 052501 (2005), arXiv:hep-ph/0412026
+     [hep-ph].
+[25] N. A. Belov, B. Sikora, R. Weis, V. A. Yerokhin, S. Sturm, K. Blaum, C. H. Keitel, and Z. Harman, “Muonic vacuum
+     polarization correction to the bound-electron g-factor,” (2016), arXiv:1610.01340v1 [physics.atom-ph].
+[26] R. Pohl, R. Gilman, G. A. Miller, and K. Pachucki, Ann. Rev. Nucl. Part. Sci. 63, 175 (2013), arXiv:1301.0905
+     [physics.atom-ph].
+

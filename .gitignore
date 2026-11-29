@@ -1,0 +1,9 @@
+# LaTeX build folders (build.sh removes them after a clean build)
+build/
+notes/build/
+# scratch space of the sessions (never /tmp)
+scratch/
+# FORM by-products
+*.str
+__pycache__/
+.DS_Store

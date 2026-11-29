@@ -1,0 +1,414 @@
+                                                    Two-loop virtual light-by-light scattering corrections to the bound-electron g factor
+
+                                                       V. Debierre,1, ∗ B. Sikora,1 H. Cakir,1 N. S. Oreshkina,1 V. A. Yerokhin,1, 2 C. H. Keitel,1 and Z. Harman1
+                                                                      1
+                                                                        Max Planck Institute for Nuclear Physics, Saupfercheckweg 1, 69117 Heidelberg, Germany
+                                                       2
+                                                           Center for Advanced Studies, Peter the Great St. Petersburg Polytechnic University, 195251 St. Petersburg, Russia
+                                                                    A critical set of two-loop QED corrections to the g factor of hydrogenlike ions is calculated without
+                                                                  expansion in the nuclear binding field. These corrections are due to the polarization of the external
+                                                                  magnetic field by the quantum vacuum, which is dressed by the binding field. The result obtained
+                                                                  for the self-energy–magnetic-loop diagrams is compared with the current state-of-the-art result,
+                                                                  derived through a perturbative expansion in the binding strength parameter Zα, with Z the atomic
+                                                                  number and α the fine-structure constant. Agreement is found in the Z → 0 limit. However, even
+                                                                  for very light ions, the perturbative result fails to approximate the magnitude of the corresponding
+
+
+
+
+arXiv:2007.12244v1 [physics.atom-ph] 23 Jul 2020
+                                                                  correction to the g factor. The total correction to the g factor coming from all diagrams considered
+                                                                  in this work is found to be highly relevant for upcoming experimental tests of fundamental physics
+                                                                  with highly charged ions.
+
+
+                                                      Introduction.— Measurements of the g factor of heavy             approximation and calculate these diagrams, and show
+                                                   hydrogenlike ions are projected at different facilities, such       that they must be taken into account for heavy ions at
+                                                   as the ALPHATRAP Penning trap [1–3] and the HI-                     the current level of experimental accuracy. We also show
+                                                   TRAP facility [4–6]. These measurements are forecast                that a perturbative calculation of the diagrams examined
+                                                   to match the most precise measurements of the g factor              here is insufficient even for very light ions.
+                                                   so far [7, 8], which have an uncertainty of the order of               Virtual light-by-light scattering.— In a subset of the
+                                                   10−11 . High-precision calculations and measurements of             VP-VP and VP-SE diagrams examined in Ref. [25], the
+                                                   the bound-electron g factor can be combined to perform              photon from the external magnetic field is attached to
+                                                   state-of-the-art determinations of fundamental constants            a VP loop. This is called the magnetic loop (ML), and
+                                                   such as the electron mass me [8] and the fine-structure             vanishes in the free VP loop approximation [20, 28]. All
+                                                   constant α [9–11]. Furthermore, heavy ions are an ideal             diagrams considered in this work contain a ML and an-
+                                                   testing ground for quantum electrodynamics (QED) cal-               other loop, corresponding to either another fermionic
+                                                   culations in the presence of strong fields [7, 12–15], and          pair (electric-loop–magnetic-loop (EL-ML) diagram, see
+                                                   measurements of their g factor were recently shown to be            Fig. 1 (a) and magnetic-loop-after-loop (MLAL) dia-
+                                                   a promising avenue in the search for physics beyond the             gram, see Fig. 1 (b)) or to a virtual photon (self-
+                                                   Standard Model [16].                                                energy–magnetic-loop (SE-ML) diagrams, see Figs. 1 (c)
+                                                      The interpretation of upcoming experiments on heavy              and (d)). To the lowest contributing order, the fermion
+                                                   hydrogenlike ions demands improvements in the theory,               propagator in the ML interacts twice with the Coulomb
+                                                   especially concerning the calculation of radiative correc-          field of the nucleus [17], so that Delbrück scattering is
+                                                   tions to the g factor. The one-loop radiative corrections           a subprocess of the overall diagram. Approximating the
+                                                   have been calculated nonperturbatively [17–21] in the               contribution of the ML by this light-by-light scattering
+                                                   electromagnetic binding parameter Zα, but the calcula-              process has been found to be satisfactory even for highly
+                                                   tion of the two-loop corrections has only been completed            charged ions [21] in the one-loop case. In what follows, we
+                                                                          4                   5
+                                                   through orders (Zα) [22, 23] and (Zα) [23, 24]. Fur-                will make use of the Delbrück-scattered vector potential,
+                                                   ther progress of the two-loop calculation should be sought          which is given [20] in momentum space by
+                                                   in the non-perturbative approach, especially for applica-
+                                                                                                                                                 Z
+                                                   tion to heavy ions. The non-perturbative evaluation of all                              4π         dk
+                                                   twenty-nine non-equivalent two-loop diagrams contribut-
+                                                                                                                                AML i (q) = 2
+                                                                                                                                           q               3 Mji (k, q) Aj (k) ,   (1)
+                                                                                                                                                     (2π)
+                                                   ing to the g factor of a bound electron is one of the great
+                                                   challenges of present-day atomic QED theory. The re-                where we sum over repeated indices. Here A is the ex-
+                                                   sults presented in this work constitute an important step           ternal vector potential, given in momentum space by
+                                                   towards the completion of this project.
+                                                      A few years ago, the two-loop diagrams featuring two                                      i     3
+                                                   vacuum polarization (VP) loops, as well as those featur-                           A (k) =     (2π) [B × ∇k δ (k)]              (2)
+                                                                                                                                                2
+                                                   ing one VP loop and one self-energy (SE) loop, were cal-
+                                                   culated [25] in the free-fermion loop-approximation. The            and by A (x) = (1/2) (B × x) in configuration space,
+                                                   challenging SE-SE diagrams are currently being com-                 with B the homogeneous external magnetic field. Also,
+                                                   puted [26, 27]. Several VP-VP and VP-SE diagrams were               M is the (tensor) Delbrück scattering amplitude, which
+                                                   not calculated in Ref. [25], because they vanish in the free        is known in closed form in the partial low-energy limit
+                                                   VP loop approximation. In this work, we go beyond this              |k| → 0 corresponding to a static, homogeneous mag-
+                                                                                                                                 2
+
+
+
+
+       (a)                   (b)              (c)                    (d)                             (α)        (β)
+
+
+
+
+FIG. 1. The diagrams corresponding to the electric-loop–magnetic-loop (a), magnetic-loop-after-loop (b) contributions, and
+to the wave function-type (c) and vertex-type (d) self-energy–magnetic-loop contributions to the g factor of a bound electron.
+The double line represents the bound electron, internal wavy lines are intermediate photons, while the wavy line terminated
+by a triangle denotes a photon from the external magnetic field. The SE-in-ML diagrams (α) and (β) vanish together with the
+MLAL diagram (b), in the free-loop approximation, due to the properties of the Källén-Sabry potential. Diagrams (a), (c) and
+(α) each have an equivalent diagram, therefore, their contributions should be counted twice.
+
+
+netic field [20, 21], and reads                                     to the g factor as [20, 21]
+
+                                                  2                                          Z +∞
+  Mji (k, q) = α λ3e [δji (k · q) − qj ki ] (Zα) FD (λe |q|) ,
+                                                                                                                        
+                                                                                      8 1                           r
+                                                                      ∆gaEL−ML = −                  dr r3 ΠML
+                                                            (3)                       3 λe   0                      λe
+with the reduced Compton wavelength λe = ~/me c. The                              × [ga (r) δVP fa (r) + δVP ga (r) fa (r)] ,   (7)
+explicit expression for the Delbrück scattering function
+FD is given in Ref. [21]. It is also helpful to write the           where ga and fa are the radial parts of the Dirac-
+expression of the configuration-space Delbrück-scattered           Coulomb spinor ψa [30]. The EL potential is approx-
+vector potential:                                                   imated [17] by the Uehling potential and the Uehling-
+                                                                  corrected radial wave functions are δVP ga and δVP fa . For
+                           1                    |x|                 this diagram, the radial wave functions are computed
+             AML (x) =       (B × x) ΠML                  ,   (4)
+                           2                    λe                  numerically for finite-size nuclei. To achieve this, the
+                                                                    electron is confined in a radial cavity and the dual ki-
+with the polarization function given by a Bessel trans-             netic balance approach [31] is used to generate numerical
+form of the scattering amplitude:                                   spectra and radial wave functions. In our calculations,
+                                                                    the nucleus is considered to be a homogeneously charged
+                             Z +∞
+               α     2 1                                            sphere and the resulting Uehling potential is computed
+ ΠML (u) = 4     (Zα) 2              dz zu j1 (zu) FD (z) . (5)     using analytical expressions given in Ref. [32].
+               π       u       0
+                                                                       The contribution from the magnetic-loop-after-loop di-
+The Delbrück-scattered vector potential (4) thus has the           agram of Fig. 1(b) is computed by another modification
+same angular structure as the external vector potential.            to the ML diagram. At the free-loop level, the MLAL di-
+Calculations.— The contribution from the electric-loop–             agram vanishes, along with the SE-in-ML diagrams (see
+magnetic-loop diagram of Fig. 1(a) to the g factor of the           Fig. 1(α) and (β)) [25]. This is due to the low-momentum
+bound electron can be deduced from the simpler ML dia-              properties of the (Källén-Sabry) fourth-order VP ten-
+gram studied in Refs. [20, 21, 28]. For the ML diagram, it          sor [33], in the same way that the vanishing of the sim-
+can be shown, for instance by using the two-time Green’s
+function formalism [29], that the correction to the energy
+Ea of level a is given by
+                       Z
+                            dk                ∗
+             ∆EaML =             3 AML (k) · ja (k) ,         (6)
+                           (2π)
+
+where ja is the Dirac current in the reference state a
+(taken to be the ground state 1s throughout this work)
+of the bound electron. The inclusion of the EL is then
+performed by amending the electronic current in Eq. (6).            FIG. 2. The “scarecrow” diagram represents the lowest non-
+The EL does not modify the angular structure of the wave            vanishing term that contributes to the magnetic loop-after-
+functions. Accordingly, we write the EL-ML correction               loop diagram given in Fig. 1(b).
+                                                                                                                             3
+
+pler one-loop ML diagram at the free-loop level [17, 20]          where ga(D) is simply the Breit-Dirac value for the bound-
+is due to the low-momentum properties of the (Uehling)            electron g factor [35]. Both the reducible contribution
+                                                                                                         SE
+second-order VP tensor. Hence, the lowest nonvanishing            to the one-loop SE correction ∆ga(red)      [19] and the ML
+contribution from the SE-in-ML diagrams features a six-                          ML
+                                                                  correction ∆ga [20] to the g factor have been investi-
+photon light-by-light scattering process, and is out of the       gated previously, therefore, we can directly compute the
+scope of the present work. The first nonvanishing con-            reducible contribution (11) to the two-loop correction for
+tribution from the MLAL diagram comes from adding                 pointlike nuclei. There is a potential further reducible
+two interactions with the Coulomb field of the nucleus,           contribution to the SE-ML diagram, coming from the
+on the outermost free loop, while keeping the innermost           energy derivative of the electron propagators in the ML,
+loop free (we call this the scarecrow diagram, see Fig. 2).       which vanishes because these free propagators do not de-
+The diagram wherein the Coulomb photons interact with             pend on the energy of the bound electron.
+the innermost loop and the outermost loop is free, has a             Let us finally turn to the contribution from the ver-
+vanishing contribution. Hence at the lowest nonvanish-            tex SE-ML diagram of Fig. 1(d). As was the case for
+ing order in the VP loops, the contribution of the MLAL           the simpler vertex SE one-loop correction [19], we need,
+diagram is given by                                               for renormalization purposes, to split this diagram into a
+                    Z +∞                                        zero-potential part (whereby the propagator of the elec-
+              8 1                         r
+∆gaMLAL = −               dr r3 ΠMLAL        fa (r) ga (r) ,      tron under the SE loop is taken to be that of the free
+              3 λe 0                     λe                       electron) and a many-potential part (whereby the elec-
+                                                        (8)
+                                                                  tron interacts any nonzero number of times with the
+where the photon interacting with the bound electron
+                                                                  Coulomb field of the nucleus under the SE loop). The
+has gone through two VP loops and is described by the
+                                                                  zero-potential term can be treated analytically to a large
+MLAL polarization function
+                                                                  extent. After renormalization, its general expression is
+                     α 2
+                                  2   1                           given by
+  ΠMLAL (u) = 4              (Zα)
+                     π                u2                                                2
+                                                                                              Z
+                                                                                                   dp
+                                                                                                          Z
+                                                                                                             dp0
+                    Z +∞                                                SE−ML(0)
+                                                                     ∆ga(ver)     =
+                                                                                     µa λe B           3         3 ψ̄a (p)
+                ×            dz zu j1 (zu) FD (z) IVP (z) . (9)                                   (2π)      (2π)
+                     0
+                                                                                  × ΓR (p, p0 ) · AML (p − p0 ) ψa (p0 ) , (12)
+Here the one-loop photon VP function is given by [25]
+                                                                with µa the magnetic projection quantum number, and
+                                           2
+                        Z 1     τ 2 1 − τ3                        the Delbrück-scattered vector potential AML given by
+          IVP (z) = z 2     dτ                    . (10)          Eq. (1). The four-vectors p and p0 share the same time
+                         0     4 + (1 − τ 2 ) z 2
+                                                                  component fixed by the energy a of the reference state:
+The MLAL contribution (8) to the g factor is then com-            p = (a /c, p), p0 = (a /c, p0 ), while ΓR is the UV-
+puted for pointlike nuclei.                                       finite part of the free vertex function, studied in detail
+   The contribution from the wave function-type self-             in Ref. [30]. Performing three of the four angular inte-
+energy–magnetic-loop diagram of Fig. 1(c) can be split            grals in Eq. (12) analytically, the zero-potential term in
+into a reducible contribution, wherein the intermediate           the vertex diagram can be cast as a quadruple integral
+state in the bound electron propagator between the SE             (a double radial integral, one remaining angular integral,
+loop and the ML is the ground state a = 1s, and an                and an integral over a Feynman parameter present from
+irreducible contribution, wherein a sum over all interme-         the outset in ΓR ), to be performed numerically for point-
+diate states, excluding the ground state, is performed in         like nuclei. The many-potential term, on the other hand,
+                                                     SE−ML        is computed in configuration space, and is treated in a
+that propagator. The irreducible contribution ∆ga(irr)
+is computed in the same way as the EL-ML diagram: as              very similar way to the corresponding term in the one-
+is the case of the EL, the SE loop does not modify the            loop SE correction [19, 26]: the bound and free electronic
+angular dependence of the wave function of the bound              Green’s function are expanded in partial waves according
+electron, so that, if in Eq. (7), the VP-corrected wave           to the absolute value |κ| of the Dirac angular momen-
+functions are replaced with the SE-corrected wave func-           tum. As can be seen from Eq. (4), the angular structure
+tions δSE fa and δSE ga , we straightforwardly obtain the ir-     of the Delbrück-scattered vector potential (1) is identi-
+reducible correction to the g factor due to the SE-ML di-         cal, in configuration space, to that of the external vector
+agram. The irreducible contribution was computed with             potential (2), meaning that the only modification to the
+SE-corrected wave functions obtained with the method              calculation concerns the radial integrals. As was the case
+presented in Ref. [34]. The reducible contribution, on            for the one-loop SE correction, the many-potential term
+the other hand, is given by                                       in the vertex diagram features an infrared divergence,
+                                                                  that is rigorously cancelled by a divergence in the many-
+                 SE−ML          ∆gaML   SE                        potential, reducible contribution [19] (in contrast to the
+               ∆ga(red) =             ∆ga(red)            (11)
+                                ga(D)                             approach of Ref. [19], we do not separate the (finite) one-
+                                                                                                                              4
+
+potential term here). We computed the sum of the many-             electrons. Indeed the uncertainty reported in the most
+potential terms of the reducible and vertex contributions          precise measurements of the g factor [7, 8] is of the or-
+to the SE-ML correction, which is readily finite because of        der of 10−11 . Although these measurements were only
+that cancellation. The partial wave summation is trun-             performed on lighter ions such as carbon (Z = 6) and
+cated at |κ| = 20, with the remaining terms estimated              silicon (Z = 14), it is expected that, in the framework
+through least-squares inverse polynomial fitting.                  of the ALPHATRAP project [2], g-factor measurements
+   Results.— We present numerical results for seven spe-           on heavier ions will be performed at comparable levels of
+cific hydrogen-like ions, with the nuclear charges Z =             accuracy, meaning that the contributions computed here
+1, 2, 14, 20, 54, 82, 92. The contributions from all dia-          should be taken into account in an accurate interpreta-
+grams are summarized in Table I.                                   tion of these experiments.
+   The EL-ML and irreducible SE-ML corrections were                   At the opposite end of the nuclear charge landscape,
+computed for finite-size nuclei, with the nuclear radii [36]       we note that our results for the SE-ML contribution ap-
+taken from Ref. [37]. The MLAL correction, as well as              proach the prediction of the perturbative approach on
+the reducible and vertex SE-ML corrections, were com-              Ref. [24] for Z → 0, but that these perturbative re-
+puted for pointlike nuclei. The uncertainty of the EL-ML           sults have limited relevance due to large higher-order
+correction is dominated by that on the nuclear radii. The          contributions, which are not captured by the approach
+uncertainty of the MLAL correction is given by the esti-           of Ref. [24]. This is shown in Fig. 3, where our results
+mated finite-nuclear-size correction. The uncertainty of           for low Z for the SE-ML diagrams (Figs. 1 (c) and (d))
+the SE-ML correction is dominated by numerical conver-             are parametrized according to
+gence and, for high Z (Z = 54, Z = 82 and Z = 92, see                                      α 2
+                                                                                                     5
+Table I), by nuclear size corrections.                                       ∆g SE−ML =          (Zα) FSE−ML (Z) .      (13)
+                                                                                            π
+   As anticipated for instance in Ref. [25], and as was
+confirmed in Ref. [24] in the perturbative approach, all           In Ref. [24] the leading term in the function FSE−ML (Z)
+corrections obtained here are reliably smaller than the            is given by FSE−ML (Z) = (7/432) π ≃ 0.0509. However,
+SE-VP [25] and VP-VP [27] corrections from which the               we find that a linear term is necessary to capture the
+ML is absent, especially at low and intermediate Z. Nev-           behavior of the SE-ML correction to the g factor, even
+ertheless, for high Z, the calculated corrections are large        at very low Z:
+enough to be above the experimental uncertainties of                             FSE−ML (Z) = a5 + a6 (Zα) ,               (14)
+state-of-the-art measurements of the g factor of bound
+                                                                   with the values of the coefficients a5 = 0.0505(3) and
+                                                                   a6 = −0.769(4) obtained through a least-squares numer-
+                                                                   ical fit. This confirms the result of Ref. [24]. However, the
+                                                                   large value of the a6 coefficient causes the corresponding
+                                                                   term, which brings a correction to the g factor propor-
+                                                                                    6
+                                                                   tional to (Zα) , to be important already for Z < 5. At
+                                                                   Z = 8–10, a sign flip occurs.
+                                                                      Discussion.— The corrections computed here are sev-
+                                                                   eral orders of magnitude smaller than the leading nu-
+                                                                   clear corrections to the g factor, namely, the leading-
+                                                                   order nuclear recoil (finite mass) correction [38] and the
+                                                                   leading-order finite nuclear size correction [39]. They are
+                                                                   broadly comparable to subdominant nuclear corrections:
+                                                                   a higher-order contribution to the finite nuclear size cor-
+                                                                   rection [40], the nuclear polarizability [41, 42] and defor-
+                                                                   mation corrections [43], and the higher-order mass cor-
+FIG. 3. Numerical values (red dots) of the SE-ML contri-           rection [44]. Importantly, the two-loop corrections com-
+bution to the g factor of hydrogenlike ions for low nuclear        puted here are of the same order of magnitude as the
+charges, as parametrized through Eq. (13). The error bars          uncertainty in the finite nuclear size correction, as can
+(orange) have been artificially magnified by a factor of 4 in      be checked from Refs. [37] and [39]. As a result, they are
+order to be visible, except for Z = 1 where the actual er-         arguably mostly relevant within the framework of the
+ror bar is shown. Our results are fitted (black line) accord-
+                                                                   ‘specific’ weighted difference between the g-factor of H-
+ing to Eq. (14), with the shaded gray region around the line
+corresponding to the uncertainty on the fit parameters. The        like and Li-like ions, which allows for the approximate
+agreement with the perturbative result (green line) of Ref. [24]   cancellation of nuclear size corrections [9, 10, 45].
+is manifest. However, it is seen that the SE-ML contribution          Conclusion.— Two-loop QED corrections to the bound
+markedly departs from the prediction of Ref. [24] even at very     electron g factor involving the magnetic loop were calcu-
+low Z.                                                             lated for the first time in a nonperturbative approach.
+                                                                                                                                5
+
+
+                                                                          (2L−ML)
+TABLE I. Numerical values of the two-loop magnetic-loop correction ∆ga           to the g factor of hydrogenlike ions (a = 1s)
+for several nuclear charges Z. We give separately the contribution ∆gaEL−ML from the electric-loop–magnetic-loop diagram, the
+                                                                                       SE−ML
+contribution ∆gaMLAL from the magnetic-loop-after-loop diagram, and the irreducible ∆ga(irr)  , zero-potential vertex+reducible
+   SE−ML(0)                                           SE−ML(1+)
+∆ga(ver+red) and many-potential vertex+reducible ∆ga(ver+red) contributions from the SE-ML diagrams. The total correction
+is given in the last column. Results are given in units of 10−6 , and powers of 10 are given between square brackets.
+                                                       SE−ML                SE−ML(0)              SE−ML(1+)           (2L−ML)
+  Z        ∆gaEL−ML               ∆gaMLAL            ∆ga(irr)            ∆ga(ver+red)         ∆ga(ver+red)         ∆ga
+
+  1   3.9(1)    [−14]     3.7        [−14]    −8.6(8)     [−14]       3.0928(1) [−11]      −2.600(250) [−11] 4.92(2.50) [−12]
+  2   2.58(1)   [−12]     2.34       [−12]    −8.9(5)     [−12]       9.4430(8) [−10]      −7.926(6)    [−10] 1.477(8) [−10]
+  14 3.60(1)     [−7]     2.42        [−7]    −1.920(8)    [−6]       9.2140(1) [−6]       −8.856(6)     [−6] −9.60(10) [−7]
+  20 3.189(3)    [−6]     1.941       [−6]    −1.662(3)    [−5]       4.2219(1) [−5]       −4.457(3)     [−5] −1.384(4) [−5]
+  54 1.4344(26) [−3]      6.019(1)    [−4]    −5.3135(50) [−3]        1.0331(1) [−3]       −3.3842(24) [−3] −5.628(6) [−3]
+  82 2.0982(8) [−2]       6.845(3)    [−3]    −5.5379(20) [−2]      −4.0125(94) [−3]       −2.0833(22) [−2] −8.851(3) [−2]
+  92 4.5676(38) [−2]      1.3648(11) [−2]     −1.0570(5) [−1]       −1.1957(43) [−2]       −3.4565(31) [−2] −9.290(8) [−2]
+
+
+
+
+The calculated corrections deviate significantly from the              Dahl, S. Fedotova, P. Gerhard, M. Kaiser, O. K. Kester,
+perturbative results [24] and are substantially larger than            H.-J. Kluge, N. Kotovskiy, M. Maier, B. Maaß, D. Neid-
+projected experimental uncertainties for heavy hydro-                  herr, W. Quint, U. Ratzinger, A. Reiter, A. Schempp, Th.
+genlike ions, of relevance for tests of QED, searches for              Sthlker, H. Vormann, G. Vorobjev, and S. Yaramyshev
+                                                                       for the HITRAP collaboration, “The HITRAP facility
+New Physics, and the determination of fundamental con-                 for slow highly charged ions,” Phys. Scr. T166, 014065
+stants.                                                                (2015).
+                                                                   [6] M. Vogel, M. S. Ebrahimi, E. Guo, A. Khodaparast,
+  The authors thank Krzysztof Pachucki for helpful                     G. Birk, and W. Quint, “Electron magnetic moment in
+discussions. This work is funded by the Deutsche                       highly charged ions: The ARTEMIS experiment,” Ann.
+Forschungsgemeinschaft (DFG, German Research Foun-                     Phys. (Berl.) 531, 1800211 (2019).
+dation) – Project-ID 273811115 – SFB 1225 (ISO-                    [7] S. Sturm, A. Wagner, M. Kretzschmar, W. Quint,
+QUANT).                                                                G. Werth, and K. Blaum, “g factor measurement of hy-
+                                                                       drogenlike 28 Si13+ as a challenge to QED calculations,”
+                                                                       Phys. Rev. A 87, 030501(R) (2013).
+                                                                   [8] S. Sturm, F. Köhler, J. Zatorski, A. Wagner, Z. Har-
+                                                                       man, G. Werth, W. Quint, C. H. Keitel, and K. Blaum,
+  ∗                                                                    “High-precision measurement of the atomic mass of the
+     vincent.debierre@mpi-hd.mpg.de                                    electron,” Nature 506, 467–470 (2014).
+ [1] S. Sturm, M. Vogel, F. Köhler-Langes, W. Quint,              [9] V. M. Shabaev, D. A. Glazov, N. S. Oreshkina, A. V.
+     K. Blaum, and G. Werth, “High-Precision Measurements              Volotka, G. Plunien, H. J. Kluge, and W. Quint, “g-
+     of the Bound Electron’s Magnetic Moment,” Atoms 5                 factor of heavy ions: A new access to the fine structure
+     (2017).                                                           constant,” Phys. Rev. Lett. 96, 253002 (2006).
+ [2] S. Sturm, I. Arapoglou, A. Egl, M. Höcker, S. Krae-         [10] V. A. Yerokhin, E. Berseneva, Z. Harman, I. I. Tupitsyn,
+     mer, T. Sailer, B. Tu, A. Weigel, R. Wolf, J. Crespo              and C. H. Keitel, “g factor of light ions for an improved
+     López-Urrutia, and K. Blaum, “The ALPHATRAP ex-                  determination of the fine-structure constant,” Phys. Rev.
+     periment,” Eur. Phys. J. Special Topics 227, 1425 (2019).         Lett. 116, 100801 (2016).
+ [3] I. Arapoglou, A. Egl, M. Höcker, T. Sailer, B. Tu,          [11] H. Cakir, N. S. Oreshkina, I. A. Valuev, V. Debierre,
+     A. Weigel, R. Wolf, H. Cakir, V. A. Yerokhin, N. S. Ore-          V. A. Yerokhin, and Z. Harman C. H. Keitel, “Improved
+     shkina, V. A. Agababaev, A. V. Volotka, D. V. Zinenko,            access to the fine-structure constant with the simplest
+     D. A. Glazov, Z. Harman, C. H. Keitel, S. Sturm, and              atomic systems,” (2020).
+     K. Blaum, “g factor of boronlike argon 40 Ar13+ ,” Phys.     [12] S. Sturm, A. Wagner, B. Schabinger, J. Zatorski, Z. Har-
+     Rev. Lett. 122, 253001 (2019).                                    man, W. Quint, G. Werth, C. H. Keitel, and K. Blaum,
+ [4] W. Quint, J. Dilling, S. Djekic, H. Häffner, N. Her-             “g factor of hydrogenlike 28 Si13+ ,” Phys. Rev. Lett. 107,
+     manspahn, H.-J. Kluge, G. Marx, R. Moore, D. Ro-                  023002 (2011).
+     driguez, J. Schönfelder, G. Sikler, T. Valenzuela,          [13] V. M. Shabaev, D. A. Glazov, G. Plunien, and A. V.
+     J. Verdú, C. Weber, and G. Werth, “HITRAP: A fa-                 Volotka, “Theory of bound-electron g factor in highly
+     cility for experiments with trapped highly charged ions,”         charged ions,” J. Phys. Chem. Ref. Data 44, 031205
+     Hyp. Int. 132, 457 (2001).                                        (2015), https://doi.org/10.1063/1.4921299.
+ [5] F. Herfurth, Z. Andelkovic, W. Barth, W. Chen, L. A.
+                                                                                                                                        6
+
+[14] Z. Harman, B. Sikora, V. A. Yerokhin, H. Cakir, V. De-             tion,” K. Dan. Vidensk. Selsk. Mat. Fys. 29, 17 (1955).
+     bierre, N. Michel, N. S. Oreshkina, N. A. Belov, J. Za-       [34] N. S. Oreshkina, H. Cakir, B. Sikora, V. A. Yerokhin,
+     torski, and C. H. Keitel, “The g factor of highly charged          V. Debierre, Z. Harman, and C. H. Keitel, “Self-energy-
+     ions,” J. Phys. Conf. Ser. 1138, 012002 (2018).                    corrected Dirac wave functions for advanced QED calcu-
+[15] P.     Indelicato,     “QED       tests    with     highly         lations in highly charged ions,” Phys. Rev. A 101, 032511
+     charged ions,” J. Phys. B 52, 232001 (2015),                       (2020).
+     https://doi.org/10.1063/1.4921299.                            [35] G. Breit, “The magnetic moment of the electron,” Nature
+[16] V. Debierre, C. H. Keitel, and Z. Harman, “Fifth-force             122, 649 (1928).
+     search with the bound-electron g factor,” Phys. Lett. B       [36] Since the nuclear radii also depend on the isotope con-
+     807, 135527 (2020).                                                sidered, we clarify here that we use the most abundant
+[17] T. Beier, I. Lindgren, H. Persson, S. Salomonson, P. Sun-          isotopes 11 H, 42 He+ , 28
+                                                                                                14 Si
+                                                                                                      13+ 40
+                                                                                                         , 20 Ca19+ , 132
+                                                                                                                      54 Xe
+                                                                                                                           53+ 208
+                                                                                                                              , 82 Pb81+ ,
+                                                                        238 91+
+     nergren, H. Häffner, and N. Hermanspahn, “gj factor of            92 U     . In the case of xenon, the isotope used here has
+     an electron bound in a hydrogenlike ion,” Phys. Rev. A             the radius which is known with the best accuracy [37].
+     62, 032510 (2000).                                            [37] I. Angeli and K. P. Marinova, “Table of experimental
+[18] S. G. Karshenboim, V. G. Ivanov, and V. M. Shabaev,                nuclear ground state charge radii: An update,” At. Data
+     “Vacuum polarization in a hydrogen-like relativistic               Nucl. Data Tables 99, 69 (2013).
+     atom: g factor of a bound electron,” J. Exp. Theor. Phys.     [38] V. M. Shabaev and V. A. Yerokhin, “Recoil correction to
+     93, 477 (2001).                                                    the bound-electron g factor in H-like atoms to all orders
+[19] V. A. Yerokhin, P. Indelicato, and V. M. Shabaev, “Eval-           in Zα,” Phys. Rev. Lett. 88, 091801 (2002).
+     uation of the self-energy correction to the g factor of s     [39] V. M. Shabaev, “Finite nuclear size corrections to the
+     states in H-like ions,” Phys. Rev. A 69, 052503 (2004).            energy levels of the multicharged ions,” J. Phys. B: At.
+[20] R. N. Lee, A. I. Milstein, I. S. Terekhov, and S. G.               Mol. Opt. Phys. 26, 1103 (1993).
+     Karshenboim, “Virtual light-by-light scattering and the       [40] S. G. Karshenboim and V. G. Ivanov, “Finite-nuclear-size
+     g factor of a bound electron,” Phys. Rev. A 71, 052501             contribution to the g factor of a bound electron: Higher-
+     (2005).                                                            order effects,” Phys. Rev. A 97, 022506 (2018).
+[21] R. N. Lee, A. I. Milstein, I. S. Terekhov, and S. G.          [41] A. V. Nefiodov, G. Plunien, and G. Soff, “Nuclear-
+     Karshenboim, “g factor of the bound electron and muon,”            polarization to the bound-electron g factor in heavy hy-
+     Can. J. Phys. 85, 541 (2007).                                      drogenlike ions,” Phys. Rev. Lett. 89, 081802 (2002).
+[22] K. Pachucki, A. Czarnecki, U. D. Jentschura, and V. A.        [42] A. V. Volotka and G. Plunien, “Nuclear polarization
+     Yerokhin, “Complete two-loop correction to the bound-              study: New frontiers for tests of QED in heavy highly
+     electron g factor,” Phys. Rev. A 72, 022108 (2005).                charged ions,” Phys. Rev. Lett. 113, 023002 (2014).
+[23] A. Czarnecki and R. Szafron, “Light-by-light scattering       [43] J. Zatorski, N. S. Oreshkina, C. H. Keitel, and Z. Har-
+     in the Lamb shift and the bound electron g factor,” Phys.          man, “Nuclear shape effect on the g factor of hydrogen-
+     Rev. A 94, 060501(R) (2016).                                       like ions,” Phys. Rev. Lett. 108, 063005 (2012).
+[24] A. Czarnecki, M. Dowling, J. Piclum, and R. Szafron,          [44] K. Pachucki, “Nuclear mass correction to the magnetic
+     “Two-loop binding corrections to the electron gyromag-             interaction of atomic systems,” Phys. Rev. A 78, 012504
+     netic factor,” Phys. Rev. Lett. 120, 043203 (2018).                (2008).
+[25] V. A. Yerokhin and Z. Harman, “Two-loop QED correc-           [45] V. A. Yerokhin, E. Berseneva, Z. Harman, I. I. Tupitsyn,
+     tions with closed fermion loops for the bound-electron g           and C. H. Keitel, “Weighted difference of g factors of light
+     factor,” Phys. Rev. A 88, 042502 (2013).                           Li-like and H-like ions for an improved determination of
+[26] B. Sikora, Quantum field theory of the g-factor of bound           the fine-structure constant,” Phys. Rev. A 94, 022502
+     systems, PhD Thesis, Heidelberg Universität (2018).               (2016).
+[27] B. Sikora, V. A. Yerokhin, N. S. Oreshkina, H. Cakir,
+     C. H. Keitel, and Z. Harman, “Theory of the two-loop
+     self-energy correction to the g-factor in non-perturbative
+     Coulomb fields,” Phys. Rev. Research 2, 012002(R)
+     (2018).
+[28] S. G. Karshenboim and A. I. Milstein, “Delbrück scat-
+     tering and the g-factor of a bound electron,” Phys. Lett.
+     B 549, 321 (2002).
+[29] V. M. Shabaev, “Two-time Green’s function method in
+     quantum electrodynamics of high-Z few-electron atoms,”
+     Phys. Rep. 99, 69 (2002).
+[30] V. A. Yerokhin and V. M. Shabaev, “First-order self-
+     energy correction in hydrogenlike systems,” Phys. Rev.
+     A 60, 800 (1999).
+[31] V. M. Shabaev, I. I. Tupitsyn, V. A. Yerokhin, G. Plu-
+     nien, and G. Soff, “Dual kinetic balance approach to
+     basis-set expansions for the Dirac equation,” Phys. Rev.
+     Lett. 93, 130405 (2004).
+[32] S. Klarsfeld, “Analytical expressions for the evaluation of
+     vacuum-polarization potentials in muonic atoms,” Phys.
+     Lett. B 66, 86 (1977).
+[33] G. Källén and A. Sabry, “Fourth order vacuum polariza-
+
