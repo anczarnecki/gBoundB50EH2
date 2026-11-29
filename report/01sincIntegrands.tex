@@ -1,8 +1,8 @@
 % Section 01 of gBoundB50EH2: the integrands, the route of the magnetic momentum, the first Sinc values (29 Nov 2026).
 \session{01}{29 Nov 2026}{01sincIntegrands.md}
   {The integrands of the 18 diagrams pass their point tests. The magnetic momentum must stay in the electron loop.
-  Sinc values of $\tau$ from $z=0.001$ to 100 agree with gBoundB50EH's exact small-$z$ series to $10^{-8}$, so
-  checks 1 and 2 pass. The table for $b_{50}^{\rm EH}$ is running.}
+  Sinc values of $\tau$ from $z=0.001$ to 100 agree with gBoundB50EH's exact small-$z$ series to $4\times10^{-7}$,
+  so checks 1 and 2 pass. The table for $b_{50}^{\rm EH}$ is running.}
   {9665a570-8385-4685-b374-ce9ad9991981}
 
 \section{Session 01, 29 November 2026: the integrands, the route of the magnetic momentum, and first Sinc values}
@@ -59,23 +59,22 @@ and 2, route B fails check 1: route A is the production route.
 
 \begin{itemize}
 \item \lead{Position by position} \stat{verified}. gBoundB50EH sent its exact series of each line position through
-  $z^{5/2}$ (\texttt{results/series\_small\_z.res}). Our values agree with it:
+  $z^{5/2}$, and later through $z^3$ (\texttt{results/series\_small\_z.res}). Our values agree with it:
   \begin{itemize}
   \item the outer position (CAB, and its mirror image ABC) to $2\times10^{-8}$ from $z=0.001$ to 0.02, which is the
-    lattice error at $h=0.5$; above that, the difference grows like the series' next term, $z^3\ln z$
-    ($3\times10^{-6}$ at $z=0.1$);
-  \item the middle position (ACB) to $2\times10^{-9}$ at $z=0.01$, and to $1.3\times10^{-6}$ at 0.02, the size of
-    the series' next term; at $z=0.001$ the difference, $4\times10^{-7}$, is the lattice error at $h=0.75$
-    \stat{inference}.
+    lattice error at $h=0.5$; above that, it grows like the series' next term, $z^{7/2}$ ($7\times10^{-6}$ at $z=0.1$);
+  \item the middle position (ACB) to $4\times10^{-7}$ for $z\le0.02$, its lattice error at $h=0.75$
+    \stat{inference}. An earlier agreement to $2\times10^{-9}$ at $z=0.01$ was this error cancelling the
+    then-missing $z^3$ term.
   \end{itemize}
   This tests at once $K_0/2$ and $K_1/2$ in each outer position, the absence of $z^0$ and $z^{1/2}$ in the middle
-  one, the next six coefficients of each position, and the factor $\tau_d=-F_d/2$ with its sign. The two methods
+  one, the coefficients after them through $z^3$, and the factor $\tau_d=-F_d/2$ with its sign. The two methods
   share nothing but the Feynman rules (Sinc sums in four dimensions here, expansion by regions in dimensional
   regularization there), and the agreement also confirms route A.
 \item \lead{Checks 1 and 2 from our values alone} \stat{verified}. The outer positions carry all of $K_0$ and $K_1$.
-  A fit of the outer position alone, with all eight terms of the series through $z^{5/2}$ free, uses 15 values at
-  $h=0.5$ with $z\le0.5$. It gives $K_0=-1.5881707$, which is $b_{40}^{\rm EH}$ to $3\times10^{-7}$ (relative), and
-  $K_1=1.02346$, which is $14\pi^2/135$ to $5\times10^{-5}$ (\texttt{calc/smallz.py}).
+  We fit the outer position alone, at $h=0.5$ and $z\le0.25$, 0.4 or 0.5 (16 to 18 values), with all eleven terms
+  through $z^{7/2}$ free. The fits leave residuals of $3\times10^{-12}$. They give $K_0=b_{40}^{\rm EH}$ to
+  $5\times10^{-9}$ and $K_1=14\pi^2/135$ to $3\times10^{-7}$, both relative (\texttt{calc/smallz.py}).
 \end{itemize}
 
 \subsection{Cost and lattice step}
@@ -93,7 +92,7 @@ and 2, route B fails check 1: route A is the production route.
   $10^{-3}$ at $h=1.5$, $2\times10^{-6}$ at 1.0, and $4\times10^{-9}$ at 0.75. At small $z$ the CAB functions are of
   order $3/z$ and cancel to $K_0/2$, so their absolute errors grow like $1/z$: at $z=0.02$ the CAB sum is off by
   $6\times10^{-4}$ at $h=1.0$ and by $2\times10^{-6}$ at 0.75. The ACB functions, of order 1 to 10, are good to
-  $10^{-8}$ at $h=0.75$ and $z=0.01$. So the table takes $h=0.5$ for CAB and 0.75 for ACB. The step 1.5, which
+  $2\times10^{-7}$ at $h=0.75$ for $z\le0.02$. So the table takes $h=0.5$ for CAB and 0.75 for ACB. The step 1.5, which
   sufficed for $B_{50}$ at $z=1$, is useless below $z=0.2$ here.
 \end{itemize}
 
@@ -125,14 +124,14 @@ by a factor of 12, between the factors 11 of $z^{-2}\ln^2z$ and 16 of $z^{-2}\ln
   four dimensions the sum over orders, though finite, carries a gauge-violating constant. gBoundB60's hard series has
   no closed loop, so its symmetric routing is not affected \stat{inference}.
 \item The integrands, the route of $q$ and the normalization are settled: at small $z$ the Sinc values and
-  gBoundB50EH's exact series agree position by position to $10^{-8}$. What remains is the table and the integral of
+  gBoundB50EH's exact series agree position by position, to $2\times10^{-8}$ in the outer positions and
+  $4\times10^{-7}$ in the middle one. What remains is the table and the integral of
   Eq.~\eqref{eq:ht}. The table has been running on helios since 21:54 CET on 29 November: 24 nodes from $z=0.007$ to
   1100, in eight jobs of about an hour each. Session 02 integrates it. The lattice and the joins with the series
   should leave an error near $10^{-5}$ in $b_{50}^{\rm EH}$ \stat{estimate}, far below the target of $10^{-3}$.
-\item Our first comparison with gBoundB50EH's series differed by $1.2\times10^{-4}$ at $z=0.01$, and both sides
-  had an error. Our middle position at $h=1.0$ was off by $7\times10^{-5}$, more than we had estimated. The series'
-  $z^2$ term lacked an ultrasoft region (one photon with momentum about $Q^2/m$), which gBoundB50EH has since added
-  \stat{summary}.
+\item Our first comparison with gBoundB50EH's series differed by $1.2\times10^{-4}$ at $z=0.01$, with an error on
+  each side: our middle position at $h=1.0$ was off by $7\times10^{-5}$, and the series' $z^2$ term lacked an
+  ultrasoft region (one photon with momentum about $Q^2/m$), since added \stat{summary}.
 \end{itemize}
 
 \lead{Connections.} VolkovC50/B50 is the template: its generator, conventions and checks. B60Volkov's sincvec3 is again

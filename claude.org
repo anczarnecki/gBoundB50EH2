@@ -21,8 +21,12 @@
   session 02's table.
 - Checks 1 and 2 (calc/smallz.py, output in results/s01/smallz.out):
   - the outer position equals gBoundB50EH's exact series through z^(5/2) to 2e-8 for z <= 0.02;
-  - the middle position equals it to 2e-9 at z = 0.01;
-  - a free fit of the outer position alone gives K0 to 3e-7 and K1 to 5e-5.
+  - the middle position equals it to 4e-7 for z <= 0.02 (our lattice error at h = 0.75);
+  - free fits of the outer position alone (eleven terms through z^(7/2), z <= 0.25 to 0.5) give K0 to 5e-9 and K1
+    to 3e-7.
+  - After the commit, gBoundB50EH added the z^3 terms (1a820de). They explain our middle-position differences at
+    z = 0.05 and 0.1. They also show that the earlier '2e-9 at z = 0.01', also sent to gBoundB50EH, was our lattice
+    error cancelling the then-missing z^3 term. The report, HANDOFF.md and prompt 02 are corrected.
   So the normalization tau_d = -F_d/2 holds.
 - Messages with gBoundB50EH's session (gboundb50eh-47):
   - It sent K0/2 for each outer leg, no sqrt(z) from the middle position, and a series through z^2.

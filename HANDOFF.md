@@ -80,8 +80,10 @@ For 1S, Δg = (α/π)²(Zα)⁵ [b51 L + b50(EH)], with L = ln(Zα)⁻²; the di
   diagram index is checked against `gen/integrands_<set>.json`.
 - Verified:
   - point tests (`tests/out/`);
-  - the outer position equals gBoundB50EH's exact series through z^(5/2) to 2e-8 for z <= 0.02, and the middle
-    position to 2e-9 at z = 0.01 (`python3 calc/smallz.py results/s01/s01v_al0_*.out`);
+  - the outer position equals gBoundB50EH's exact series (through z^3 since its commit 1a820de) to 2e-8 for
+    z <= 0.02, and the middle position to 4e-7, its lattice error at h = 0.75
+    (`python3 calc/smallz.py results/s01/s01v_al0_*.out`). Our ACB at h = 0.75 lies about 2e-7 below the series at
+    z = 0.002 to 0.02, a smooth lattice error; it moves b50 by about 5e-6 if the table is used from t = -5;
   - tau(1) = -0.76314776.
 - Route B (al = 1/2) is wrong: B - A = 1/9 at z = 1 for each outer position, growing like z^-3/2. Do not use
   `integrands_al12sum.h`.

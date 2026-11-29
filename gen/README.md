@@ -76,4 +76,5 @@ Production headers: `integrands_al0.h` (9 representatives) and `integrands_al0m.
 independent functions are the diagram indices 0, 1, 2, 3, 5, and τ = 2 (S0 + S1 + S2) + 2 S3 + S5.
 
 Verified (session 01): at small z, τ from route A agrees position by position with gBoundB50EH's exact series through
-z^(5/2) to 1e-8 (`python3 calc/smallz.py results/s01/s01v_al0_*.out`); this confirms route A and the normalization.
+z^3, to 2e-8 in the outer positions and 4e-7 in the middle one (`python3 calc/smallz.py results/s01/s01v_al0_*.out`);
+this confirms route A and the normalization.
