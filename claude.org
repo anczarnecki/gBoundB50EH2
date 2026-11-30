@@ -18,6 +18,9 @@
   the style of arXiv:1711.00190 and 2008.07550: (a)-(c) the two-loop self-energy, (d) the light-by-light diagram of
   Sec. VI, in TikZ in paper/diagrams.tex. Resume point: prompts/04diagrams.md, where PROMPT.md points until it is
   done (Andrzej's relayed warning that usage may run out).
+- Done: Fig. 1 in gBoundB60's paper (commit 387ecc8). It is on page 1, cited as Figs. 1(a)-1(c) in the introduction
+  and Fig. 1(d) in Sec. VI; paper/build.sh builds diagrams.pdf. PROMPT.md is back to "closed"; prompts/04diagrams.md
+  is marked not needed. The L line (gboundb60low2-97, -98) was told.
 
 * 2026-11-29 Session 02, continued: the blind comparison; the project closes
 - Andrzej: Mariusz's value is -0.770(1). Ours, -0.769918(1), lies 8e-5 above it, a tenth of his error: they agree.

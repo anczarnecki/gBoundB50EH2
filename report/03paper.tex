@@ -1,7 +1,8 @@
 % Section 03 of gBoundB50EH2: b51 and b50(EH) in gBoundB60's paper/b63.tex (29 Nov 2026).
 \session{03}{29 Nov 2026}{}
-  {$b_{51}=56\pi/135$ and $b_{50}^{\rm EH}$ are in gBoundB60's \texttt{paper/b63.tex}, a new Sec.~VI. With them the
-  silicon measurement lies $2.0(1.1)\times10^{-10}$ above the prediction, 1.9 standard deviations.}
+  {$b_{51}=56\pi/135$ and $b_{50}^{\rm EH}$ are in gBoundB60's \texttt{paper/b63.tex}, a new Sec.~VI, with a figure of
+  representative diagrams. With them the silicon measurement lies $2.0(1.1)\times10^{-10}$ above the prediction, 1.9
+  standard deviations.}
   {5df4e97b-9793-485b-8c9c-b58493330fa7}
 
 \section{Session 03, 29 November 2026: \texorpdfstring{$b_{51}$ and $b_{50}^{\rm EH}$}{b51 and b50(EH)} in the
@@ -35,14 +36,20 @@ the other three clones were computing $b_{61}$ and $b_{60}$, not editing the pap
   still add up. The outlook's paragraph on $b_{51}$ and its uncalculated constant is gone. The paper keeps 8 pages.
 \item \texttt{calc/b62\_paper\_numbers.py} in gBoundB60 prints these numbers and checks them, and all checks pass
   \stat{verified}.
+\item Andrzej then answered ``keep both clauses; add representative diagrams as figure(s)''. Sec.~VI keeps the cause
+  of the factor~2 (from Robert Szafron's 2020 notes, so the correction is public before the erratum to PRA 102,
+  050801(R)) and Mariusz's value (commit 82dd3ba).
+\item Fig.~1 (commit 387ecc8) is drawn in TikZ in the style of Fig.~1 of arXiv:1711.00190. Panels (a)--(c) show the
+  two-loop self-energy at order $\alpha^2(\Za)^6$ (loop after loop, overlapping, nested), each with three Coulomb
+  photons and the magnetic coupling on the electron line. Panel (d) is the light-by-light diagram of Sec.~VI, with the
+  magnetic coupling on the loop. In (a) the loops are the two contact interactions of the paper's Sec.~IV, and the
+  middle Coulomb photon is the logarithm of the Coulomb Green function. The figure sits on page~1, and the paper
+  keeps 8 pages. The arXiv needs \texttt{diagrams.pdf} with \texttt{b63.tex} and \texttt{b63.bbl}.
 \end{itemize}
 
 \subsection{For Andrzej}
 
 \begin{itemize}
-\item One CHECK line in Sec.~VI covers two clauses that are yours to keep or drop. The first gives the cause of the
-  factor~2, from Robert Szafron's 2020 notes. It makes the correction public before the erratum to PRA 102,
-  050801(R). The second is Mariusz's value, given without his method. I recommend keeping both.
 \item The paper's silicon message is milder now: 1.9 instead of three standard deviations. The fit of $b_{63}$ to
   silicon alone no longer matches $-32/27$ exactly.
 \end{itemize}
@@ -52,4 +59,5 @@ $b_{51}$ from the diagrams and this project's constant. Its Eq.~(rest), $33(18)$
 running sessions on $b_{61}$ and $b_{60}$. Those sessions were told of the commit.
 
 \lead{Files.} In gBoundB60: \texttt{paper/b63.tex}, \texttt{paper/b63.pdf}, \texttt{paper/b63supp.pdf} (equation
-numbers only), \texttt{calc/b62\_paper\_numbers.py} and a comment in \texttt{calc/b63\_numbers.py}.
+numbers only), \texttt{paper/diagrams.tex} and \texttt{diagrams.pdf} (Fig.~1), \texttt{paper/build.sh} (builds the
+figure), \texttt{calc/b62\_paper\_numbers.py} and a comment in \texttt{calc/b63\_numbers.py}.

@@ -1,3 +1,7 @@
+Not needed (29 Nov 2026, later): session 03 added the figure itself (gBoundB60 commits 82dd3ba and 387ecc8) and
+pointed PROMPT.md back to "closed". A session started with this prompt replies in one line that the project is
+finished and stops.
+
 Prompt of session 04 of gBoundB50EH2. Session 03 wrote it on 29 Nov 2026 as a resume point, in case it was
 interrupted before finishing (Andrzej had warned that Claude usage might run out).
 ------------------------------------------------------------------------------------------------------

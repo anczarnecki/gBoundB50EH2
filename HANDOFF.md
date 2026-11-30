@@ -14,8 +14,8 @@ Session 03 (29 Nov 2026, Andrzej's request) put b51 = 56π/135 and b50(EH) into 
 Sec. VI (gBoundB60 commit 3b8a391). Silicon is now +2.0(1.1)e-10, 1.9σ, and Eq. (rest) is 33(18). The numbers are
 checked by gBoundB60's `calc/b62_paper_numbers.py`. Report Section 03.
 
-In progress (29 Nov 2026): Andrzej asked to "keep both clauses" (done) and to "add representative diagrams as
-figure(s)". If that is not in the paper yet, resume with `prompts/04diagrams.md`.
+Then Andrzej asked to "keep both clauses; add representative diagrams as figure(s)". Both are done: gBoundB60
+commits 82dd3ba and 387ecc8 (Fig. 1, `paper/diagrams.tex`). Nothing remains to run.
 
 ## 1. The goal and the formulas that end the project
 
