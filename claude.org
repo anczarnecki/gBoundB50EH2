@@ -1,6 +1,19 @@
 #+TITLE: gBoundB50EH2: log of sessions
 # Each session adds a dated entry at the top. NEEDS ANDRZEJ / ANSWERED lines live here.
 
+* 2026-11-29 Session 03: b51 and b50(EH) in gBoundB60's paper (Andrzej's request in the session)
+- Andrzej: "figure out which of gBoundB60... directories has the latest paper/b63.tex. Add our corrected b51(EH) and
+  b50(EH) to that paper. We want to submit to arxiv very soon. Keep everything as simple as possible."
+- All four clones (gBoundB60, -low, -low2, -D4c) held the same b63.tex, 3a30a56 = origin/main. Edited in gBoundB60low,
+  where no session ran; gBoundB60 commit 3b8a391, pushed. Report Section 03 lists what changed.
+- Decided: the light-by-light terms enter Sec. VII as a last step after b63 and b62^SESE, so the "previously
+  calculated" baseline, its CODATA footnote and Table II stay as they were; the outlook's b51 paragraph is removed.
+  Say 'undo' to reverse.
+- Decided: no prompt 04; PROMPT.md still says the project is closed. Say 'undo' to reverse.
+- Messages: gboundb60low2-97 and gboundb60low2-98 (gBoundB60's L line) told of the commit and of Eq. (rest) = 33(18).
+- NEEDS ANDRZEJ: the CHECK line in the paper's Sec. VI (the cause of the factor 2, from Szafron's notes; Mariusz's
+  value -0.770(1)), before submission. Recommendation: keep both.
+
 * 2026-11-29 Session 02, continued: the blind comparison; the project closes
 - Andrzej: Mariusz's value is -0.770(1). Ours, -0.769918(1), lies 8e-5 above it, a tenth of his error: they agree.
   Recorded in report Section 02 ("The blind comparison"), state.tex, results/b50EH.md, results/TO_gBoundB50EH.md.

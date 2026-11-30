@@ -10,6 +10,10 @@ The project is closed (29 Nov 2026). b50(EH) = −0.769918(1) (session 02; secti
 Section 02) agrees with Mariusz Puchalski's blind value −0.770(1), which Andrzej gave after ours was final. Prompt 03
 was not needed: session 02 recorded the comparison. Nothing remains to run.
 
+Session 03 (29 Nov 2026, Andrzej's request) put b51 = 56π/135 and b50(EH) into gBoundB60's `paper/b63.tex`, a new
+Sec. VI (gBoundB60 commit 3b8a391). Silicon is now +2.0(1.1)e-10, 1.9σ, and Eq. (rest) is 33(18). The numbers are
+checked by gBoundB60's `calc/b62_paper_numbers.py`. Report Section 03.
+
 ## 1. The goal and the formulas that end the project
 
 For 1S, Δg = (α/π)²(Zα)⁵ [b51 L + b50(EH)], with L = ln(Zα)⁻²; the diagrams are those of Fig. 1 of arXiv:2008.07550.

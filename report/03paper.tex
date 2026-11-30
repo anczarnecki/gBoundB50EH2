@@ -1,0 +1,55 @@
+% Section 03 of gBoundB50EH2: b51 and b50(EH) in gBoundB60's paper/b63.tex (29 Nov 2026).
+\session{03}{29 Nov 2026}{}
+  {$b_{51}=56\pi/135$ and $b_{50}^{\rm EH}$ are in gBoundB60's \texttt{paper/b63.tex}, a new Sec.~VI. With them the
+  silicon measurement lies $2.0(1.1)\times10^{-10}$ above the prediction, 1.9 standard deviations.}
+  {5df4e97b-9793-485b-8c9c-b58493330fa7}
+
+\section{Session 03, 29 November 2026: \texorpdfstring{$b_{51}$ and $b_{50}^{\rm EH}$}{b51 and b50(EH)} in the
+gBoundB60 paper}
+\label{sec:s03}
+
+Andrzej, 29 Nov 2026: ``figure out which of gBoundB60... directories has the latest paper/b63.tex. Add our corrected
+b51(EH) and b50(EH) to that paper. We want to submit to arxiv very soon. Keep everything as simple as possible.''
+
+\subsection{Which clone}
+
+All four clones of gBoundB60 (\texttt{gBoundB60}, \texttt{gBoundB60low}, \texttt{gBoundB60low2},
+\texttt{gBoundB60D4c}) held the same \texttt{paper/b63.tex}, byte for byte, as committed on 28 Nov (3a30a56) and on
+GitHub \stat{verified}. The edit was made in \texttt{gBoundB60low}, where no session was running. The live sessions in
+the other three clones were computing $b_{61}$ and $b_{60}$, not editing the paper. gBoundB60 commit 3b8a391, pushed.
+
+\subsection{What the paper now says}
+
+\begin{itemize}
+\item A new Sec.~VI, ``Light-by-light scattering at order $\alpha^2(\Za)^5$'', in two paragraphs. The logarithm
+  $b_{51}=(4\pi/3)c_2=56\pi/135$ is twice the published value. One of the two terms of $(\bm E\cdot\bm B)^2$ that
+  contribute equally to $S$ states had been dropped. The complete diagrams confirm the value. The constant is
+  $b_{50}^{\rm EH}=-0.769\,918(1)$, given with one sentence on the method. An independent calculation gives
+  $-0.770(1)$. So $b_{50}=4.7304(9)+b_{50}^{\rm EH}=3.9605(9)$.
+\item Silicon. The predictions used so far contain $28\pi/135$; the light-by-light terms raise them by
+  $1.3\times10^{-10}$ (22 units of $(\alpha/\pi)^2(\Za)^6$). After $b_{63}$ and $b_{62}^{\rm SESE}$, the measurement
+  lies $+2.0(1.1)\times10^{-10}$ above the prediction, 1.9 standard deviations; before, it was $+3.3(1.1)$, three.
+  Eq.~(rest) becomes $b_{61}L+b_{60}+\dots=33(18)$ (was 54). $b_{63}$ fitted to silicon alone becomes $-1.39(19)$
+  (was $-1.16$), 1.1 standard deviations from $-32/27$. Neon goes to $+0.3(1.9)\times10^{-10}$.
+\item The abstract and the introduction state both results. Table~II keeps the two logarithms only, so its columns
+  still add up. The outlook's paragraph on $b_{51}$ and its uncalculated constant is gone. The paper keeps 8 pages.
+\item \texttt{calc/b62\_paper\_numbers.py} in gBoundB60 prints these numbers and checks them, and all checks pass
+  \stat{verified}.
+\end{itemize}
+
+\subsection{For Andrzej}
+
+\begin{itemize}
+\item One CHECK line in Sec.~VI covers two clauses that are yours to keep or drop. The first gives the cause of the
+  factor~2, from Robert Szafron's 2020 notes. It makes the correction public before the erratum to PRA 102,
+  050801(R). The second is Mariusz's value, given without his method. I recommend keeping both.
+\item The paper's silicon message is milder now: 1.9 instead of three standard deviations. The fit of $b_{63}$ to
+  silicon alone no longer matches $-32/27$ exactly.
+\end{itemize}
+
+\lead{Connections.} The paper of gBoundB60 now carries the results of both sister projects: gBoundB50EH's check of
+$b_{51}$ from the diagrams and this project's constant. Its Eq.~(rest), $33(18)$, is the target for gBoundB60's
+running sessions on $b_{61}$ and $b_{60}$. Those sessions were told of the commit.
+
+\lead{Files.} In gBoundB60: \texttt{paper/b63.tex}, \texttt{paper/b63.pdf}, \texttt{paper/b63supp.pdf} (equation
+numbers only), \texttt{calc/b62\_paper\_numbers.py} and a comment in \texttt{calc/b63\_numbers.py}.
