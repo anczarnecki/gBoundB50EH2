@@ -13,6 +13,11 @@
 - Messages: gboundb60low2-97 and gboundb60low2-98 (gBoundB60's L line) told of the commit and of Eq. (rest) = 33(18).
 - NEEDS ANDRZEJ: the CHECK line in the paper's Sec. VI (the cause of the factor 2, from Szafron's notes; Mariusz's
   value -0.770(1)), before submission. Recommendation: keep both.
+- ANSWERED (Andrzej): "keep both clauses; add representative diagrams as figure(s)". The CHECK line became a note
+  of his answer (gBoundB60, commit after 3b8a391). The figure is in progress. Plan: one figure with four panels in
+  the style of arXiv:1711.00190 and 2008.07550: (a)-(c) the two-loop self-energy, (d) the light-by-light diagram of
+  Sec. VI, in TikZ in paper/diagrams.tex. Resume point: prompts/04diagrams.md, where PROMPT.md points until it is
+  done (Andrzej's relayed warning that usage may run out).
 
 * 2026-11-29 Session 02, continued: the blind comparison; the project closes
 - Andrzej: Mariusz's value is -0.770(1). Ours, -0.769918(1), lies 8e-5 above it, a tenth of his error: they agree.
