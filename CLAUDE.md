@@ -75,9 +75,9 @@ outside `~/ac/`. Andrzej compares the two numbers once ours is in the report.
 - gBoundB50EH (`~/gitProjects/gBoundB50EH`), the sister project. Its `results/` holds the series and the exact
   checks this project uses. Never write there. Message its live session (`ListAgents`, then `SendMessage`) to ask for
   series terms, or to pass on a result that changes its work.
-- gBoundB60 has three clones: `~/gitProjects/gBoundB60low` (its low-energy series L), `~/gitProjects/gBoundB60` (its
-  hard series H) and `~/gitProjects/gBoundB60D4c`. Never write there, and never message their sessions except to
-  deliver a result.
+- gBoundB60 is one folder, `~/gitProjects/gBoundB60` (since 3 Dec 2026; until then the clones `gBoundB60low`,
+  `gBoundB60low2`, `gBoundB60` and `gBoundB60D4c`): its low-energy series L works at the top level, its hard series H
+  in `hard/`. Never write there, and never message its sessions except to deliver a result.
 - L owns the paper draft `paper/b63.tex`, whose Eq. (rest) and outlook take this project's result. Its plan step 7
   is this project and gBoundB50EH.
 - To deliver a result to gBoundB60, send it to the live L session (`ListAgents`, then `SendMessage`). If none is
